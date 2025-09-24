@@ -8,5 +8,8 @@ Antes de medir uma tomada utilizer 600 no **~V** para ver a voltagem dela e se f
 
 OBS: geralmente nas baterias você coloca -..V (voltagem continua) no 20 e mede no lado negativo e positivo
  
+#sdasda
 
 ## aaaaa
+
+### sdjaodaso
