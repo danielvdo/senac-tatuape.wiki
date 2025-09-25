@@ -85,7 +85,7 @@ HIGH → nível lógico alto (5V ou 1 binário)
 
 ---
 
-# Código Corrigido e Explicado
+### Código Corrigido e Explicado
 /**
 
 - Pisca LED
