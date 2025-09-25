@@ -56,4 +56,6 @@ de cima para baixo (vertical) é dividido e de esquerda para direita (horizontal
 
 ![Segunda Equação de primeira lei de Ohm](https://github.com/user-attachments/assets/7476c1ad-a82a-4df6-880d-4b5efb83a73a)
 ![Equação de primeira lei de Ohm](https://github.com/user-attachments/assets/32e04158-0d69-4451-b139-6ed8896b5749)
+
+## Projeto
 ![projeto do arduino](https://github.com/user-attachments/assets/666778c2-09b0-473e-94f1-47ceba9d4cce)
