@@ -1,0 +1,204 @@
+# PLACA MÃES
+
+**AMD** "AM5" (ryzen 7000, 8000, 9000)
+
+A - entrada (A620) "não overclock"
+
+B - intermediaria (B650, B840 e B850)
+
+X - topo de linha (X670 e X870)
+
++++++ **ASUS**, **GIGABYTE - AORUS** - **MSI** - **ASrock** (placas de marcas altas)
+
++++ **BIOSTAR** - **COLORFUL** (marcas simples)
+
+**Intel**
+
+H - entrada (H alguma coisa) 
+
+B - intermediaria (B alguma coisa)
+
+Z - topo de linha (Z alguma coisa) "Só overlock"
+
+
+**OBS**: placa mãe **NÃO** muda o desempenho, só tem mudanças dos **RECURSOS** das placa mães
+
+---
+
+## CONECTORES DA PLACA MÃE
+
+**PWM**: (FANS, ventoinhas)
+
+**AIRPUMP**: é o water cooler **(BOMBA)**
+
+**HUB E SPLITTER**: são conectores para ARGB e RGB
+
+**controladora ARGB**
+
+**DEBUG LED**: Serve para descobrir o erro do pc em casos do pc não dá imagem
+
+**SPEAKER**: Mesma coisa que o debug, mas além ser do LED é no **SONS**
+
+**CLRTC**: Reinicia a configuração da BIOS
+
+**POST**: Auto Teste Inicialização
+
+**USB 3.0**: São mais rápido do que os normal, eles tem cores geralmente azul
+
+**USB C**: É USB encaixe C
+
+**USB 2.0**: É USB normais
+
+**PAINEL FRONTAL** (JFP): São conectores para ligar o pc, reiniciar, mostra o LED e etc
+
+**CHIPSET**: Gerencia toda a placa mãe (é o coração)
+
+**PCI EXPRESS 16X**: É conector para placa de vídeo
+
+**PCI EXPRESS 1X**: É conector para placa de rede e entre outros
+
+**PCI EXPRESS 4X**: É conector para placa de captura e outros (parece ser de placa de vídeo mas de energia é diferente)
+
+**JAUD**: É o áudio da própria placa mãe (plug-in de áudio na frente do computador)
+
+**BATERIA**: Modelo sempre é **CF2032**
+
+**T-SENSOR**: Em alguma placas mães tem elas e elas servem para ver temperatura do computador
+
+---
+
+## PLACA MÃES DE EXEMPLO:
+
+### B650M:
+<img width="2400" height="2400" alt="b650m-aula-desenhado-do-LELE" src="https://github.com/user-attachments/assets/298d0865-614d-4df6-ab73-c66af69df63d" />
+
+### A620M:
+![Placa-Mãe MSI Pro A620M-E-Aula](https://github.com/user-attachments/assets/0ddd5693-3a25-428d-a11c-038c61a55a98)
+
+### h810:
+![placa-mae-asus-prime-h810m-a-chipset-h810-intel-lga-1851](https://github.com/user-attachments/assets/62bbb625-a608-4f04-83c6-d167abbae920)
+
+### z890:
+![placa-mae-asus-rog-strix-z890-e-gaming-wifi-chipset-z890-intel-lga-1851-atx-ddr5_217043](https://github.com/user-attachments/assets/39166d42-18a4-4bc5-8624-5c411be57622)
+
+# PROCESSADORES
+
+## Frequência (GHz)
+- **GHz** = frequência do processador (quanto maior, mais rápido o processador executa tarefas).
+
+---
+
+## Núcleos e Threads
+- **Cores (Núcleos):** cada núcleo executa tarefas de forma independente. Quanto mais núcleos, melhor.
+- **Threads (Processadores lógicos):** permitem que cada núcleo execute mais de uma tarefa ao mesmo tempo. Também quanto mais, melhor.
+- Ambos têm relação com a frequência (GHz).
+
+### Exemplo:
+
+( 2    /    2 )         >         ( 2     /     4 )
+
+(núcleos / threads)          (núcleos / threads)
+
+---
+
+## Sockets dos Processadores
+
+**AMD Ryzen**
+- **AM4** → Ryzen série **1000 até 5000**
+- **AM5** → Ryzen série **7000 até 9000**
+
+**Intel**
+- **LGA 1200** → 10ª e 11ª geração  
+- **LGA 1700** → 12ª, 13ª e 14ª geração  
+- **LGA 1851** → Ultra série 200  
+
+---
+
+## Caches
+
+O **cache** é como uma memória extra que o processador usa para acessar dados de forma mais rápida.  
+Para calcular o **cache total**, some **L2 + L3**.
+
+- **Cache L1:** existe dentro de cada núcleo.  
+- **Cache L2:** também fica dentro de cada núcleo, mas é maior que o L1.  
+- **Cache L3:** é compartilhado entre todos os núcleos.
+
+**Observações:**
+- **Caches** → melhoram desempenho em **jogos** (diminuem a latência).  
+- **Núcleos e Threads** → melhores em **trabalhos pesados** e multitarefas.
+
+---
+
+## Transistores
+
+- Quanto **menor o tamanho do transistor**, melhor o desempenho:
+  - Esquenta menos.
+  - Consome menos energia.
+  - Aumenta a performance.
+
+**Exemplo:**  
+- Processador de **10nm** vs **7nm** → o de **7nm** é superior.
+
+---
+
+## TDP (Thermal Design Power)
+
+- O **TDP** indica o consumo máximo de energia que o processador pode demandar da fonte.  
+- Exemplo:  
+  - Um processador com **TDP: 120W** → significa que pode chegar até **120W** de consumo.
+
+# MONITOR
+
+**ms** = é tempo de resposta do monitor
+
+**Hz** = é frequência do monitor que troca de quadros e responde para você (cada vez é bom), MAS os olhos humano pode limitar
+
+**VA** = VA tem cores mais são escuros (tem curva)
+
+**IPS** = IPS tem cores mais vivas
+
+**OLED**= é literalmente LED, mas é recomendado fica movendo a tela para não deixa marcado algo na tela (que no caso queima)
+
+**HDR**: é brilho claro, mas não é útil para jogos e 100 não é nada, mas 400 é HDR (serve mais para TV do que monitor e é mais para fica como cinema)
+
+**OBS**: se o a tela tive muita polegadas pode afastar os pixel e isso trás desfoco no jogo
+
+**2OBS**: se limita o fps, o monitor pode "descansar" e pode ajudar a produzir mais rápido (cuidado com limitado com a queda de fps)
+
+# PLACA DE VIDEO
+
+As placa de vídeo tem algo chamado **PCI** que tem suas variações tipo 1.0, 2.0, 3.0, 4.0 e 5.0 e essas variações são os encaixe na placa mãe (que no caso é PCI EX 16X), eles também algo no lado que é 4x 8x e 16x que são os conectores que vão utilizar
+
+**EXEMPLO**: tenho uma placa de vídeo com 3.0 de PCI e eu coloca em uma placa mãe que tem 2.0 eu vou perder desempenho, agora se eu coloca no 4.0 não vai ser ideal, mas vai sobrar
+
+**XX50** = entrada (básico)f
+
+**XX60** = intermédio (bom)
+
+**XX70** = Acima da intermédio (ótimo)
+
+**XX80** = forte (excelente)
+
+### Placa de vídeo Nvidia:
+
+**Nº - Super - TI**
+
+### Placa de vídeo AMD:
+
+**Nº - XT - XTX** 
+
+--- 
+
+### TECNOLOGIA DA PLACA DE VIDEO
+
+**Ray tracing**: ray tracing é algo que ajuda melhorar o gráfico do jogo e deixa mais realista possível, mas tem queda de desempenho
+
+**DLSS/FSR/XeSS**: aumenta o FPS (taxa de quadros) gerado por IA e reduz a resolução menor, mas gera uma imagem alta
+
+**frame generation**: é um tempo de quadro que a IA fica gerando na tela, mas ao ativar pode dar Imput Lag (pode ativar 4X)
+
+**tearing**: é um rasgo na tela que pode ser ajustado se você ativar V-sync ou Free sync para dar taxa de quadros até onde monitor aguentar
+
+**OBS**: não adianta ter uma placa de vídeo bom e ter um monitor ruim
+
+**2OBS**: recomendado ativa o frame generation se o jogo estiver 60 FPS de verdade sem ativar nada para não dar Imput Lag, menos do que isso pode ocorrer
