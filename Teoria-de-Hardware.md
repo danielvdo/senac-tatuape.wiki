@@ -214,3 +214,5 @@ Se você diminui a resolução você vai usar mais CPU, mas se aumenta a resolu�
 CPU usa mais aplicativos, arquivos e mostra a tela para o usuário, já GPU tente entregar mais taxa de quadrados e imagens
 
 Tem alguns jogos que utilizar mais CPU e alguns que usa GPU
+
+**OBS:** os 10% da CPU de gargalo é aceitável 
