@@ -93,7 +93,7 @@ Z - topo de linha (Z alguma coisa) "Só overlock"
 - **Threads (Processadores lógicos):** permitem que cada núcleo execute mais de uma tarefa ao mesmo tempo. Também quanto mais, melhor.
 - Ambos têm relação com a frequência (GHz).
 
-### Exemplo:
+**Exemplo:**
 
 ( 2    /    2 )         >         ( 2     /     4 )
 
@@ -189,7 +189,7 @@ As placa de vídeo tem algo chamado **PCI** que tem suas variações tipo 1.0, 2
 
 --- 
 
-### TECNOLOGIA DA PLACA DE VIDEO
+## TECNOLOGIA DA PLACA DE VIDEO
 
 **Ray tracing**: ray tracing é algo que ajuda melhorar o gráfico do jogo e deixa mais realista possível, mas tem queda de desempenho
 
