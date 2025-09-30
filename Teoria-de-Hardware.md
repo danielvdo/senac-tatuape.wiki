@@ -189,7 +189,7 @@ As placa de vídeo tem algo chamado **PCI** que tem suas variações tipo 1.0, 2
 
 --- 
 
-## TECNOLOGIA DA PLACA DE VIDEO
+## Tecnologia da placa de vídeo
 
 **Ray tracing**: ray tracing é algo que ajuda melhorar o gráfico do jogo e deixa mais realista possível, mas tem queda de desempenho
 
@@ -202,3 +202,9 @@ As placa de vídeo tem algo chamado **PCI** que tem suas variações tipo 1.0, 2
 **OBS**: não adianta ter uma placa de vídeo bom e ter um monitor ruim
 
 **2OBS**: recomendado ativa o frame generation se o jogo estiver 60 FPS de verdade sem ativar nada para não dar Imput Lag, menos do que isso pode ocorrer
+
+--
+
+## Gargalo
+
+
