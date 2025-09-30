@@ -207,4 +207,6 @@ As placa de vídeo tem algo chamado **PCI** que tem suas variações tipo 1.0, 2
 
 ## Gargalo
 
+**Sempre** vai ter gargalo, mas objetivo é ter menos gargalo possível ou ter um equilíbrio entre CPU e GPU
 
+Se você diminui a resolução você vai usar mais CPU, mas se aumenta a resolução vai usar mais a GPU
