@@ -215,4 +215,4 @@ CPU usa mais aplicativos, arquivos e mostra a tela para o usuário, já GPU tent
 
 Tem alguns jogos que utilizar mais CPU e alguns que usa GPU
 
-**OBS:** os 10% da CPU de gargalo é aceitável 
+**OBS:** Se estiver 10% de gargalo está bom
