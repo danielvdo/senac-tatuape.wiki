@@ -203,7 +203,7 @@ As placa de vídeo tem algo chamado **PCI** que tem suas variações tipo 1.0, 2
 
 **2OBS**: recomendado ativa o frame generation se o jogo estiver 60 FPS de verdade sem ativar nada para não dar Imput Lag, menos do que isso pode ocorrer
 
---
+---
 
 ## Gargalo
 
