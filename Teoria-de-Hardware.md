@@ -236,3 +236,5 @@ A memoria ram fica mexendo no processador, placa de vídeo e principalmente arma
 **2OBS**: ter uma frequência diferente pode dar problemas exemplo: uma frequência alta e uma frequência baixa, a frequência alta vai diminui para ter uma sincronização
 
 **Rank** (chips): single rank é melhor que dual rank, para não ter uma interferência
+
+**MHz** = é frequência da memoria ram
