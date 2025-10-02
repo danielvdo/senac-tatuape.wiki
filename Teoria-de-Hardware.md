@@ -225,6 +225,10 @@ A memoria ram fica mexendo no processador, placa de vídeo e principalmente arma
 
 **No armazenamento** = ele fica pegando os arquivos que estão baixados ou salvos
 
-**Na placa de video** = se a placa de video ultrapassar a **VRAM** ele pega memoria ram para aguenta jogos ou algo do tipo
+**Na placa de vídeo** = se a placa de video ultrapassar a **VRAM** ele pega memoria ram para aguenta jogos ou algo do tipo
 
-**processador** = no processador se ele for integrado ele pega a memoria ram para ter video integrado (pode configura na bios) e ele usa memoria ram para acessar armazenamento  
+**processador** = no processador se ele for integrado ele pega a memoria ram para ter vídeo integrado (pode configura na bios) e ele usa memoria ram para acessar armazenamento  
+
+**Duel channel** = serve para duas memoria ram trabalha simultaneamente
+
+**OBS**: se uma pessoa coloca uma memoria ram só é plausível para caso ele n tenha dinheiro no momento e ele querer fazer upgrade mais para frente no caso coloca mais uma 
