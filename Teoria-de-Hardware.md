@@ -221,3 +221,10 @@ Tem alguns jogos que utilizar mais CPU e alguns que usa GPU
 
 # MEMORIA RAM
 
+A memoria ram fica mexendo no processador, placa de vídeo e principalmente armazenamento
+
+**No armazenamento** = ele fica pegando os arquivos que estão baixados ou salvos
+
+**Na placa de video** = se a placa de video ultrapassar a **VRAM** ele pega memoria ram para aguenta jogos ou algo do tipo
+
+**processador** = no processador se ele for integrado ele pega a memoria ram para ter video integrado (pode configura na bios) e ele usa memoria ram para acessar armazenamento  
