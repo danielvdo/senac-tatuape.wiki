@@ -238,3 +238,5 @@ A memoria ram fica mexendo no processador, placa de vídeo e principalmente arma
 **Rank** (chips): single rank é melhor que dual rank, para não ter uma interferência
 
 **MHz** = é frequência da memoria ram
+
+**CL** = é circulação que a memoria ram procura informação e entrega
