@@ -244,3 +244,23 @@ A memoria ram fica mexendo no processador, placa de vídeo e principalmente arma
 ---
 
 # armazenamento
+
+## HD
+
+ele usa peças mecânicas e são um disco e o braço do HD que trabalha como 0 e 1 (código binário), pode ser para fazer backup
+
+**NVR**: tem alguns HD que usa para câmera e o foco deles é mais para gravar do que ler NVR
+
+**NAS**: serve para armazenar rede
+
+**COMPUTER**: HD comum para computador
+
+**OBS**: não recomendado para balançar, se não pode para de funciona (no caso travar)
+
+## SSD
+
+ele usa chips, ele não tem peças mecânicas, ele são mais rápidos do que o HD e tem **SSD NVME**
+
+**SSD SATA:** tem mesma função de HD, só que é SSD 
+
+**SSD NVME**:
