@@ -251,6 +251,8 @@ A memoria ram fica mexendo no processador, placa de vídeo e principalmente arma
 
 **Desfragmentar**: é um processo para reorganizar dados fragmentados em um disco rígido (não é recomendado para SSD)
 
+**OBS**: para ver a saúde do armazenamento é o crystal disk info
+
 ## HD
 
 ele usa peças mecânicas e são um disco e o braço do HD que trabalha como 0 e 1 (código binário), pode ser para fazer backup
