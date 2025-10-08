@@ -251,6 +251,8 @@ A memoria ram fica mexendo no processador, placa de vídeo e principalmente arma
 
 **Desfragmentar**: é um processo para reorganizar dados fragmentados em um disco rígido (não é recomendado para SSD, só para HD)
 
+**Nand**: é memória flash não volátil que retém dados mesmo sem energia, sendo a base para SSDs, a tecnologia NAND é feita de células que armazenam bits de dados e se diferencia pelo número de bits que cada célula pode guardar (SLC, MLC, TLC, QLC) e pela forma como são organizadas (planar 2D ou em camadas 3D). 
+
 **OBS**: para ver a saúde do armazenamento é o crystal disk info
 
 ## HD
