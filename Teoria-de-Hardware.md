@@ -247,7 +247,7 @@ A memoria ram fica mexendo no processador, placa de vídeo e principalmente arma
 
 **MTBF:** É uma métrica estatística que mede o tempo médio que um sistema ou componente opera antes de apresentar uma falha reparável. (isso é estimativa de quando produto vai dar uma falha)
 
-**TBW**: é a quantidade total de dados que podem ser gravados e se ultrapassar pode representa alguma falha (pode acaba com a garantia e eles recomenda troca o armazenamento), ele pode fica ruim se ultrapassar e para de funcionar a qualquer momento
+**TBW**: é a quantidade total de dados que podem ser gravados e se ultrapassar pode representa alguma falha (pode acaba com a garantia e eles recomenda troca o armazenamento), ele pode fica ruim se ultrapassar e para de funcionar a qualquer momento (para alguém que trabalha precisa de mais)
 
 **Desfragmentar**: é um processo para reorganizar dados fragmentados em um disco rígido (não é recomendado para SSD)
 
