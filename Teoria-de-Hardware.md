@@ -243,7 +243,7 @@ A memoria ram fica mexendo no processador, placa de vídeo e principalmente arma
 
 ---
 
-# armazenamento
+# ARMAZENAMENTO
 
 **MTBF:** É uma métrica estatística que mede o tempo médio que um sistema ou componente opera antes de apresentar uma falha reparável. (isso é estimativa de quando produto vai dar uma falha)
 
