@@ -278,3 +278,13 @@ ele usa chips, ele não tem peças mecânicas, ele são mais rápidos do que o H
 **SSD SATA:** tem mesma função de HD, só que é SSD 
 
 **SSD NVME**: é SSD mais rápido e para coloca ele é simples, tem variantes de PCIe
+
+---
+
+# FONTE DE ALIMENTAÇÃO
+
+**Certificado**: 80 plus é mais fácil, Cybenetics é rigorosa
+
+**eficiência**: quanto menos eficiência a fonte precisa para energizar o PC melhor (ideal a fonte usar 50% de eficiência para energizar o PC)
+
+**OBS**: NÃO PEGA FONTE COM A CHAVINHA ATRÁS DELA DE 220v/110v
