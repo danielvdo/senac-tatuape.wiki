@@ -263,4 +263,4 @@ ele usa chips, ele não tem peças mecânicas, ele são mais rápidos do que o H
 
 **SSD SATA:** tem mesma função de HD, só que é SSD 
 
-**SSD NVME**: é SSD mais rápido e para coloca ele é simples
+**SSD NVME**: é SSD mais rápido e para coloca ele é simples, tem variantes de PCI
