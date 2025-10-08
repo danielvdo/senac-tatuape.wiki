@@ -249,7 +249,7 @@ A memoria ram fica mexendo no processador, placa de vídeo e principalmente arma
 
 **TBW**: é a quantidade total de dados que podem ser gravados e se ultrapassar pode representa alguma falha (pode acaba com a garantia e eles recomenda troca o armazenamento), ele pode fica ruim se ultrapassar e para de funcionar a qualquer momento (para alguém que trabalha precisa de mais)
 
-**Desfragmentar**: é um processo para reorganizar dados fragmentados em um disco rígido (não é recomendado para SSD)
+**Desfragmentar**: é um processo para reorganizar dados fragmentados em um disco rígido (não é recomendado para SSD, só para HD)
 
 **OBS**: para ver a saúde do armazenamento é o crystal disk info
 
