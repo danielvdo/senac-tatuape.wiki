@@ -259,6 +259,8 @@ ele usa peças mecânicas e são um disco e o braço do HD que trabalha como 0 e
 
 **2OBS**: o HD pode acaba arranhando o disco e se caso acontecer pode acaba corrompendo algum arquivo
 
+**3OBS**: os arquivos acaba se espalhando durante um tempo e demora para carregar
+
 ## SSD
 
 ele usa chips, ele não tem peças mecânicas, ele são mais rápidos do que o HD e tem **SSD NVME**
