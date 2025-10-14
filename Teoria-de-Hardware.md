@@ -183,6 +183,8 @@ As placa de vídeo tem algo chamado **PCI** que tem suas variações tipo 1.0, 2
 
 **Nº - Super - TI**
 
+**OBS:** cuidado ao escolher a placa de vídeo por causa do tamanho
+
 ### Placa de vídeo AMD:
 
 **Nº - XT - XTX** 
@@ -289,4 +291,4 @@ ele usa chips, ele não tem peças mecânicas, ele são mais rápidos do que o H
 
 **OBS**: NÃO PEGA FONTE COM A CHAVINHA ATRÁS DELA DE 220v/110v
 
-**2OBS**: para você pegar uma fonte, você tem que ver a placa de vídeo e ver especificações complete, ver quando ela vai utilizar no 100% (geralmente é no mostra no final)
+**2OBS**: para você pegar uma fonte, você tem que ver a placa de vídeo e ver especificações complete, ver quando ela vai utilizar no 100% (geralmente é no mostra no final) e se coloca fonte errada o pc vai fica reiniciando o pc toda vez que inicia um jogo
