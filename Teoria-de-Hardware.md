@@ -281,10 +281,12 @@ ele usa chips, ele não tem peças mecânicas, ele são mais rápidos do que o H
 
 ---
 
-# FONTE DE ALIMENTAÇÃO
+# FONTE DE ALIMENTAÇÃO (PSU)
 
 **Certificado**: 80 plus é mais fácil, Cybenetics é rigorosa
 
 **eficiência**: quanto menos eficiência a fonte precisa para energizar o PC melhor (ideal a fonte usar 50% de eficiência para energizar o PC)
 
 **OBS**: NÃO PEGA FONTE COM A CHAVINHA ATRÁS DELA DE 220v/110v
+
+**2OBS**: para você pegar uma fonte, você tem que ver a placa de vídeo e ver especificações complete, ver quando ela vai utilizar no 100% (geralmente é no mostra no final)
