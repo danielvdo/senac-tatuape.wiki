@@ -294,3 +294,5 @@ Tem fontes que tem tamanho que é ATX SFX e SFX-L
 **OBS**: NÃO PEGA FONTE COM A CHAVINHA ATRÁS DELA DE 220v/110v
 
 **2OBS**: para você pegar uma fonte, você tem que ver a placa de vídeo e ver especificações complete, ver quando ela vai utilizar no 100% (geralmente é no mostra no final) e se coloca fonte errada o pc vai fica reiniciando o pc toda vez que inicia um jogo
+
+**3OBS**: você pode fazer teste da fonte no multímetro ou no power supply tester para ver se está funcionando a fonte
