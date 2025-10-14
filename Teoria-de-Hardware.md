@@ -285,6 +285,8 @@ ele usa chips, ele não tem peças mecânicas, ele são mais rápidos do que o H
 
 # FONTE DE ALIMENTAÇÃO (PSU)
 
+Tem fontes que tem tamanho que é ATX SFX e SFX-L
+
 **Certificado**: 80 plus é mais fácil, Cybenetics é rigorosa
 
 **eficiência**: quanto menos eficiência a fonte precisa para energizar o PC melhor (ideal a fonte usar 50% de eficiência para energizar o PC)
