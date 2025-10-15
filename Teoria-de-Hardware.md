@@ -295,6 +295,8 @@ Vermelhos = 5W OBS: liga o HD e alimenta a memória
 
 Laranja = 3.3W OBS: liga um HD, SSD e memória e placa de video
 
+## Detalhes:
+
 **Certificado**: 80 plus é mais fácil, Cybenetics é rigorosa
 
 **eficiência**: quanto menos eficiência a fonte precisa para energizar o PC melhor (ideal a fonte usar 50% de eficiência para energizar o PC)
