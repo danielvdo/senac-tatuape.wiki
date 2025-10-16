@@ -243,6 +243,8 @@ A memoria ram fica mexendo no processador, placa de vídeo e principalmente arma
 
 **CL** = é circulação que a memoria ram procura informação e entrega, exemplo: CL16, 16-20-20
 
+[CL e MHz de Memoria ram](https://docs.google.com/spreadsheets/d/1l-BxyAA6l6RHYf9BQf5-X5FML7PBmtrZ/edit?pli=1&gid=186526545#gid=186526545)
+
 ---
 
 # ARMAZENAMENTO
