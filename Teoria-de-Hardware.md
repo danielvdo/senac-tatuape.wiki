@@ -313,4 +313,6 @@ Laranja = 3.3W OBS: liga um HD, SSD e memória e placa de video
 
 # OS (Ordem de Serviço)
 
-**!!SEMPRE ANOTA TUDO SOBRE O PC DO CLIENTE PARA NÃO TER PROBLEMAS!!**
+### ATENÇÃO
+
+**SEMPRE ANOTA TUDO SOBRE O PC DO CLIENTE PARA NÃO TER PROBLEMAS**
