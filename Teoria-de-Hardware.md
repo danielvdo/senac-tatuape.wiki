@@ -308,3 +308,9 @@ Laranja = 3.3W OBS: liga um HD, SSD e memória e placa de video
 **2OBS**: para você pegar uma fonte, você tem que ver a placa de vídeo e ver especificações complete, ver quando ela vai utilizar no 100% (geralmente é no mostra no final) e se coloca fonte errada o pc vai fica reiniciando o pc toda vez que inicia um jogo
 
 **3OBS**: você pode fazer teste da fonte no multímetro ou no power supply tester para ver se está funcionando a fonte
+
+---
+
+# OS (Ordem de Serviço)
+
+**!!SEMPRE ANOTA TUDO SOBRE O PC DO CLIENTE PARA NÃO TER PROBLEMAS!!**
