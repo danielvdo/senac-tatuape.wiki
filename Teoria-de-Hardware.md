@@ -337,3 +337,9 @@ O **ISO** é um arquivo de CD para instalação
 64-Bits: é para pc modernos
 
 O sistemas que tem hoje em dia é Linux e Windows
+
+### Drivers
+
+Os drivers são algo para ajudar o Windows a entender qual é a função do hardware, exemplo: placa de vídeo, processador, teclado e etc
+
+Para saber se o driver não estiver instalado ou estiver incompleto, ver no gerenciador de dispositivo e se não tiver exclamação amarelo ou algo padrão
