@@ -328,11 +328,12 @@ check list serve para tenta achar o diagnostico do pc, faz uma lista de quais po
 ---
 
 # Sistema Operacional
-quando for baixa o Windows ou qualquer coisa no PC do cliente **NÃO** pega o **ISO** pega o criar media, pega um pen-drive que necessita e coloca o arquivo no pen-drive e coloca no topo para instalar
+quando for baixa o Windows ou qualquer coisa no PC do cliente **NÃO** pega o **ISO** pega o criar mídia, pega um pen-drive de algum GB que necessita e coloca o arquivo no pen-drive e coloca no topo para instalar
 
 O **ISO** é um arquivo de CD para instalação
 
 32-Bits: é mais para o PC antigos
 
-64-Bits: pc mordernos
+64-Bits: é para pc modernos
 
+O sistemas que tem hoje em dia é Linux e Windows
