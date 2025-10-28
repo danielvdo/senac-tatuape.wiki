@@ -325,3 +325,14 @@ check list serve para tenta achar o diagnostico do pc, faz uma lista de quais po
 
 ![Fluxograma-Trabalho](https://github.com/user-attachments/assets/d282d6f1-5064-4a01-87ae-d6e65c9a2c16)
 
+---
+
+# Sistema Operacional
+quando for baixa o Windows ou qualquer coisa no PC do cliente **NÃO** pega o **ISO** pega o criar media, pega um pen-drive que necessita e coloca o arquivo no pen-drive e coloca no topo para instalar
+
+O **ISO** é um arquivo de CD para instalação
+
+32-Bits: é mais para o PC antigos
+
+64-Bits: pc mordernos
+
