@@ -321,6 +321,8 @@ Laranja = 3.3W OBS: liga um HD, SSD e memória e placa de video
 
 check list serve para tenta achar o diagnostico do pc, faz uma lista de quais possibilidade que o pc está com erro e vai dos erros mais fácil até o mais difícil de acontecer no pc
 
+**OBS**: sempre coloca alguns dias de adiantado 2 ou a 3 dias para ter cuidado com os imprevistos 
+
 #### Exemplo:
 
 ![Fluxograma-Trabalho](https://github.com/user-attachments/assets/d282d6f1-5064-4a01-87ae-d6e65c9a2c16)
