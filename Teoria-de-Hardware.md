@@ -171,7 +171,7 @@ As placa de vídeo tem algo chamado **PCI** que tem suas variações tipo 1.0, 2
 
 **EXEMPLO**: tenho uma placa de vídeo com 3.0 de PCI e eu coloca em uma placa mãe que tem 2.0 eu vou perder desempenho, agora se eu coloca no 4.0 não vai ser ideal, mas vai sobrar
 
-**XX50** = entrada (básico)f
+**XX50** = entrada (básico)
 
 **XX60** = intermédio (bom)
 
@@ -263,7 +263,7 @@ A memoria ram fica mexendo no processador, placa de vídeo e principalmente arma
 
 ele usa peças mecânicas e são um disco e o braço do HD que trabalha como 0 e 1 (código binário), pode ser para fazer backup
 
-**NVR**: tem alguns HD que usa para câmera e o foco deles é mais para gravar do que ler NVR
+**NVR**: HD para camera
 
 **NAS**: serve para armazenar rede
 
