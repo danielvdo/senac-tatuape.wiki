@@ -201,3 +201,25 @@ https://www.youtube.com/watch?v=VBxmsmPK60s
 ### 07_ Envio de toda a documentação para a o Github
 
 	a - Enviar as documentações da aula para o respositório do curso
+
+---
+
+# Linux
+
+**Objetivo da aula de hoje: 05/11/2025**
+
+### 01_ Se autenticar com a sua conta no Github
+
+### 02_ Material das aulas de GNU/Linux Desktop
+https://github.com/vaamonde/dell-linuxmint
+
+### 03_ Material das aulas na Rede SENAC-TAT
+T:\Publica\!!!!!!!RobsonVaamonde\LinuxMint
+
+#04_ Material Extra de Estudos de GNU/Linux
+a) Guia Foca: https://guiafoca.org/
+b) SS64: https://ss64.com/
+c) Aurelio: https://aurelio.net/
+d) DistroWatch: https://distrowatch.com/
+
+### 04_ Copiar a ISO do Linux Mint 22.2 para o seu computador
