@@ -216,7 +216,7 @@ https://github.com/vaamonde/dell-linuxmint
 ### 03_ Material das aulas na Rede SENAC-TAT
 T:\Publica\!!!!!!!RobsonVaamonde\LinuxMint
 
-#04_ Material Extra de Estudos de GNU/Linux
+### 04_ Material Extra de Estudos de GNU/Linux
 a) Guia Foca: https://guiafoca.org/
 b) SS64: https://ss64.com/
 c) Aurelio: https://aurelio.net/
