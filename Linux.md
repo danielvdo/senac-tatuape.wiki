@@ -196,9 +196,8 @@ Vídeo: https://www.youtube.com/watch?v=klIKuVGRHmM
 Link: https://github.com/vaamonde/python3/blob/main/01-introduction/02-git-gthub.md
 
 Vídeo: https://www.youtube.com/watch?v=VBxmsmPK60s
-------------------------------------------
 
-## 01) Configuração do Git Local
+## 10) Configuração do Git Local
 
 git clone: clonar o repositório
 
