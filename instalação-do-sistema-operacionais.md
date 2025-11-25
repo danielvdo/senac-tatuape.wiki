@@ -7,7 +7,7 @@
 
 site: https://linuxmint.com/download.php
 
-1- você coloca o pendrive onde está o linux
+1- você coloca o pendrive do linux mint 
 
 2- depois reinicia e coloca para inicia no pendrive
 
@@ -21,4 +21,6 @@ site: https://linuxmint.com/download.php
 
 site: https://www.microsoft.com/pt-br/software-download/windows11
 
-1-
+1- coloca o pendrive do windows 11
+
+2- depois começa a instalação 
