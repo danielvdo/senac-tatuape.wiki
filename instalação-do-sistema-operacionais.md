@@ -23,4 +23,28 @@ site: https://www.microsoft.com/pt-br/software-download/windows11
 
 1- coloca o pendrive do windows 11
 
-2- depois começa a instalação 
+2- depois começa a instalação você vai aceitando até chega nas escolhas das versões do windows 11
+
+3- depois só aceita os termos de licença, mas caso se não tiver requisitos para windows 11, volta para opções de versões do windows 11 ou fica nas versões do windows 11 e fazer umas etapas
+
+## Etapas para instala o windows 11 sem requisitos
+faz o comando **shift+F10** 
+
+após fazer esse comando você vai abrir o CMD (comandos), digita **regedit** e executa no registro do windows busca o **HKey_Local_machine --> SYSTEM --> SETUP** e clica botão direito do mouse no SETUP e cria uma chave de nome: LabConfig
+
+após criar você vai no lado direito onde está os arquivos e vai cria uns valor **DWORD (32bits)** são:
+
+**ByPassTPMCheck**
+
+**ByPassSecureBootCheck**
+
+**ByPassRAMCheck**
+
+**ByPassStorageCheck**
+
+**ByPassCPUCheck**
+
+ao criar todos eles clique botão direito em todos e modifica eles para o valor 1
+
+4- limpa os HD/SSD e instala o windows 11 
+
