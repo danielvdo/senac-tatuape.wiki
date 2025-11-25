@@ -48,5 +48,5 @@ ao criar todos eles clique botão direito em todos e modifica eles para o valor 
 
 4- limpa os HD/SSD e instala o windows 11 
 
-5- depois está pronto o windows 11 e pode remove o pendrive
+5- após instala o windows 11 e tirar o pendrive, vai até no wifi onde ele pede para instalar os drivers e faz o **shift+F10** e coloca oobe\bypassnro e depois vai normalmente, mas quando chega parte do wifi de novo coloca que não tem internet
 
