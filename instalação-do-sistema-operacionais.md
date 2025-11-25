@@ -1,3 +1,8 @@
+# Observações
+
+1- sempre cria mídia nos sistemas operacionais e coloca no pendrive
+
+
 # linux mint
 
 1- você coloca o pendrive onde está o linux
@@ -12,3 +17,4 @@
 
 # Windows 11
 
+1-
