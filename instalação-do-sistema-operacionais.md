@@ -5,6 +5,8 @@
 
 # linux mint
 
+site: https://linuxmint.com/download.php
+
 1- você coloca o pendrive onde está o linux
 
 2- depois reinicia e coloca para inicia no pendrive
@@ -16,5 +18,7 @@
 5- depois tira o pendrive e o linux mint vai está pronto para utilizar
 
 # Windows 11
+
+site: https://www.microsoft.com/pt-br/software-download/windows11
 
 1-
