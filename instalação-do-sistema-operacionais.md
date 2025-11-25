@@ -48,3 +48,5 @@ ao criar todos eles clique botão direito em todos e modifica eles para o valor 
 
 4- limpa os HD/SSD e instala o windows 11 
 
+5- depois está pronto o windows 11 e pode remove o pendrive
+
