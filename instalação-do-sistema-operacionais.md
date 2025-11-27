@@ -57,3 +57,9 @@ ao criar todos eles clique botão direito em todos e modifica eles para o valor 
 
 1- ir em **edita plano energia** e depois ir em **alterar configurações de energia avançado** e deixa deixa **alto desempenho** e deixa o **disco rígido 0**, após fazer isso você vai em **escolher a função dos botões de energia**
 
+2- no **gerenciador de tarefas**, vai em inicializar, **desabilite todos** e deixa apenas o **windows defender**
+
+3- vai em personalização nas configurações e depois em **cores**, deixa **efeitos transparência** em desativado
+
+4- vai em configurações --> sobre e vai em **configurações avançadas do sistema** em remoto deixa assistência remota desativado a caixa, depois vá em proteção do sistema e em **configurar** deixa restaura configurações em desativado, após isso vai em avançados --> desempenho desativa tudo até em **Habilita o Peek** são 8 primeiros
+
