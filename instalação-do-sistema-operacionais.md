@@ -2,7 +2,9 @@
 
 1- sempre cria mídia nos sistemas operacionais e coloca no pendrive
 
-2- após sempre instalar os sistemas operacionais, sempre baixe os drivers e deixe otimizado
+2- após sempre instalar os sistemas operacionais, sempre atualiza, baixe os drivers e deixe otimizado
+
+3- você sempre atualiza primeiro o sistema operacional e depois abaixe os drivers
 
 # linux mint
 
