@@ -61,5 +61,7 @@ ao criar todos eles clique botão direito em todos e modifica eles para o valor 
 
 3- vai em personalização nas configurações e depois em **cores**, deixa **efeitos transparência** em desativado
 
-4- vai em configurações --> sobre e vai em **configurações avançadas do sistema** em remoto deixa assistência remota desativado a caixa, depois vá em proteção do sistema e em **configurar** deixa restaura configurações em desativado, após isso vai em avançados --> desempenho desativa tudo até em **Habilita o Peek** são 8 primeiros
+4- vai em configurações --> sobre e vai em **configurações avançadas do sistema** em remoto deixa assistência remota desativado a caixa, depois vá em proteção do sistema e em **configurar** deixa restaura configurações em desativado, após isso vai em avançados --> desempenho desativa tudo até em **Habilita o Peek** são 8 primeiros depois vai em **avançado** --> **memoria virtual** clica em alterar e desativa em **gerenciar automaticamente o tamanho do arquivo** depois em **tamanho personalizado** no tamanho inicial e no máximo coloca mesma quantidade, exemplo: se for 8000mb no inicial, no máximo vai ser 8000 também
+
+**OBS: na memoria virtual só faz isso se tiver 8gb ou menos, se tu tiver 16gb não precisa fazer isso**
 
