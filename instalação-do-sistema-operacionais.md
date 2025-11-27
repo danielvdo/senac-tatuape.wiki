@@ -51,5 +51,9 @@ ao criar todos eles clique botão direito em todos e modifica eles para o valor 
 
 4- limpa os HD/SSD e instala o windows 11 
 
-5- após instala o windows 11 e tirar o pendrive, vai até no wifi onde ele pede para instalar os drivers e faz o **shift+F10** e coloca oobe\bypassnro e depois vai normalmente, mas quando chega parte do wifi denovo, coloca que não tem internet e pronto o seu windows 11
+5- após instala o windows 11 e tirar o pendrive, vai até no wifi onde ele pede para instalar os drivers e faz o **shift+F10** e coloca oobe\bypassnro e depois vai normalmente, mas quando chega parte do wifi de novo, coloca que não tem internet e pronto o seu windows 11
+
+### otimização do windows 11/10
+
+1- ir em **edita plano energia** e depois ir em **alterar configurações de energia avançado** e deixa deixa **alto desempenho** e deixa o **disco rígido 0**, após fazer isso você vai em **escolher a função dos botões de energia**
 
