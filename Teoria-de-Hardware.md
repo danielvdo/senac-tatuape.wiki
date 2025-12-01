@@ -233,9 +233,9 @@ A memoria ram fica mexendo no processador, placa de vídeo e principalmente arma
 
 **Duel channel** = serve para duas memoria ram trabalha simultaneamente
 
-**OBS**: se uma pessoa coloca uma memoria ram é plausível para caso ele não tenha dinheiro para coloca outra no momento e então ele pode faze upgrade mais a frente
+**OBS**: se uma pessoa coloca uma memoria ram, é plausível para caso ele não tenha dinheiro para coloca outra no momento e  ele pode fazer upgrade mais a frente
 
-**2OBS**: ter uma frequência diferente pode dar problemas exemplo: uma frequência alta e uma frequência baixa, a frequência alta vai diminui para ter uma sincronização
+**2OBS**: ter uma frequência diferente pode dar problemas, exemplo: uma frequência alta e uma frequência baixa, a frequência alta vai diminui para ter uma sincronização
 
 **Rank** (chips): single rank é melhor que dual rank, para não ter uma interferência
 
