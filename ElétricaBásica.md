@@ -71,7 +71,7 @@ Para converter para *Megabytes por segundo (MB/s)*, basta dividir por 8.
 600 Mbps/s ÷ 8 = 75 MB/s
 
 Portanto:
-> *1 MB/s = 8 Mb/s*
+> *1 MB/s = 8 MB/s*
 
 ---
 
