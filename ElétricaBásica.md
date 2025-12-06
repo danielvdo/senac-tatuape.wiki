@@ -68,7 +68,7 @@ A velocidade da internet é sempre medida em *Megabits por segundo (Mb/s)*.
 Para converter para *Megabytes por segundo (MB/s)*, basta dividir por 8.
 
 ### Exemplo
-600 Mb/s ÷ 8 = 75 MB/s
+600 Mbps/s ÷ 8 = 75 MB/s
 
 Portanto:
 > *1 MB/s = 8 Mb/s*
