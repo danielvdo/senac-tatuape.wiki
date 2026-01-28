@@ -21,3 +21,12 @@ ICMP - PING ----> TESTE A REDE
 **TFT** ---> protocolo de transferência de arquivo
 
 **NTP** ---> sincroniza horário das maquinas (computador)
+
+---
+### IPS SOBRE ELES
+
+**IP fixo** ---> você configura manualmente, numero por numero
+
+**IP dinamico** ---> configura automaticamente
+
+**Conflito de IP** ---> quando o IP não reconhece
