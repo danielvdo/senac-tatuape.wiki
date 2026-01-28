@@ -32,3 +32,11 @@ ICMP - PING ----> TESTE A REDE
 **Conflito de IP** ---> quando o IP não reconhece
 
 **DCP** DCP entra os pacotes em segurança
+
+**HTTP/HTTPS** --> vai para porta 80 (que é a internet)
+
+**SMTP/IMAP/POP3** --- porta 143 - TCP
+
+**TFP** ---> porta 69 --- TCP (para ele entregar os arquivos)
+
+**DNS** ---> porta 53 ---- UDP/TCP
