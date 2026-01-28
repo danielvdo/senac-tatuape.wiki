@@ -30,3 +30,5 @@ ICMP - PING ----> TESTE A REDE
 **IP dinamico** ---> configura automaticamente
 
 **Conflito de IP** ---> quando o IP não reconhece
+
+**DCP** DCP entra os pacotes em segurança
