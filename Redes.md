@@ -63,4 +63,4 @@ ICMP - PING ----> TESTE A REDE
 
 **OBS**: Estamos trabalhando mais 3,4 e 7
 
-**Dicas:** primeiro ping
+**Dicas:** primeiro fazer ping antes de fazer qualquer coisa para saber quais maquinas não está ping funcionando
