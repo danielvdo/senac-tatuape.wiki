@@ -10,7 +10,7 @@ ICMP - PING ----> TESTE A REDE
 
 **UDP** ---> pacotes que acontece em tempo real, entrega de forma rápida
 
-**SMTO** --> protocolo  que enviar e-mails
+**SMTP** --> protocolo  que enviar e-mails
 
 **IMAP** --> protocolo que recebe e-mails
 
