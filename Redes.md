@@ -45,7 +45,7 @@ ICMP - PING ----> TESTE A REDE
 
 ### PROBLEMAS
 
-**CAMADA OSI**
+**CAMADAS OSI**
 
 1- **Física** (Cabo, Wifi)
 
@@ -60,3 +60,5 @@ ICMP - PING ----> TESTE A REDE
 6- **Apresentação** (Imagens, Textos)
 
 7- **Aplicação** (Https, DNS, SMTP) 
+
+**OBS**: Estamos trabalhando mais 3,4 e 7
