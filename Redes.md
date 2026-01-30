@@ -40,3 +40,23 @@ ICMP - PING ----> TESTE A REDE
 **TFP** ---> porta 69 --- TCP (para ele entregar os arquivos)
 
 **DNS** ---> porta 53 ---- UDP/TCP
+
+---
+
+### PROBLEMAS
+
+**CAMADA OSI**
+
+1- **Física** (Cabo, Wifi)
+
+2- **Enlance** (Ethernet)
+
+3- **Rede** (Ip,ICMP, Ping)
+
+4- **Transporte** (TCP/UDP)
+
+5- **Sessão** (Logon)
+
+6- **Apresentação** (Imagens, Textos)
+
+7- **Aplicação** (Https, DNS, SMTP) 
