@@ -1,6 +1,4 @@
-# SOBRE ROTEADOR WI-FI
-
-## Velocidade de Internet
+# Velocidade de Internet
 
 A velocidade da internet é sempre medida em *Megabits por segundo (Mb/s)*.  
 Para converter para *Megabytes por segundo (MB/s)*, basta dividir por 8.
