@@ -35,15 +35,20 @@
 
 **Conflito de IP** ---> quando o IP não reconhece
 
-**DCP** DCP entra os pacotes em segurança
+**DCP** ---> DCP entra os pacotes em segurança
 
-**HTTP/HTTPS** --> vai para porta 80 (que é a internet)
+---
+### Portas
+
+**HTTP/HTTPS** --> vai para porta 80 (que é a internet) ---- TCP
 
 **SMTP/IMAP/POP3** --- porta 143 - TCP
 
-**TFP** ---> porta 69 --- TCP (para ele entregar os arquivos)
+**TFTP** ---> porta 69 --- TCP (para ele entregar os arquivos)
 
 **DNS** ---> porta 53 ---- UDP/TCP
+
+**SSH** ---> porta 22 ---- TCP
 
 ---
 
