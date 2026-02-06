@@ -9,14 +9,10 @@ Para converter para *Megabytes por segundo (MB/s)*, basta dividir por 8.
 Portanto:
 > *1 MB/s = 8 MB/s*
 
----
-
 ## Download e Upload
 
 - *Download* e *Upload* equilibrados são essenciais para *jogos online*.  
 - Para *transmissões ao vivo (lives), o **upload* deve ser *alto* para evitar travamentos.  
-
----
 
 ## Tipo de Conexão
 
@@ -27,20 +23,17 @@ Entretanto, o desempenho pode variar conforme a *operadora*.
 - *Problemas na fibra:* responsabilidade da *operadora*.  
 - *Problemas na rede interna (LAN):* responsabilidade do *usuário*.
 
----
 
 ## Velocidades Comuns
 
 - *São Paulo:* velocidades acima de *500 Mb/s* são comuns.  
 - *Outras regiões:* *100 Mb/s* já é considerado bom desempenho.
 
----
 
 # Cabos de Rede (CAT)
 
 “CAT” significa *Categoria*. Cada tipo define velocidade máxima e qualidade de transmissão.
 
----
 
 ## *CAT5e*
 - *Tipo:* cabo mais antigo, porém eficiente.  
@@ -53,7 +46,6 @@ Entretanto, o desempenho pode variar conforme a *operadora*.
   - 4 pares de fios (8 fios no total).  
   - Fácil de passar em conduítes.
 
----
 
 ## *CAT6*
 - *Tipo:* mais moderno e rápido.  
@@ -66,8 +58,6 @@ Entretanto, o desempenho pode variar conforme a *operadora*.
 
 > Para cabos acima de 100 metros, é necessário usar um *repetidor de sinal*.
 
----
-
 # Normas Internacionais
 
 ### *Padrão 568A*
@@ -78,7 +68,6 @@ Entretanto, o desempenho pode variar conforme a *operadora*.
 - *1 bit =* unidade básica de informação (base 2 → 0 e 1).  
 - *1 byte = 8 bits* (base 8).
 
----
 
 # Conectores RJ45
 
@@ -94,7 +83,6 @@ Use o conector *compatível com o tipo de cabo*:
 | 4 e 5 | Fone / GND | Telefonia ou aterramento |
 | 7 e 8 | GND | Aterramento |
 
----
 
 ## *Resumo*
 - 1 MB/s = 8 Mb/s  
@@ -103,13 +91,11 @@ Use o conector *compatível com o tipo de cabo*:
 - Cabos CAT5e e CAT6 têm funções parecidas, mas o CAT6 é mais rápido e resistente.  
 - Use conectores RJ45 corretos para evitar perda de sinal.
 
----
 
 # Normas de Cabeamento de Rede – T568A, T568B e Crossover
 
 As normas *T568A* e *T568B* definem a *ordem dos fios* dentro de um conector *RJ45, garantindo **padrão e compatibilidade* na montagem de cabos de rede Ethernet.
 
----
 
 ## O que são as normas T568A e T568B?
 
@@ -123,7 +109,6 @@ Essas normas padronizam a *disposição dos pares de fios* (de cores diferentes)
 - É a mais usada em *instalações comerciais e profissionais*.
 - É *obrigatória* para cabos *CAT6* e superiores.
 
----
 
 ## Importante
 
@@ -132,7 +117,6 @@ Essas normas padronizam a *disposição dos pares de fios* (de cores diferentes)
   Se começou com *T568B, mantenha **tudo em T568B*.  
 - *Nunca misture as duas normas* no mesmo sistema, pois isso pode causar falhas na comunicação de rede.
 
----
 
 ## Norma Crossover
 
@@ -147,7 +131,6 @@ Ela serve como *ferramenta de teste ou ligação direta* entre equipamentos.
 
 Isso faz com que os pares de *transmissão (TX)* e *recepção (RX)* se cruzem, permitindo a comunicação direta.
 
----
 
 ## Pinagem
 
@@ -158,21 +141,17 @@ Isso faz com que os pares de *transmissão (TX)* e *recepção (RX)* se cruzem, 
 
 No *cabo crossover, os fios de **TX e RX* são invertidos entre as pontas, possibilitando a troca direta de dados entre dois dispositivos sem intermediários.
 
----
-
 ## Dica Final
 
 - Use *T568B* em cabos *CAT6* e projetos novos.  
 - Mantenha *um único padrão* em todo o cabeamento.  
 - Utilize o *crossover* apenas para *testes ou conexões diretas* entre equipamentos.
 
----
 # Cabo Rollover (Console)
 
 O *cabo Rollover* é um tipo especial de cabo de rede usado, principalmente, para *conexões de console* em roteadores, switches e outros equipamentos de rede.  
 Ele é diferente do cabo padrão, pois suas conexões são *invertidas (em espelho)*.
 
----
 
 ## Estrutura do Cabo
 
@@ -181,7 +160,6 @@ Ele é diferente do cabo padrão, pois suas conexões são *invertidas (em espel
 
 Ou seja, os pinos são invertidos de ponta a ponta — o *pino 1* de um lado se conecta ao *pino 8* do outro, e assim por diante.
 
----
 
 ## Conectores
 
@@ -193,7 +171,6 @@ O cabo pode utilizar:
 - *M8V, Jack ou Keystone:*  
   Usados em painéis de rede ou tomadas modulares, garantindo melhor acabamento e organização.
 
----
 
 ## Dica Técnica
 
@@ -201,8 +178,6 @@ O cabo pode utilizar:
   - Rollover → fios completamente invertidos (espelhados).  
   - Crossover → apenas alguns fios trocam de posição (1↔3 e 2↔6).  
 - É muito utilizado para *configurações diretas* de equipamentos de rede via *porta console*.
-
----
 
 # Resumo
 
@@ -242,6 +217,7 @@ O cabo pode utilizar:
 **POP3** (post Office Protocol 3) ---> Receber Emails
 
 ---
+
 ### IPS SOBRE ELES
 
 **IP fixo** ---> você configura manualmente, numero por numero
@@ -253,6 +229,7 @@ O cabo pode utilizar:
 **DCP** ---> DCP entra os pacotes em segurança
 
 ---
+
 ### Portas
 
 **HTTP/HTTPS** --> vai para porta 80 (que é a internet) ---- TCP
@@ -265,7 +242,6 @@ O cabo pode utilizar:
 
 **SSH** ---> porta 22 ---- TCP
 
----
 
 # PROBLEMAS
 
