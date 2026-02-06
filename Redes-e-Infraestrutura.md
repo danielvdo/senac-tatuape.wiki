@@ -26,10 +26,6 @@
 
 **POP3** (post Office Protocol 3) ---> Receber Emails
 
-
-
-**
-
 ---
 ### IPS SOBRE ELES
 
