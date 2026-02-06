@@ -1,6 +1,6 @@
 ### PROTOCOLOS
 
-ICMP - PING ----> TESTE A REDE
+**ICMP** (**PING**) ---> teste de rede entre máquinas
 
 **HTTP** - protocolo de internet não seguro
 
