@@ -1,12 +1,12 @@
 ### PROTOCOLOS
 
-**ICMP** (**PING**) ---> teste de rede entre máquinas
+**ICMP** (PING) ---> teste de rede entre máquinas
 
-**HTTP** - protocolo de internet não seguro
+**HTTP** (HyperText Transfer Protocol) - protocolo de internet não seguro
 
-**HTTPS** - protocolo de internet seguro
+**HTTPS** (HyperText Transfer Protocol Secure) - protocolo de internet seguro
 
-**TCP** ---> protocolo que vai e vem - se encarrega de entregar o pacote, garante que o site vai abrir por completo
+**TCP** (Transmission Control Protocol) ---> protocolo que vai e vem - se encarrega de entregar o pacote, garante que o site vai abrir por completo
 
 **UDP** ---> pacotes que acontece em tempo real, entrega de forma rápida
 
@@ -18,9 +18,17 @@
 
 **DNS** ---> ele converte IP para nome ou inverso
 
-**TFT** ---> protocolo de transferência de arquivo
+**TFTP** (Trivial File Transfer Protocol) ---> protocolo de transferência de arquivo
 
-**NTP** ---> sincroniza horário das maquinas (computador)
+**NTP** (Network Time Protocol) ---> sincroniza horário das maquinas (computador)
+
+**SSH** (secure shell) ---> acesso remoto seguro a outro computador
+
+**POP3** (post Office Protocol 3) ---> Receber Emails
+
+
+
+**
 
 ---
 ### IPS SOBRE ELES
