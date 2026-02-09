@@ -93,20 +93,20 @@ Use o conector *compatível com o tipo de cabo*:
 - Use conectores RJ45 corretos para evitar perda de sinal.
 
 ---
-# Normas de Cabeamento de Rede – T568A, T568B e Crossover
+# Normas de Cabeamento de Rede – 568A, 568B e Crossover
 
-As normas *T568A* e *T568B* definem a *ordem dos fios* dentro de um conector *RJ45, garantindo **padrão e compatibilidade* na montagem de cabos de rede Ethernet.
+As normas *568A* e *568B* definem a *ordem dos fios* dentro de um conector *RJ45, garantindo **padrão e compatibilidade* na montagem de cabos de rede Ethernet.
 
 
-## O que são as normas T568A e T568B?
+## O que são as normas 568A e 568B?
 
 Essas normas padronizam a *disposição dos pares de fios* (de cores diferentes) em cabos de rede *CAT5e, **CAT6* e superiores.
 
-## Norma T568A
+## Norma 568A
 - É a mais comum em *instalações residenciais*.
 - Utilizada por padrão em *cabos CAT5e*.
 
-## Norma T568B
+## Norma 568B
 - É a mais usada em *instalações comerciais e profissionais*.
 - É *obrigatória* para cabos *CAT6* e superiores.
 
@@ -114,8 +114,8 @@ Essas normas padronizam a *disposição dos pares de fios* (de cores diferentes)
 ## Importante
 
 - *Mantenha o mesmo padrão em todo o projeto.*  
-  Se o projeto começou com a *norma T568A, continue **tudo em T568A*.  
-  Se começou com *T568B, mantenha **tudo em T568B*.  
+  Se o projeto começou com a *norma 568A, continue **tudo em 568A*.  
+  Se começou com *568B, mantenha **tudo em T568B*.  
 - *Nunca misture as duas normas* no mesmo sistema, pois isso pode causar falhas na comunicação de rede.
 
 
@@ -127,8 +127,8 @@ Ela serve como *ferramenta de teste ou ligação direta* entre equipamentos.
 
 ## Configuração do Cabo Crossover
 
-- *Em uma ponta:* Norma *T568A*  
-- *Na outra ponta:* Norma *T568B*
+- *Em uma ponta:* Norma *568A*  
+- *Na outra ponta:* Norma *568B*
 
 Isso faz com que os pares de *transmissão (TX)* e *recepção (RX)* se cruzem, permitindo a comunicação direta.
 
@@ -144,7 +144,7 @@ No *cabo crossover, os fios de **TX e RX* são invertidos entre as pontas, possi
 
 ## Dica Final
 
-- Use *T568B* em cabos *CAT6* e projetos novos.  
+- Use *568B* em cabos *CAT6* e projetos novos.  
 - Mantenha *um único padrão* em todo o cabeamento.  
 - Utilize o *crossover* apenas para *testes ou conexões diretas* entre equipamentos.
 
