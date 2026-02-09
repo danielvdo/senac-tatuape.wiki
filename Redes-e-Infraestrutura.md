@@ -386,12 +386,11 @@ Uma rede simples pode ser criada ligando **dois computadores diretamente**.
 | `ipconfig /renew` | Solicita um novo IP ao DHCP. |
 | `ping <IP>` | Testa a conexão entre os dispositivos. |
 
----
 
 ## Conclusão
 Com o IPv4 configurado e o firewall ajustado, a rede local está pronta para testes e compartilhamento de arquivos de forma segura e direta.
 
----
+----
 
 # Sobre Dynamic Host Configuration Protocol (DHCP)
 
