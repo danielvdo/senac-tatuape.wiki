@@ -438,4 +438,6 @@ Ao configurar um servidor DHCP ou analisar uma rede, os endereços seguem uma hi
 | **Máscara** | `255.255.255.0` | Máscara padrão de Classe C |
 
 ---
-OBS: Ao configurar o DHCP no seu roteador, certifique-se de que o Gateway (`.1`) não esteja dentro da lista de IPs que o DHCP distribui, para evitar conflitos de endereço IP na rede!
+**OBS:** Ao configurar o DHCP no seu roteador, certifique-se de que o Gateway (`.1`) não esteja dentro da lista de IPs que o DHCP distribui, para evitar conflitos de endereço IP na rede!
+
+**OBS2:** se colocar o IP (`192.168.0.1`) no navegador, você vai para o site do roteador
