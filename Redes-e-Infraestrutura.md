@@ -444,4 +444,8 @@ Ao configurar um servidor DHCP ou analisar uma rede, os endereços seguem uma hi
 
 # Configuração do roteador
 
-para entra no site do roteador é só colocar `192.168.0.1` e você vai para o site do roteador para configurar
+- para entra no site do roteador é só colocar `192.168.0.1` e você vai para o site do roteador para configurar ele
+- você pode coloca senha ou troca, pode deixa os ip variando ou fixo
+
+### AVISO IMPORTANTE 
+Cuidado ao configurar o roteador, a responsabilidade da configuração é sua, se caso da algum der algum problema, reseta ou chame um tecnico 
