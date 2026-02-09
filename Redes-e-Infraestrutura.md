@@ -390,3 +390,53 @@ Uma rede simples pode ser criada ligando **dois computadores diretamente**.
 
 ## Conclusão
 Com o IPv4 configurado e o firewall ajustado, a rede local está pronta para testes e compartilhamento de arquivos de forma segura e direta.
+
+---
+
+# Sobre Dynamic Host Configuration Protocol (DHCP)
+
+---
+
+## O que é DHCP?
+O **DHCP** é um protocolo de serviço que automatiza a configuração de rede. Em vez de você ir em cada computador configurar o IP manualmente, o servidor DHCP (geralmente o roteador) "empresta" um endereço disponível para o dispositivo assim que ele se conecta.
+
+## Estrutura e Distribuição de IPs
+
+Ao configurar um servidor DHCP ou analisar uma rede, os endereços seguem uma hierarquia específica:
+
+### 1. Endereço de Rede (`192.168.0.0`)
+* **Função:** Identifica a rede em si.
+* **Uso:** Nenhum dispositivo pode usar este IP; ele serve apenas para fins de roteamento e identificação lógica da "rua" onde os dispositivos moram.
+
+### 2. Gateway Padrão (`192.168.0.1`)
+* **Função:** É a "porta de saída" da rede.
+* **Uso:** Geralmente é o endereço do seu **roteador**. Sempre que um computador quer acessar a internet ou outra rede, ele envia os dados para este endereço.
+
+### 3. Escopo/Range do DHCP (`192.168.0.2` até `192.168.0.254`)
+* **Função:** IPs disponíveis para os dispositivos.
+* **Uso:** São os endereços que o servidor DHCP pode distribuir para computadores, celulares, TVs e impressoras.
+* **Nota:** Se você configurar um IP manualmente (IP Estático), escolha um dentro desta faixa para garantir que ele consiga navegar.
+
+### 4. Máscara de Sub-rede (`255.255.255.0`)
+* **Função:** Define o tamanho da rede.
+* **Uso:** Esta máscara específica (conhecida como /24) indica que os três primeiros números do IP devem ser iguais (`192.168.0`) para que os aparelhos se comuniquem, permitindo até 254 dispositivos na mesma rede.
+
+### 5. Endereço de Broadcast (`192.168.0.255`)
+* **Função:** Comunicação em massa.
+* **Uso:** Quando um dispositivo precisa enviar uma informação para **todos** os outros na rede ao mesmo tempo, ele envia para este endereço. Também não pode ser atribuído a um computador específico.
+
+---
+
+## Resumo Visual da Configuração
+
+| Item | Endereço / Valor | Observação |
+| :--- | :--- | :--- |
+| **Rede** | `192.168.0.0` | Identificador da rede (reservado) |
+| **Gateway** | `192.168.0.1` | IP do Roteador |
+| **Primeiro IP DHCP** | `192.168.0.2` | Primeiro dispositivo conectado |
+| **Último IP DHCP** | `192.168.0.254` | Último dispositivo possível |
+| **Broadcast** | `192.168.0.255` | Aviso para todos (reservado) |
+| **Máscara** | `255.255.255.0` | Máscara padrão de Classe C |
+
+---
+OBS: Ao configurar o DHCP no seu roteador, certifique-se de que o Gateway (`.1`) não esteja dentro da lista de IPs que o DHCP distribui, para evitar conflitos de endereço IP na rede!
