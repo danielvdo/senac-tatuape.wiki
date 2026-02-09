@@ -29,7 +29,7 @@ Entretanto, o desempenho pode variar conforme a *operadora*.
 - *São Paulo:* velocidades acima de *500 Mb/s* são comuns.  
 - *Outras regiões:* *100 Mb/s* já é considerado bom desempenho.
 
-
+---
 # Cabos de Rede (CAT)
 
 “CAT” significa *Categoria*. Cada tipo define velocidade máxima e qualidade de transmissão.
@@ -58,6 +58,7 @@ Entretanto, o desempenho pode variar conforme a *operadora*.
 
 > Para cabos acima de 100 metros, é necessário usar um *repetidor de sinal*.
 
+---
 # Normas Internacionais
 
 ### *Padrão 568A*
@@ -68,7 +69,7 @@ Entretanto, o desempenho pode variar conforme a *operadora*.
 - *1 bit =* unidade básica de informação (base 2 → 0 e 1).  
 - *1 byte = 8 bits* (base 8).
 
-
+---
 # Conectores RJ45
 
 Use o conector *compatível com o tipo de cabo*:
@@ -91,7 +92,7 @@ Use o conector *compatível com o tipo de cabo*:
 - Cabos CAT5e e CAT6 têm funções parecidas, mas o CAT6 é mais rápido e resistente.  
 - Use conectores RJ45 corretos para evitar perda de sinal.
 
-
+---
 # Normas de Cabeamento de Rede – T568A, T568B e Crossover
 
 As normas *T568A* e *T568B* definem a *ordem dos fios* dentro de um conector *RJ45, garantindo **padrão e compatibilidade* na montagem de cabos de rede Ethernet.
@@ -147,6 +148,7 @@ No *cabo crossover, os fios de **TX e RX* são invertidos entre as pontas, possi
 - Mantenha *um único padrão* em todo o cabeamento.  
 - Utilize o *crossover* apenas para *testes ou conexões diretas* entre equipamentos.
 
+---
 # Cabo Rollover (Console)
 
 O *cabo Rollover* é um tipo especial de cabo de rede usado, principalmente, para *conexões de console* em roteadores, switches e outros equipamentos de rede.  
@@ -179,6 +181,7 @@ O cabo pode utilizar:
   - Crossover → apenas alguns fios trocam de posição (1↔3 e 2↔6).  
 - É muito utilizado para *configurações diretas* de equipamentos de rede via *porta console*.
 
+---
 # Resumo
 
 | Tipo de Cabo | Norma | Conexão | Uso Comum |
@@ -312,3 +315,78 @@ ROperadora(dhcp-config) #default-router 192.168.0.2
 ROperadora(dhcp-config) #dns-server 8.8.8.8
 ROperadora(dhcp-config) #
 ```
+
+---
+
+# IPv4 e Comunicação em Rede Local
+
+## 1. IPv4 — Conceito Básico
+O **IPv4 (Internet Protocol versão 4)** é o protocolo responsável por identificar dispositivos em uma rede por meio de endereços numéricos.
+
+* **Capacidade:** Aproximadamente 4,3 bilhões de endereços.
+* **Uso:** Essencial para redes locais (LAN).
+* **Compatibilidade:** Windows 10, Windows 11 e sistemas legados.
+
+> **Analogia:** O IPv4 funciona como o **número de uma casa**. Sem ele, não é possível entregar cartas (dados) corretamente.
+
+---
+
+## 2. Rede Local com Cabo Cross Over
+Uma rede simples pode ser criada ligando **dois computadores diretamente**.
+
+* **Cabo Cross Over:** Cruza os sinais de envio e recebimento.
+* **Vantagem:** Dispensa o uso de roteadores ou switches para conexões ponto a ponto.
+
+
+
+[Image of ethernet crossover cable wiring diagram]
+
+
+---
+
+## 3. Configurando IPv4 Manualmente no Windows
+
+### Acessar as Configurações de Rede
+1. Na barra de tarefas, clique em **“Exibir conexões de rede”**.
+2. Clique com o botão direito em **Ethernet** → **Propriedades**.
+
+### Configurar o IPv4
+1. Selecione **Protocolo IP versão 4 (IPv4)** → **Propriedades**.
+2. Marque **“Usar o seguinte endereço IP”**.
+3. Preencha:
+    * **Endereço IP:** `192.168.0.X` (X entre 1 e 254).
+    * **Máscara de sub-rede:** `255.255.255.0`.
+    * **Gateway:** Deixe em branco.
+
+### Desativar o IPv6 (Opcional)
+* Desmarque a opção **Protocolo IP versão 6 (IPv6)** na lista para simplificar a comunicação.
+
+---
+
+## 4. Conectando e Testando a Rede
+
+### Exemplo de Configuração
+* **PC 1:** `192.168.0.10`
+* **PC 2:** `192.168.0.20`
+
+### Liberando o Firewall (Ping)
+1. Vá em **Windows Defender Firewall** → **Configurações Avançadas**.
+2. Em **Regras de Entrada**, habilite:
+    * `Compartilhamento de Arquivos e Impressoras (Solicitação de Eco – ICMPv4-In)`
+
+---
+
+## 5. Comandos de Rede (Prompt de Comando)
+
+| Comando | Descrição |
+| :--- | :--- |
+| `ipconfig` | Exibe IP, máscara e gateway. |
+| `ipconfig /all` | Mostra detalhes como o Endereço MAC. |
+| `ipconfig /release` | Libera o endereço IP atual. |
+| `ipconfig /renew` | Solicita um novo IP ao DHCP. |
+| `ping <IP>` | Testa a conexão entre os dispositivos. |
+
+---
+
+## Conclusão
+Com o IPv4 configurado e o firewall ajustado, a rede local está pronta para testes e compartilhamento de arquivos de forma segura e direta.
