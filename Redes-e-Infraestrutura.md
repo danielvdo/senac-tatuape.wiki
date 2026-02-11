@@ -482,4 +482,10 @@ Abra o **Prompt de Comando (CMD)** e digite:
 É como devolver uma senha antiga e pegar uma nova na recepção.
 
 ### AVISO IMPORTANTE 
-Cuidado ao configurar o roteador, a responsabilidade da configuração é sua, se caso da algum der algum problema, reseta ou chame um tecnico 
+**Cuidado** ao configurar o roteador, a responsabilidade da configuração é sua, se caso da algum der algum problema, reseta ou chame um tecnico 
+
+Tudo isso serve para não dá problemas no **IP**, exemplos:
+
+* Montar redes corretamente
+* Evitar conflitos de IP
+* Gerenciar dispositivos com mais controle e eficiência
