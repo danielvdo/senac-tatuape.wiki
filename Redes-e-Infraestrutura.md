@@ -447,5 +447,39 @@ Ao configurar um servidor DHCP ou analisar uma rede, os endereços seguem uma hi
 - para entra no site do roteador é só colocar `192.168.0.1` e você vai para o site do roteador para configurar ele
 - você pode coloca senha ou troca, pode deixa os ip variando ou fixo
 
+---
+
+## Configuração DHCP no Windows (Cliente)
+
+1- Na barra de tarefas, pesquise por “Exibir conexões de rede”
+
+2- Clique com o botão direito em Ethernet → Propriedades
+
+3- Selecione Protocolo IP Versão 4 (TCP/IPv4) → Propriedades
+
+4- Marque:
+* Obter um endereço IP automaticamente
+* Obter o endereço dos servidores DNS automaticamente
+
+5- Clique em OK e feche todas as janelas
+
+---
+
+## Renovando o IP no Windows
+
+Abra o **Prompt de Comando (CMD)** e digite:
+
+``ipconfig /release``
+
+``ipconfig /renew``
+
+* O computador libera o IP antigo
+* Solicita um novo IP ao servidor DHCP
+* Após isso, você já terá um novo endereço IP
+
+**Analogia:**
+
+É como devolver uma senha antiga e pegar uma nova na recepção.
+
 ### AVISO IMPORTANTE 
 Cuidado ao configurar o roteador, a responsabilidade da configuração é sua, se caso da algum der algum problema, reseta ou chame um tecnico 
