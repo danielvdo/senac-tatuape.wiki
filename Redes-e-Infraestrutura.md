@@ -489,3 +489,11 @@ Tudo isso serve para não dá problemas no **IP**, exemplos:
 * Montar redes corretamente
 * Evitar conflitos de IP
 * Gerenciar dispositivos com mais controle e eficiência
+
+----
+
+# IPv4 e IPv6
+
+## IPS do IPv4
+<img width="386" height="147" alt="IPV4 - endereços privados" src="https://github.com/user-attachments/assets/120cbb12-9c81-4f78-ac53-70709ea33e28" />
+
