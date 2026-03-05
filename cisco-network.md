@@ -1,19 +1,19 @@
 # Módulo 1 — Fundamentos de Redes
 
-## 🎯 Ideia Principal
+🎯 Ideia Principal
 
 O curso **Fundamentos de Redes** ensina a base de como as redes funcionam (inclusive a Internet) e como configurar e resolver problemas em redes simples, especialmente em ambientes **SOHO (Small Office / Home Office)**.
 
 ---
 
-# 1️⃣ O que este curso ensina
+ 1️⃣ O que este curso ensina
 
 - Conceitos básicos de redes
 - Como dispositivos se conectam
 - Como configurar redes simples
 - Como diagnosticar problemas de conectividade
 
-### Dispositivos de rede
+Dispositivos de rede
 
 - Roteadores
 - Switches
@@ -30,7 +30,7 @@ Aprender redes é como aprender as **regras do trânsito** antes de dirigir.
 
 ---
 
-# 2️⃣ O que você será capaz de fazer
+ 2️⃣ O que você será capaz de fazer
 
 Ao terminar o curso você poderá:
 
@@ -52,7 +52,7 @@ Ao terminar o curso você poderá:
 
 ---
 
-# 🧠 Analogia de rede (condomínio)
+ 🧠 Analogia de rede (condomínio)
 
 | Elemento | Analogia |
 |--------|--------|
@@ -64,13 +64,13 @@ Ao terminar o curso você poderá:
 
 ---
 
-# 🌐 1.1 Tipos de Rede
+ 🌐 1.1 Tipos de Rede
 
 Redes funcionam como uma **linguagem universal**, permitindo comunicação entre dispositivos no mundo inteiro.
 
 Isso acontece porque existem **protocolos**.
 
-## Protocolos
+ Protocolos
 
 Protocolos são **regras de comunicação** que permitem que dispositivos diferentes se entendam.
 
@@ -93,7 +93,7 @@ Com o tempo:
 
 ---
 
-# 🌍 1.1.2 Tudo está online
+ 🌍 1.1.2 Tudo está online
 
 Hoje quase tudo está conectado à Internet.
 
@@ -117,7 +117,7 @@ Internet virou como **energia elétrica** — só percebemos quando falta.
 
 ---
 
-# 🌐 1.1.3 Quem é o dono da Internet?
+ 🌐 1.1.3 Quem é o dono da Internet?
 
 ❌ Ninguém é dono da Internet.
 
@@ -134,7 +134,7 @@ Internet = sistema de estradas
 
 ---
 
-# 📡 Meios de transmissão
+ 📡 Meios de transmissão
 
 Os dados viajam por diferentes meios:
 
@@ -154,23 +154,23 @@ Os dados viajam por diferentes meios:
 
 ---
 
-# 🖥️ 1.1.4 Redes locais
+ 🖥️ 1.1.4 Redes locais
 
 Redes podem variar de tamanho.
 
-## Pequenas redes
+ Pequenas redes
 
 Exemplo:
 
 - casa
 - pequenos escritórios
 
-## Redes médias
+ Redes médias
 
 - escolas
 - empresas
 
-## Redes grandes
+ Redes grandes
 
 - corporações
 - Internet
@@ -185,7 +185,7 @@ Exemplo:
 
 ---
 
-# 🏠 Redes SOHO
+ 🏠 Redes SOHO
 
 **SOHO = Small Office / Home Office**
 
@@ -197,7 +197,7 @@ Funções:
 
 ---
 
-# 🌍 Internet
+ 🌍 Internet
 
 A Internet conecta **milhões de redes locais**.
 
@@ -207,18 +207,18 @@ Por isso ela é chamada de:
 
 ---
 
-# 📱 1.1.5 Dispositivos móveis
+ 📱 1.1.5 Dispositivos móveis
 
 Dispositivos móveis são uma das formas mais comuns de acessar a Internet.
 
-## Exemplos
+ Exemplos
 
 - Smartphone
 - Tablet
 - Smartwatch
 - Smart glasses
 
-### Smartphone
+ Smartphone
 
 Funções:
 
@@ -233,13 +233,13 @@ Smartphone é um **canivete suíço digital**.
 
 ---
 
-# 🏠 1.1.6 Dispositivos domésticos conectados
+ 🏠 1.1.6 Dispositivos domésticos conectados
 
 Muitos dispositivos da casa podem se conectar à Internet.
 
 Isso faz parte da **IoT**.
 
-## Exemplos
+ Exemplos
 
 - câmeras
 - alarmes
@@ -255,7 +255,7 @@ Casa inteligente = **central de controle no celular**
 
 ---
 
-# 🌍 1.1.7 Outros dispositivos conectados
+ 🌍 1.1.7 Outros dispositivos conectados
 
 Além da casa, vários dispositivos usam Internet.
 
@@ -271,7 +271,7 @@ Podem:
 
 ---
 
-### RFID
+ RFID
 
 Etiquetas que identificam objetos por **radiofrequência**.
 
@@ -283,7 +283,7 @@ Usadas em:
 
 ---
 
-### Sensores e atuadores
+Sensores e atuadores
 
 Sensor:
 
@@ -306,7 +306,7 @@ Exemplo:
 
 ---
 
-# ❤️ Dispositivos médicos conectados
+ ❤️ Dispositivos médicos conectados
 
 Exemplos:
 
@@ -322,7 +322,7 @@ Eles podem:
 
 ---
 
-# 📊 1.2 Transmissão de dados
+ 📊 1.2 Transmissão de dados
 
 Dados são **informações que circulam pela rede**.
 
@@ -336,9 +336,9 @@ Você está transmitindo **dados**.
 
 ---
 
-# 📊 Tipos de dados pessoais
+ 📊 Tipos de dados pessoais
 
-## 1️⃣ Dados voluntários
+ 1️⃣ Dados voluntários
 
 Você fornece conscientemente.
 
@@ -350,7 +350,7 @@ Exemplos:
 
 ---
 
-## 2️⃣ Dados inferidos
+ 2️⃣ Dados inferidos
 
 São deduzidos a partir do comportamento.
 
@@ -361,7 +361,7 @@ Exemplos:
 
 ---
 
-## 3️⃣ Dados observados
+ 3️⃣ Dados observados
 
 São coletados automaticamente.
 
@@ -372,7 +372,7 @@ Exemplos:
 
 ---
 
-# 💻 1.2.2 O Bit
+ 💻 1.2.2 O Bit
 
 O **bit** é a menor unidade de informação.
 
@@ -385,7 +385,7 @@ Isso é chamado de **binário**.
 
 ---
 
-# Byte
+ Byte
 
 1 byte = 8 bits
 
@@ -397,7 +397,7 @@ Exemplo:
 
 ---
 
-# ASCII
+ ASCII
 
 Tabela que converte **bits em caracteres**.
 
@@ -407,19 +407,19 @@ Exemplo:
 
 ---
 
-# 📡 1.2.3 Transmissão de dados
+ 📡 1.2.3 Transmissão de dados
 
 Para viajar pela rede, os bits viram **sinais físicos**.
 
-## Tipos de mídia
+ Tipos de mídia
 
-### Cabo de cobre
+ Cabo de cobre
 Usa **eletricidade**.
 
-### Fibra óptica
+ Fibra óptica
 Usa **luz**.
 
-### Sem fio
+ Sem fio
 Usa **ondas de rádio**.
 
 ---
