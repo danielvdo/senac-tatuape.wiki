@@ -318,11 +318,38 @@ ROperadora(dhcp-config) #default-router 192.168.0.2
 ROperadora(dhcp-config) #dns-server 8.8.8.8
 ROperadora(dhcp-config) #
 
-*Comando para resetar o switch*
+*Comando para resetar*
 ROperadora# erase star
 ROperadora# reaload
 ...
 Switch>
+
+Switch> enable
+...
+*Comando para nome VLAN*
+
+Switch# conf t
+Switch(config)# vlan 2
+Switch(config-vlan)#name NOMEdaVLAN
+
+Switch(config-vlan)#end
+ou
+Switch(config-vlan)# "ctrl+Z"
+
+...
+*Comando para mostra informações da VLAN*
+
+Switch#
+
+Switch# Show Vlan Brief
+...
+*Comando para ver informações*
+
+Switch#
+
+Switch#Show RUN
+...
+
 ```
 
 **OSB:** você pode coloca um comando para adiciona os *ethernet* de uma vez exemplo do codigo: *Switch(config)# interface range fa0/1 até o valor que queria*
