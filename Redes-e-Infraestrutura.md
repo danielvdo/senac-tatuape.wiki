@@ -269,7 +269,7 @@ O cabo pode utilizar:
 **Dicas:** primeiro fazer ping antes de fazer qualquer coisa para saber quais maquinas não está ping funcionando
 
 ---
-## Exemplo de codigo para configurar o roteador 
+## Exemplo de codigo para configurar o roteador/switch
 
 ``` Would you like to enter the initial configuration dialog? [yes/no]: no
 Press RETURN to get started!
