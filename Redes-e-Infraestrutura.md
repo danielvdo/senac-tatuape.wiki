@@ -319,12 +319,15 @@ ROperadora(dhcp-config) #dns-server 8.8.8.8
 ROperadora(dhcp-config) #
 
 *Comando para resetar*
+
 ROperadora# erase star
+
 ROperadora# reaload
+
 ...
+
 Switch>
 
-Switch> enable
 ...
 *Comando para nome VLAN*
 
