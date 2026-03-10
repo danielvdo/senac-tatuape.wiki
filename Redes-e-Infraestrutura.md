@@ -352,7 +352,7 @@ Switch#Show RUN
 
 ```
 
-**OSB:** você pode coloca um comando para adiciona os *ethernet* de uma vez exemplo do codigo: *Switch(config)# interface range fa0/1 até o valor que queria*
+**OSB:** você pode coloca um comando para adiciona os *ethernet* de uma vez exemplo do codigo: **Switch(config)# interface range fa0/1 até o valor que queria**
 
 ---
 
