@@ -432,9 +432,8 @@ Com o IPv4 configurado e o firewall ajustado, a rede local está pronta para tes
 
 # Sobre Dynamic Host Configuration Protocol (DHCP)
 
----
 
-## O que é DHCP?
+### O que é DHCP?
 O **DHCP** é um protocolo de serviço que automatiza a configuração de rede. Em vez de você ir em cada computador configurar o IP manualmente, o servidor DHCP (geralmente o roteador) "empresta" um endereço disponível para o dispositivo assim que ele se conecta.
 
 ## Estrutura e Distribuição de IPs
