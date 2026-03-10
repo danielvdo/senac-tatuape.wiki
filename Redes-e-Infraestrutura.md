@@ -340,7 +340,7 @@ Switch(config-vlan)# "ctrl+Z"
 
 Switch(config)#interface range fastEthernet 0/1-(o valor que queria)
 
-Switch(config-if-range)#switchport acecess vlan (o numero do VLAN que você vai coloca)
+Switch(config-if-range)#switchport access vlan (o numero do VLAN que você vai coloca)
 
 Switch(config) end
 
