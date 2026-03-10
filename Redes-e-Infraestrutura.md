@@ -357,6 +357,14 @@ Switch#
 
 Switch#Show RUN
 ...
+Comando para salva as configurações
+
+Switch#wr
+
+Building configuration...
+[OK]
+
+Switch#
 
 ```
 ---
