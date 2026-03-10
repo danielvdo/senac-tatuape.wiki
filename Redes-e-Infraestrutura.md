@@ -274,6 +274,7 @@ O cabo pode utilizar:
 ``` Would you like to enter the initial configuration dialog? [yes/no]: no
 Press RETURN to get started!
 
+*Comando para coloca o login*
 Router>
 Router>enable
 Router#configure terminal
@@ -295,6 +296,7 @@ User Access Verification
 Username: cliente
 Password: 
 
+*Comando para coloca o Ethernet, IP e switch não cair*
 Router#configure terminal
 Enter configuration commands, one per lin. End with CNTL/Z
 Router(config) #hostname ROperadora
@@ -307,6 +309,7 @@ LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to up
 
 LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0, changed state to up
 
+*Comando para coloca o IP*
 ROperadora(config-if) #exit
 ROperadora(config) #ip dhcp excluded-address 192.168.0.2
 ROperadora(config) #ip dhcp pool operadora
@@ -314,7 +317,15 @@ ROperadora(dhcp-config) #network 192.168.0.0 255.255.255.0
 ROperadora(dhcp-config) #default-router 192.168.0.2
 ROperadora(dhcp-config) #dns-server 8.8.8.8
 ROperadora(dhcp-config) #
+
+*Comando para resetar o switch*
+ROperadora# erase star
+ROperadora# reaload
+...
+Switch>
 ```
+
+**OSB:** você pode coloca um comando para adiciona os *ethernet* de uma vez exemplo do codigo: Switch(config)# interface range fa0/1 até o valor que queria
 
 ---
 
