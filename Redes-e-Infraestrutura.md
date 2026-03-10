@@ -335,6 +335,14 @@ Switch(config-vlan)#name NOMEdaVLAN
 Switch(config-vlan)#end
 ou
 Switch(config-vlan)# "ctrl+Z"
+...
+*Comando para coloca enthernet no VLAN*
+
+Switch(config)#interface range fastEthernet 0/1-(o valor que queria)
+
+Switch(config-if-range)#switchport acecess vlan (o numero do VLAN que você vai coloca)
+
+Switch(config) end
 
 ...
 *Comando para mostra informações da VLAN*
@@ -351,9 +359,6 @@ Switch#Show RUN
 ...
 
 ```
-
-**OSB:** você pode coloca um comando para adiciona os *ethernet* de uma vez exemplo do codigo: **Switch(config)# interface range fa0/1 até o valor que queria**
-
 ---
 
 # IPv4 e Comunicação em Rede Local
