@@ -510,6 +510,7 @@ Uma rede simples pode ser criada ligando **dois computadores diretamente**.
 | `ipconfig /release` | Libera o endereço IP atual. |
 | `ipconfig /renew` | Solicita um novo IP ao DHCP. |
 | `ping <IP>` | Testa a conexão entre os dispositivos. |
+| `ping -t <IP>`| Testa a conexão entre os dispositivos até cancelar (CTRL+C). |
 
 
 ## Conclusão
