@@ -332,7 +332,7 @@ Switch>
 *Comando para nome VLAN*
 
 Switch# conf t
-Switch(config)# vlan 2
+Switch(config)# vlan (algum numero)
 Switch(config-vlan)#name NOMEdaVLAN
 
 Switch(config-vlan)#end
