@@ -274,7 +274,7 @@ O cabo pode utilizar:
 ``` Would you like to enter the initial configuration dialog? [yes/no]: no
 Press RETURN to get started!
 
-*Comando para coloca o login*
+**Comando para coloca o login**
 Router>
 Router>enable
 Router#configure terminal
@@ -296,7 +296,7 @@ User Access Verification
 Username: cliente
 Password: 
 
-*Comando para coloca o Ethernet, IP e switch não cair*
+**Comando para coloca o Ethernet, IP e switch não cair**
 Router#configure terminal
 Enter configuration commands, one per lin. End with CNTL/Z
 Router(config) #hostname ROperadora
@@ -309,7 +309,7 @@ LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to up
 
 LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0, changed state to up
 
-*Comando para coloca o IP*
+**Comando para coloca o IP**
 ROperadora(config-if) #exit
 ROperadora(config) #ip dhcp excluded-address 192.168.0.2
 ROperadora(config) #ip dhcp pool operadora
@@ -318,18 +318,16 @@ ROperadora(dhcp-config) #default-router 192.168.0.2
 ROperadora(dhcp-config) #dns-server 8.8.8.8
 ROperadora(dhcp-config) #
 
-*Comando para resetar*
+**Comando para resetar**
 
 ROperadora# erase star
 
 ROperadora# reaload
 
-...
-
-Switch>
+Switch> (ele volta para configuração de fabrica, no caso normal)
 
 ...
-*Comando para nome VLAN*
+**Comando para nome VLAN**
 
 Switch# conf t
 Switch(config)# vlan (algum numero)
@@ -339,28 +337,35 @@ Switch(config-vlan)#end
 ou
 Switch(config-vlan)# "ctrl+Z"
 ...
-*Comando para coloca enthernet no VLAN*
+**Comando para coloca enthernet no VLAN**
 
 Switch(config)#interface range fastEthernet 0/1-(o valor que queria)
 
 Switch(config-if-range)#switchport access vlan (o numero do VLAN que você vai coloca)
 
 Switch(config) end
+...
+**Comando para Switch/Roteador ir para outro Switch/Roteador (modo trunk)**
+
+Switch(config)#interface g0/1
+
+Switch(config-if)#switchport mode trunk 
+
 
 ...
-*Comando para mostra informações da VLAN*
+**Comando para mostra informações da VLAN**
 
 Switch#
 
 Switch# Show Vlan Brief
 ...
-*Comando para ver informações*
+**Comando para ver informações**
 
 Switch#
 
 Switch#Show RUN
 ...
-Comando para salva as configurações
+**Comando para salva as configurações**
 
 Switch#wr
 
