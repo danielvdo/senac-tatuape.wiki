@@ -269,113 +269,177 @@ O cabo pode utilizar:
 **Dicas:** primeiro fazer ping antes de fazer qualquer coisa para saber quais maquinas não está ping funcionando
 
 ---
-## Exemplo de codigo para configurar o roteador/switch
+# Cisco - Comandos Básicos (Router e Switch)
 
-``` Would you like to enter the initial configuration dialog? [yes/no]: no
+---
+
+### Inicialização do Router
+
+```text
+Would you like to enter the initial configuration dialog? [yes/no]: no
 Press RETURN to get started!
+```
 
-**Comando para coloca o login**
-Router>
-Router>enable
-Router#configure terminal
-Enter configuration commands, one per lin. End with CNTL/Z
-Router(config) #username cliente privilege 15 secret 123456
-Router(config) #line console 0
-Router(config-line) #login local
-Router(config-line) #exit
-Router(config) #exit
-Router#write memory
-Router#exit
+---
 
-Router con0 is now available
+### Login no Router
 
-Press RETURN to get started
+```bash
+Router> enable
+Router# configure terminal
+Router(config)# username cliente privilege 15 secret 123456
 
+Router(config)# line console 0
+Router(config-line)# login local
+Router(config-line)# exit
+
+Router(config)# exit
+Router# write memory
+Router# exit
+```
+
+Resultado:
+
+```text
 User Access Verification
 
 Username: cliente
-Password: 
+Password: 123456
+```
 
-**Comando para coloca o Ethernet, IP e switch não cair**
-Router#configure terminal
-Enter configuration commands, one per lin. End with CNTL/Z
-Router(config) #hostname ROperadora
-ROperadora(config) #interface gigabitEthernet 0/0
-ROperadora(config-if) #ip address 192.168.0.2 255.255.255.0
-ROperadora(config-if) #no shutdown
+---
 
-ROperadora(config-if) #
+# Configurar Ethernet e IP no Router
+
+```bash
+Router# configure terminal
+Router(config)# hostname ROperadora
+
+ROperadora(config)# interface gigabitEthernet 0/0
+ROperadora(config-if)# ip address 192.168.0.2 255.255.255.0
+ROperadora(config-if)# no shutdown
+```
+
+Status esperado:
+
+```text
 LINK-5-CHANGED: Interface GigabitEthernet0/0, changed state to up
-
 LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/0, changed state to up
+```
 
-**Comando para coloca o IP**
-ROperadora(config-if) #exit
-ROperadora(config) #ip dhcp excluded-address 192.168.0.2
-ROperadora(config) #ip dhcp pool operadora
-ROperadora(dhcp-config) #network 192.168.0.0 255.255.255.0
-ROperadora(dhcp-config) #default-router 192.168.0.2
-ROperadora(dhcp-config) #dns-server 8.8.8.8
-ROperadora(dhcp-config) #
+---
 
-**Comando para resetar**
+### Configurar DHCP
 
-ROperadora# erase star
+```bash
+ROperadora(config-if)# exit
 
-ROperadora# reaload
+ROperadora(config)# ip dhcp excluded-address 192.168.0.2
 
-Switch> (ele volta para configuração de fabrica, no caso normal)
+ROperadora(config)# ip dhcp pool operadora
+ROperadora(dhcp-config)# network 192.168.0.0 255.255.255.0
+ROperadora(dhcp-config)# default-router 192.168.0.2
+ROperadora(dhcp-config)# dns-server 8.8.8.8
+```
 
-...
-**Comando para nome VLAN**
+---
 
-Switch# conf t
-Switch(config)# vlan (algum numero)
-Switch(config-vlan)#name NOMEdaVLAN
+### Resetar Router
 
-Switch(config-vlan)#end
+```bash
+ROperadora# erase startup-config
+ROperadora# reload
+```
+
+---
+
+### Criar e Nomear VLAN
+
+```bash
+Switch# configure terminal
+
+Switch(config)# vlan 10
+Switch(config-vlan)# name NOMEdaVLAN
+
+Switch(config-vlan)# end
+```
+
 ou
-Switch(config-vlan)# "ctrl+Z"
-...
-**Comando para coloca enthernet no VLAN**
 
-Switch(config)#interface range fastEthernet 0/1-(o valor que queria)
+```
+CTRL + Z
+```
 
-Switch(config-if-range)#switchport access vlan (o numero do VLAN que você vai coloca)
+---
 
-Switch(config)#end
-...
-**Comando para Switch/Roteador ir para outro Switch/Roteador (modo trunk)**
+### Colocar Portas Ethernet na VLAN
 
-Switch(config)#interface g0/1
+```bash
+Switch(config)# interface range fastEthernet 0/1-10
 
-Switch(config-if)#switchport mode trunk 
+Switch(config-if-range)# switchport mode access
+Switch(config-if-range)# switchport access vlan 10
 
-Switch(config-if)#end
+Switch(config-if-range)# end
+```
+
+---
+
+### Configurar Trunk (Switch ↔ Switch / Router)
+
+```bash
+Switch(config)# interface g0/1
+Switch(config-if)# switchport mode trunk
+Switch(config-if)# end
+```
+
 ou
-CTRL+Z
-...
-**Comando para mostra informações da VLAN**
 
-Switch#
+```
+CTRL + Z
+```
 
-Switch# Show Vlan Brief
-...
-**Comando para ver informações**
+---
 
-Switch#
+### Mostrar Informações da VLAN
 
-Switch#Show RUN
-...
-**Comando para salva as configurações**
+```bash
+Switch# show vlan brief
+```
 
-Switch#wr
+---
 
+# Ver Configuração Atual
+
+```bash
+Switch# show running-config
+```
+
+ou
+
+```bash
+Switch# show run
+```
+
+---
+
+### Salvar Configuração
+
+```bash
+Switch# write memory
+```
+
+ou
+
+```bash
+Switch# wr
+```
+
+Resultado:
+
+```text
 Building configuration...
 [OK]
-
-Switch#
-
 ```
 ---
 
