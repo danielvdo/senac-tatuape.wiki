@@ -343,7 +343,7 @@ Switch(config)#interface range fastEthernet 0/1-(o valor que queria)
 
 Switch(config-if-range)#switchport access vlan (o numero do VLAN que você vai coloca)
 
-Switch(config) end
+Switch(config)#end
 ...
 **Comando para Switch/Roteador ir para outro Switch/Roteador (modo trunk)**
 
@@ -351,7 +351,9 @@ Switch(config)#interface g0/1
 
 Switch(config-if)#switchport mode trunk 
 
-
+Switch(config-if)#end
+ou
+CTRL+Z
 ...
 **Comando para mostra informações da VLAN**
 
