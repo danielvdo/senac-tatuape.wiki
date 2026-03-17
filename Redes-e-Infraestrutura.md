@@ -327,6 +327,20 @@ Password: 654321
 ```
 ---
 
+### Configuração de remover senha no Switch
+
+```
+SW(config)# no enable secret senha123
+```
+ou
+
+```
+SW(config)# no enable password senha123
+```
+
+
+---
+
 ### Configurar Ethernet e IP no Router
 
 ```bash
