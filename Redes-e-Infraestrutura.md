@@ -306,10 +306,28 @@ User Access Verification
 Username: cliente
 Password: 123456
 ```
+---
+### Configuração de Senha no Switch
 
+```bash
+SW(config)# enable secret senha123
+SW(config)# enable password senha123
+
+Switch(config)# line console 0
+Switch(config-line)# password 654321
+Switch(config-line)# login
+```
+
+Resultado:
+
+```text
+User Access Verification
+
+Password: 654321
+```
 ---
 
-# Configurar Ethernet e IP no Router
+### Configurar Ethernet e IP no Router
 
 ```bash
 Router# configure terminal
@@ -398,7 +416,55 @@ ou
 ```
 CTRL + Z
 ```
+---
 
+### Configuração de EtherChannel
+
+```bash
+SW-A(config)# interface range gigabitEthernet 0/1-2
+SW-A(config-if-range)# channel-group 1 mode active
+
+SW-B(config)# interface range gigabitEthernet 0/1-2
+SW-B(config-if-range)# channel-group 1 mode passive
+```
+---
+
+### Modos de EtherChannel (LACP e PAgP)
+
+LACP (padrão IEEE 802.3ad):
+
+```bash
+active   -> Inicia a negociação
+passive  -> Apenas responde
+```
+
+Funciona:
+- active + active
+- active + passive
+
+Não funciona:
+- passive + passive
+
+PAgP (Cisco):
+
+```bash
+desirable -> Inicia a negociação
+auto      -> Apenas responde
+```
+
+Funciona:
+- desirable + desirable
+- desirable + auto
+
+Não funciona:
+- auto + auto
+
+Resultado:
+
+```text
+show etherchannel
+show interfaces etherchannel
+```
 ---
 
 ### Mostrar Informações da VLAN
@@ -409,7 +475,7 @@ Switch# show vlan brief
 
 ---
 
-# Ver Configuração Atual
+### Ver Configuração Atual
 
 ```bash
 Switch# show running-config
