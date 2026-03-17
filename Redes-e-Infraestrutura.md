@@ -476,8 +476,13 @@ Não funciona:
 Resultado:
 
 ```text
-show etherchannel
-show interfaces etherchannel
+Switch# show etherchannel
+```
+
+ou
+
+```
+Switch# show interfaces etherchannel
 ```
 ---
 
