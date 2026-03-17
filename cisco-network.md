@@ -1039,3 +1039,445 @@ Em ambientes corporativos, o monitoramento contínuo da rede é essencial para g
 
 ----
 
+# Módulo 9 — Inter-VLAN
+
+Inter-VLAN é a **comunicação entre VLANs diferentes**.
+
+Por padrão, dispositivos em VLANs diferentes **não conseguem se comunicar**.
+
+Para permitir essa comunicação é necessário utilizar um **roteador ou switch de camada 3**.
+
+
+Router-on-a-Stick
+
+É um método usado para permitir comunicação entre VLANs utilizando **um único cabo** entre o switch e o roteador.
+
+Esse cabo utiliza uma **porta trunk**, que transporta várias VLANs ao mesmo tempo.
+
+Cada VLAN é configurada em uma **subinterface no roteador**.
+
+Exemplo:
+
+interface g0/0.10  
+encapsulation dot1Q 10  
+ip address 192.168.10.1 255.255.255.0  
+
+interface g0/0.20  
+encapsulation dot1Q 20  
+ip address 192.168.20.1 255.255.255.0  
+
+
+Gateway da VLAN
+
+Cada VLAN precisa de um **gateway padrão**.
+
+O gateway é o IP do roteador responsável por:
+
+- comunicação entre VLANs  
+- acesso a outras redes  
+
+Exemplo:
+
+VLAN 10 → gateway 192.168.10.1  
+VLAN 20 → gateway 192.168.20.1  
+
+
+Resumo
+
+VLANs são redes separadas  
+dispositivos de VLANs diferentes não se comunicam  
+Inter-VLAN permite comunicação entre VLANs  
+Router-on-a-Stick usa trunk entre switch e roteador  
+
+
+# Módulo 10 — STP (Spanning Tree Protocol)
+
+O **STP** é um protocolo usado em switches para evitar **loops na rede**.
+
+Um loop acontece quando existem vários caminhos entre switches, fazendo os dados circularem sem parar.
+
+Isso pode causar:
+
+- lentidão  
+- tráfego excessivo  
+- queda da rede  
+
+
+Como o STP funciona
+
+Os switches trocam informações entre si.
+
+Um switch é escolhido como **Root Bridge (switch principal)**.
+
+O STP calcula o melhor caminho até o Root Bridge.
+
+Caminhos extras são **bloqueados** para evitar loops.
+
+Se um link falhar, o STP ativa automaticamente outro caminho.
+
+
+Vantagens do STP
+
+- evita loop na rede  
+- mantém a rede estável  
+- permite redundância  
+- melhora a confiabilidade  
+
+
+Resumo
+
+STP evita loops em redes com switches  
+escolhe um switch principal  
+bloqueia caminhos redundantes  
+ativa outro caminho em caso de falha  
+
+
+# Módulo 11 — EtherChannel
+
+O **EtherChannel** é uma tecnologia que agrupa várias portas físicas em uma única **conexão lógica**.
+
+Isso aumenta:
+
+- velocidade da rede  
+- redundância  
+- estabilidade  
+
+Exemplo:
+
+4 portas de 1Gbps podem funcionar como uma conexão de **4Gbps**.
+
+
+Vantagens do EtherChannel
+
+- aumenta a largura de banda  
+- evita loops  
+- melhora o desempenho  
+- permite redundância  
+
+
+Protocolos usados
+
+**PAgP**  
+Protocolo proprietário da Cisco.
+
+**LACP**  
+Padrão aberto (IEEE 802.3ad), compatível com vários fabricantes.
+
+
+Exemplo de configuração
+
+interface range fastEthernet 0/1 - 4  
+channel-group 1 mode active  
+
+
+Resumo
+
+EtherChannel junta várias portas  
+aumenta velocidade e redundância  
+usa PAgP ou LACP  
+
+
+# Módulo 12 — WLAN (Rede sem fio)
+
+WLAN significa **Wireless Local Area Network**.
+
+É uma rede local que utiliza **Wi-Fi**, sem necessidade de cabos.
+
+
+Dispositivos comuns
+
+- notebook  
+- celular  
+- tablet  
+- smart TV  
+
+
+Access Point
+
+O **Access Point (AP)** permite a conexão Wi-Fi.
+
+Função:
+
+- transmitir sinal  
+- conectar dispositivos wireless  
+
+
+SSID
+
+O **SSID** é o nome da rede Wi-Fi.
+
+Exemplo:
+
+Rede_Casa  
+Internet_Empresa  
+
+
+Segurança
+
+**WEP** → antigo e inseguro  
+**WPA** → mais seguro  
+**WPA2 / WPA3** → mais seguros e atuais  
+
+
+Resumo
+
+WLAN é rede sem fio  
+usa Wi-Fi  
+AP transmite sinal  
+SSID é o nome da rede  
+WPA2/WPA3 protegem a rede  
+
+
+# Módulo 13 — Segurança de Rede
+
+Segurança de rede protege dados contra **acessos não autorizados**.
+
+Baseada em três princípios:
+
+- **confidencialidade**  
+- **integridade**  
+- **disponibilidade**  
+
+
+Firewall
+
+O **firewall** controla o tráfego da rede.
+
+Funções:
+
+- permitir conexões seguras  
+- bloquear acessos suspeitos  
+- proteger contra ataques  
+
+
+Tipos de ataques
+
+**Phishing** → enganar usuário  
+**Malware** → software malicioso  
+**DoS** → derrubar serviços  
+
+
+Boas práticas
+
+- usar senhas fortes  
+- manter sistemas atualizados  
+- usar firewall e antivírus  
+- limitar acessos  
+
+
+Resumo
+
+segurança protege dados  
+firewall controla tráfego  
+existem vários ataques  
+boas práticas aumentam proteção  
+
+
+# Módulo 14 — ACL (Access Control List)
+
+ACL é usada para **controlar o tráfego da rede**.
+
+Pode:
+
+- permitir  
+- bloquear  
+- restringir acesso  
+
+
+Tipos de ACL
+
+**ACL Padrão**  
+Filtra pelo IP de origem.
+
+**ACL Estendida**  
+Filtra por:
+
+- IP origem  
+- IP destino  
+- protocolo  
+- portas  
+
+
+Funcionamento
+
+O roteador analisa o pacote  
+compara com regras  
+decide permitir ou bloquear  
+
+
+Exemplo
+
+access-list 1 permit 192.168.1.0 0.0.0.255  
+
+
+Resumo
+
+ACL controla tráfego  
+pode permitir ou bloquear  
+padrão usa IP origem  
+estendida usa mais critérios  
+
+
+# Módulo 15 — Monitoramento de Rede
+
+Monitoramento acompanha o funcionamento da rede.
+
+Permite verificar:
+
+- desempenho  
+- falhas  
+- dispositivos ativos  
+
+
+SNMP
+
+O **SNMP** gerencia dispositivos como:
+
+- roteadores  
+- switches  
+- servidores  
+
+
+Coleta dados como:
+
+- uso de CPU  
+- tráfego  
+- status  
+
+
+Logs
+
+Logs registram eventos:
+
+- erros  
+- acessos  
+- atividades  
+
+
+Ferramentas
+
+- sistemas de monitoramento  
+- analisadores de tráfego  
+- diagnóstico  
+
+
+Resumo
+
+monitoramento acompanha rede  
+SNMP gerencia dispositivos  
+logs registram eventos  
+ferramentas detectam problemas  
+
+
+# Módulo 16 — Troubleshooting de Rede
+
+Troubleshooting é o processo de **identificar e resolver problemas**.
+
+
+Passos
+
+- identificar o problema  
+- analisar causa  
+- testar soluções  
+- resolver  
+- verificar funcionamento  
+
+
+Comandos
+
+**ping** → testa conexão  
+**tracert** → mostra caminho  
+**ipconfig** → mostra configuração  
+
+
+Problemas comuns
+
+- cabo desconectado  
+- IP errado  
+- conflito de IP  
+- falha no DNS  
+
+
+Resumo
+
+troubleshooting resolve problemas  
+usa comandos de diagnóstico  
+problemas comuns envolvem IP e conexão  
+
+
+# Módulo 17 — Comandos para Solução de Problemas
+
+Os sistemas possuem ferramentas CLI para diagnosticar redes.
+
+
+Comandos principais
+
+**ipconfig** → mostra IP  
+**ping** → testa conexão  
+**netstat** → conexões ativas  
+**tracert** → caminho dos pacotes  
+**nslookup** → consulta DNS  
+
+
+ipconfig
+
+Mostra:
+
+- IP  
+- máscara  
+- gateway  
+
+ipconfig /all mostra detalhes completos.
+
+
+ipconfig /release e /renew
+
+/release → libera IP  
+/renew → solicita novo IP  
+
+
+ping
+
+Testa comunicação entre dispositivos.
+
+Exemplo:
+
+ping 192.168.1.1  
+
+
+Resultados
+
+Sucesso → conexão ok  
+Timeout → sem resposta  
+Falha → erro local  
+
+
+Dica
+
+Se IP responde e nome não, o problema é **DNS**.
+
+
+# Conclusão Geral
+
+Ao longo dos módulos, foram apresentados os principais conceitos fundamentais de redes de computadores, desde os **conceitos básicos até práticas avançadas de configuração, segurança e diagnóstico**.
+
+Inicialmente, foram abordados os fundamentos das redes, incluindo dispositivos, tipos de redes e formas de comunicação. Em seguida, foram estudados os **protocolos de rede e modelos de comunicação**, que permitem a troca de informações entre sistemas diferentes.
+
+Também foram explorados conceitos essenciais como **endereçamento IP, sub-redes e roteamento**, que garantem a identificação dos dispositivos e o encaminhamento correto dos dados na rede.
+
+Na parte prática, foram apresentados temas como **switching, VLANs, Inter-VLAN, STP e EtherChannel**, que permitem melhorar o desempenho, organização e redundância das redes.
+
+Além disso, foram estudadas as **redes sem fio (WLAN)**, ampliando a mobilidade e conectividade dos dispositivos, e também os principais conceitos de **segurança de rede**, fundamentais para proteger dados e sistemas contra ameaças.
+
+Por fim, foram abordadas técnicas de **monitoramento e troubleshooting**, utilizando ferramentas e comandos como **ping, ipconfig, tracert e nslookup**, que são essenciais para identificar e resolver problemas de rede.
+
+De forma geral, todos esses conceitos trabalham juntos para garantir que as redes sejam:
+
+- eficientes  
+- seguras  
+- estáveis  
+- escaláveis  
+
+O conhecimento desses fundamentos é essencial para qualquer profissional de TI, pois as redes são a base do funcionamento da internet e dos sistemas modernos.
+
+Sem esses conceitos, não seria possível garantir a comunicação entre dispositivos e o funcionamento das aplicações utilizadas no dia a dia.
