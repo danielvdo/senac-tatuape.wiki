@@ -337,10 +337,39 @@ ou
 ```
 SW(config)# no enable password senha123
 ```
-
-
 ---
 
+### Configuração de Router (SP - 192.168.0.1)
+
+```bash
+Router> enable
+Router# configure terminal
+Router(config)# hostname RouterSP
+
+RouterSP(config)# interface fastEthernet 0/0
+RouterSP(config-if)# description Porta LAN de SP
+RouterSP(config-if)# ip address 192.168.0.1 255.255.255.0 (IP do são paulo)
+RouterSP(config-if)# no shutdown
+RouterSP(config-if)# exit
+
+RouterSP(config)# interface serial 0/0
+RouterSP(config-if)# description Porta WAN que liga SP ao RJ
+RouterSP(config-if)# ip address 100.100.10.1 255.0.0.0 (IP do são paulo que vai para o rio)
+RouterSP(config-if)# no shutdown
+RouterSP(config-if)# clock rate 256000
+RouterSP(config-if)# bandwidth 256 (se caso tive duvida sobre bandwidth pode coloca bandwidth ? para mostra o maximo que pode)
+RouterSP(config-if)# exit
+
+RouterSP(config)# router rip
+RouterSP(config-router)# network 192.168.0.0 (coloca os IPs que estão no roteador)
+RouterSP(config-router)# network 100.100.10.0 
+RouterSP(config-router)# end
+
+RouterSP# show running-config
+RouterSP# copy running-config startup-config
+RouterSP# reload
+```
+---
 ### Configurar Ethernet e IP no Router
 
 ```bash
