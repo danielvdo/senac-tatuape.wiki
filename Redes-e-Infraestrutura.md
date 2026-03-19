@@ -269,7 +269,7 @@ O cabo pode utilizar:
 **Dicas:** primeiro fazer ping antes de fazer qualquer coisa para saber quais maquinas não está ping funcionando
 
 ---
-# Cisco - Comandos Básicos (Router e Switch)
+# Cisco - Comandos Básicos (Router domestico e Switch)
 
 ---
 
