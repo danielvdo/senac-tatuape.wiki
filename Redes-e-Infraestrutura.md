@@ -368,6 +368,8 @@ RouterSP(config-router)# end
 RouterSP# show running-config
 RouterSP# copy running-config startup-config
 RouterSP# reload
+
+(OBS: não esquece de coloca o gateway nos computador exemplo: se for 192.168.10.10, deve coloca 192.168.10.1 no gateway do computador)
 ```
 ---
 ### Configurar Ethernet e IP no Router
