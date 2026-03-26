@@ -357,7 +357,7 @@ RouterSP(config-if)# description Porta WAN que liga SP ao RJ
 RouterSP(config-if)# ip address 100.100.10.1 255.0.0.0 (IP do são paulo que vai para o rio)
 RouterSP(config-if)# no shutdown
 RouterSP(config-if)# clock rate 256000
-RouterSP(config-if)# bandwidth 256 (se caso tive duvida sobre bandwidth pode coloca bandwidth ? para mostra o maximo que pode)
+RouterSP(config-if)# bandwidth 256 (se caso tive duvida sobre bandwidth pode coloca bandwidth "?" para mostra o maximo que pode)
 RouterSP(config-if)# exit
 
 RouterSP(config)# router rip
