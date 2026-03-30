@@ -1,0 +1,255 @@
+### Servidores no Mundo Corporativo
+
+No ambiente corporativo, servidores são computadores especializados que fornecem serviços para outros dispositivos da rede (clientes).
+
+Esses serviços podem incluir:
+- Armazenamento de arquivos
+- Hospedagem de sites
+- Banco de dados
+- Autenticação de usuários
+- Aplicações empresariais
+- E-mail corporativo
+
+Analogia:
+Um servidor funciona como uma central de serviços. Assim como um restaurante atende vários clientes ao mesmo tempo, o servidor atende vários computadores na rede.
+
+---
+
+### Servidores de Rede
+
+Um servidor de rede é responsável por disponibilizar recursos para outros dispositivos conectados.
+
+Exemplos comuns:
+- Servidor de arquivos → armazena documentos da empresa  
+- Servidor web → hospeda sites e aplicações  
+- Servidor de e-mail → gerencia correios eletrônicos  
+- Servidor de banco de dados → guarda informações de sistemas  
+
+Exemplo prático:
+Quando um funcionário abre um arquivo compartilhado da empresa, ele está acessando um servidor de arquivos.
+
+---
+
+### Data Center
+
+Um data center é um local projetado para armazenar e operar grandes quantidades de servidores.
+
+Infraestrutura:
+- Sistemas de refrigeração
+- Energia redundante
+- Internet de alta velocidade
+- Segurança física
+- Monitoramento constante
+
+Analogia:
+Funciona como uma grande biblioteca digital.
+
+---
+
+### Linux Server
+
+Grande parte dos servidores utiliza Linux.
+
+Motivos:
+- Estável
+- Seguro
+- Flexível
+- Muito usado no mercado
+
+---
+
+### O que é Linux?
+
+O Linux é baseado em um kernel.
+
+### Kernel
+
+Responsável por:
+- Controlar hardware
+- Gerenciar memória
+- Gerenciar processos
+- Controlar dispositivos
+
+Analogia:
+O kernel é como o motor de um carro.
+
+Linux é open source (código aberto).
+
+---
+
+### Distribuições Linux
+
+Uma distribuição Linux é um sistema completo baseado no kernel.
+
+Inclui:
+- Interface gráfica (opcional)
+- Programas básicos
+- Ferramentas administrativas
+- Gerenciador de pacotes
+
+---
+
+### Distribuições populares
+
+Red Hat Enterprise Linux (RHEL)
+- Corporativo
+- Suporte profissional
+- Pago
+
+Ubuntu Server
+- Gratuito e versão Pro
+- Fácil de usar
+- Popular
+
+Debian
+- Muito estável
+- Totalmente livre
+- Atualizações mais lentas
+
+Curiosidade:
+Ubuntu foi baseado no Debian.
+
+---
+
+### Android
+
+O Android também usa kernel Linux.
+
+---
+
+### Linux no Mercado Corporativo
+
+Vantagens:
+- Baixo consumo
+- Alta estabilidade
+- Segurança
+- Personalização
+
+Usado em:
+- Servidores web
+- Nuvem
+- Supercomputadores
+- Internet
+
+---
+
+### Instalação do Debian Server
+
+### Passo 1 — Início
+Selecionar:
+Graphical Install
+
+---
+
+### Passo 2 — Configuração inicial
+Configurar:
+- Idioma
+- Região
+- Teclado
+- Rede
+
+Domínio pode ficar em branco.
+
+---
+
+### Passo 3 — Senha root
+Definir senha do administrador.
+
+---
+
+### Passo 4 — Particionamento
+
+Selecionar:
+Assistido - usar disco inteiro e configurar LVM
+
+LVM:
+Gerenciamento flexível de discos.
+
+---
+
+### Passo 5 — Partições
+
+Selecionar:
+Partições /home, /var e /tmp separadas
+
+Funções:
+- /home → usuários  
+- /var → logs  
+- /tmp → temporários  
+
+---
+
+### Passo 6 — Pacotes
+
+Selecionar:
+- Não (mídia adicional)
+- Mirror padrão
+
+Proxy:
+Deixar em branco
+
+Participação:
+Selecionar Não
+
+Software:
+- Servidor SSH
+- Utilitários padrão
+
+---
+
+### SSH
+
+Permite acesso remoto ao servidor.
+
+Analogia:
+Controle remoto seguro.
+
+---
+
+### Finalização
+
+Seguir com "Sim" nas confirmações.
+
+Sistema será reiniciado.
+
+---
+
+### Login
+
+```text
+login: root
+password: (senha definida)
+```
+
+---
+
+### Desligar Servidor
+
+```bash
+shutdown -h now
+```
+
+---
+
+### Observação
+
+Servidores geralmente ficam sempre ligados.
+
+Infraestrutura:
+- Energia redundante
+- Geradores
+- Nobreaks
+
+---
+
+### Conclusão
+
+Servidores são essenciais para empresas.
+
+Permitem:
+- Armazenar dados
+- Executar sistemas
+- Manter serviços online
+- Conectar usuários
+
+Linux (Debian, Ubuntu, RHEL) é base fundamental dessa infraestrutura.
