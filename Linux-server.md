@@ -253,3 +253,149 @@ Permitem:
 - Conectar usuários
 
 Linux (Debian, Ubuntu, RHEL) é base fundamental dessa infraestrutura.
+
+---
+
+### Tipos de Usuário no Linux (Debian)
+
+Usuário comum ($)
+- Permissões limitadas
+- Acessa arquivos pessoais
+- Executa programas
+
+Usuário root (#)
+- Administrador do sistema
+- Instala programas
+- Altera configurações
+- Acesso total
+
+---
+
+### Diretório do Usuário
+
+```bash
+~
+```
+
+Representa o diretório pessoal  
+Exemplo:
+```bash
+/home/usuario
+```
+
+---
+
+### Sair da Sessão
+
+```bash
+exit
+```
+
+---
+
+### Atalhos do Terminal
+
+Autocompletar:
+```bash
+TAB
+```
+
+Histórico:
+- ↑ comando anterior  
+- ↓ comando mais recente  
+
+---
+
+### Informações de Rede
+
+```bash
+ip a
+```
+
+Mostra:
+- IP → inet  
+- MAC Address → link/ether  
+
+---
+
+### Comandos Básicos
+
+```bash
+pwd        # diretório atual
+ls         # listar arquivos
+cd /       # raiz
+cd /home   # pasta home
+cd ..      # voltar
+cd ~       # diretório pessoal
+clear      # limpar tela
+history    # histórico
+cat arquivo.txt
+```
+
+---
+
+### Comandos de Sistema
+
+```bash
+shutdown -h now   # desligar
+reboot            # reiniciar
+```
+
+---
+
+### Gerenciamento de Pacotes (APT)
+
+```bash
+apt update
+apt install nome-do-pacote
+```
+
+Exemplo:
+```bash
+apt install linuxlogo
+linuxlogo
+```
+
+---
+
+### Diretórios Importantes
+
+```bash
+/etc        # configurações
+/home       # usuários
+/root       # root
+/lost+found # recuperação
+```
+
+---
+
+### Exemplo Prático (linuxlogo)
+
+```bash
+apt install linuxlogo
+cd /etc
+ls
+cat issue.linuxlogo > issue
+```
+
+---
+
+### Windows no Corporativo
+
+Windows 11 Enterprise LTSC:
+- Estável
+- Longo suporte
+- Poucas atualizações
+
+---
+
+### Frase pra decorar
+
+$ → usuário comum  
+# → root  
+~ → pasta pessoal  
+ip a → rede  
+apt → instalar  
+shutdown → desligar  
+/etc → configs  
+/home → usuários
