@@ -399,3 +399,134 @@ apt → instalar
 shutdown → desligar  
 /etc → configs  
 /home → usuários
+
+---
+
+### Comandos e Serviços no Linux (Debian)
+
+Este guia apresenta comandos importantes para administração de servidores Linux.
+
+---
+
+### Informações do Sistema
+
+```bash
+hostname
+```
+Mostra o nome do computador na rede.
+
+```bash
+hostnamectl
+```
+Mostra:
+- Hostname
+- Sistema operacional
+- Kernel
+- Arquitetura
+
+---
+
+### Gerenciamento de Serviços (systemd)
+
+```bash
+systemctl status nome-do-servico
+systemctl start nome-do-servico
+systemctl stop nome-do-servico
+systemctl restart nome-do-servico
+```
+
+Exemplo:
+```bash
+systemctl status ssh
+```
+
+---
+
+### Serviços (Resumo)
+
+Serviços são processos em segundo plano (daemons)
+
+Exemplos:
+- SSH
+- Web (nginx/apache)
+- Banco de dados
+- Arquivos
+
+---
+
+### SSH (Acesso Remoto)
+
+SSH permite acessar o servidor remotamente.
+
+Estrutura:
+Cliente → Servidor
+
+---
+
+### Conectar via SSH (Linux)
+
+```bash
+ssh usuario@ip
+```
+
+---
+
+### Cliente SSH (Windows)
+
+PuTTY:
+- Leve
+- Gratuito
+- Simples
+
+Porta padrão:
+```text
+22
+```
+
+---
+
+### Login no Servidor
+
+```text
+login as: usuario
+password: ****
+```
+
+---
+
+### Acesso Root
+
+```bash
+su
+```
+ou
+```bash
+su -
+```
+
+---
+
+### Verificar SSH
+
+```bash
+systemctl status ssh
+```
+
+---
+
+### Instalar SSH
+
+```bash
+apt install openssh-server
+systemctl start ssh
+```
+
+---
+
+### Frase pra decorar
+
+hostname → nome do servidor  
+hostnamectl → info completa  
+systemctl → serviços  
+ssh → acesso remoto  
+su → virar root
