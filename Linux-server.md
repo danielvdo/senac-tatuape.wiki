@@ -1,640 +1,197 @@
 ### Servidores no Mundo Corporativo
 
-No ambiente corporativo, servidores são computadores especializados que fornecem serviços para outros dispositivos da rede (clientes).
+Servidores são computadores que fornecem serviços para outros dispositivos (clientes).
 
-Esses serviços podem incluir:
-- Armazenamento de arquivos
-- Hospedagem de sites
+Serviços:
+- Arquivos
+- Sites
 - Banco de dados
-- Autenticação de usuários
-- Aplicações empresariais
-- E-mail corporativo
+- Autenticação
+- Aplicações
+- E-mail
 
 Analogia:
-Um servidor funciona como uma central de serviços. Assim como um restaurante atende vários clientes ao mesmo tempo, o servidor atende vários computadores na rede.
+Servidor = restaurante atendendo vários clientes.
 
 ---
 
 ### Servidores de Rede
 
-Um servidor de rede é responsável por disponibilizar recursos para outros dispositivos conectados.
-
-Exemplos comuns:
-- Servidor de arquivos → armazena documentos da empresa  
-- Servidor web → hospeda sites e aplicações  
-- Servidor de e-mail → gerencia correios eletrônicos  
-- Servidor de banco de dados → guarda informações de sistemas  
-
-Exemplo prático:
-Quando um funcionário abre um arquivo compartilhado da empresa, ele está acessando um servidor de arquivos.
+Tipos:
+- Arquivos → documentos
+- Web → sites
+- E-mail → mensagens
+- Banco de dados → sistemas
 
 ---
 
 ### Data Center
 
-Um data center é um local projetado para armazenar e operar grandes quantidades de servidores.
+Local com vários servidores
 
 Infraestrutura:
-- Sistemas de refrigeração
+- Refrigeração
 - Energia redundante
-- Internet de alta velocidade
-- Segurança física
-- Monitoramento constante
-
-Analogia:
-Funciona como uma grande biblioteca digital.
+- Segurança
+- Internet rápida
 
 ---
 
 ### Linux Server
 
-Grande parte dos servidores utiliza Linux.
-
-Motivos:
+Muito usado por ser:
 - Estável
 - Seguro
 - Flexível
-- Muito usado no mercado
 
 ---
 
-### O que é Linux?
-
-O Linux é baseado em um kernel.
-
 ### Kernel
 
-Responsável por:
-- Controlar hardware
-- Gerenciar memória
-- Gerenciar processos
-- Controlar dispositivos
-
-Analogia:
-O kernel é como o motor de um carro.
-
-Linux é open source (código aberto).
+Núcleo do sistema:
+- Controla hardware
+- Gerencia memória
+- Processos
 
 ---
 
 ### Distribuições Linux
 
-Uma distribuição Linux é um sistema completo baseado no kernel.
-
-Inclui:
-- Interface gráfica (opcional)
-- Programas básicos
-- Ferramentas administrativas
-- Gerenciador de pacotes
+- RHEL → corporativo
+- Ubuntu → fácil
+- Debian → estável
 
 ---
 
-### Distribuições populares
-
-Red Hat Enterprise Linux (RHEL)
-- Corporativo
-- Suporte profissional
-- Pago
-
-Ubuntu Server
-- Gratuito e versão Pro
-- Fácil de usar
-- Popular
-
-Debian
-- Muito estável
-- Totalmente livre
-- Atualizações mais lentas
-
-Curiosidade:
-Ubuntu foi baseado no Debian.
-
----
-
-### Android
-
-O Android também usa kernel Linux.
-
----
-
-### Linux no Mercado Corporativo
-
-Vantagens:
-- Baixo consumo
-- Alta estabilidade
-- Segurança
-- Personalização
+### Linux no Mercado
 
 Usado em:
-- Servidores web
+- Servidores
 - Nuvem
-- Supercomputadores
 - Internet
 
 ---
 
-### Instalação do Debian Server
+### Instalação Debian (Resumo)
 
-### Passo 1 — Início
+Graphical Install  
+Configurar idioma, rede e senha root  
 Selecionar:
-Graphical Install
+- SSH
+- Utilitários padrão  
 
 ---
 
-### Passo 2 — Configuração inicial
-Configurar:
-- Idioma
-- Região
-- Teclado
-- Rede
-
-Domínio pode ficar em branco.
-
----
-
-### Passo 3 — Senha root
-Definir senha do administrador.
-
----
-
-### Passo 4 — Particionamento
-
-Selecionar:
-Assistido - usar disco inteiro e configurar LVM
-
-LVM:
-Gerenciamento flexível de discos.
-
----
-
-### Passo 5 — Partições
-
-Selecionar:
-Partições /home, /var e /tmp separadas
-
-Funções:
-- /home → usuários  
-- /var → logs  
-- /tmp → temporários  
-
----
-
-### Passo 6 — Pacotes
-
-Selecionar:
-- Não (mídia adicional)
-- Mirror padrão
-
-Proxy:
-Deixar em branco
-
-Participação:
-Selecionar Não
-
-Software:
-- Servidor SSH
-- Utilitários padrão
-
----
-
-### SSH
-
-Permite acesso remoto ao servidor.
-
-Analogia:
-Controle remoto seguro.
-
----
-
-### Finalização
-
-Seguir com "Sim" nas confirmações.
-
-Sistema será reiniciado.
-
----
-
-### Login
-
-```text
-login: root
-password: (senha definida)
-```
-
----
-
-### Desligar Servidor
+### Tipos de Usuário
 
 ```bash
-shutdown -h now
+$ → usuário comum
+# → root
 ```
 
 ---
 
-### Observação
-
-Servidores geralmente ficam sempre ligados.
-
-Infraestrutura:
-- Energia redundante
-- Geradores
-- Nobreaks
-
----
-
-### Conclusão
-
-Servidores são essenciais para empresas.
-
-Permitem:
-- Armazenar dados
-- Executar sistemas
-- Manter serviços online
-- Conectar usuários
-
-Linux (Debian, Ubuntu, RHEL) é base fundamental dessa infraestrutura.
-
----
-
-### Tipos de Usuário no Linux (Debian)
-
-Usuário comum ($)
-- Permissões limitadas
-- Acessa arquivos pessoais
-- Executa programas
-
-Usuário root (#)
-- Administrador do sistema
-- Instala programas
-- Altera configurações
-- Acesso total
-
----
-
-### Diretório do Usuário
+### Diretório
 
 ```bash
-~
+~ → /home/usuario
 ```
-
-Representa o diretório pessoal  
-Exemplo:
-```bash
-/home/usuario
-```
-
----
-
-### Sair da Sessão
-
-```bash
-exit
-```
-
----
-
-### Atalhos do Terminal
-
-Autocompletar:
-```bash
-TAB
-```
-
-Histórico:
-- ↑ comando anterior  
-- ↓ comando mais recente  
-
----
-
-### Informações de Rede
-
-```bash
-ip a
-```
-
-Mostra:
-- IP → inet  
-- MAC Address → link/ether  
 
 ---
 
 ### Comandos Básicos
 
 ```bash
-pwd        # diretório atual
-ls         # listar arquivos
-cd /       # raiz
-cd /home   # pasta home
-cd ..      # voltar
-cd ~       # diretório pessoal
-clear      # limpar tela
-history    # histórico
-cat arquivo.txt
+ls
+cd
+pwd
+clear
+history
+cat arquivo
 ```
 
 ---
 
-### Comandos de Sistema
+### Sistema
 
 ```bash
-shutdown -h now   # desligar
-reboot            # reiniciar
+shutdown -h now
+reboot
 ```
 
 ---
 
-### Gerenciamento de Pacotes (APT)
+### Pacotes
 
 ```bash
 apt update
-apt install nome-do-pacote
-```
-
-Exemplo:
-```bash
-apt install linuxlogo
-linuxlogo
+apt install pacote
 ```
 
 ---
 
-### Diretórios Importantes
+### Diretórios
 
 ```bash
-/etc        # configurações
-/home       # usuários
-/root       # root
-/lost+found # recuperação
+/etc
+/home
+/root
 ```
 
 ---
 
-### Exemplo Prático (linuxlogo)
+### Rede
 
 ```bash
-apt install linuxlogo
-cd /etc
-ls
-cat issue.linuxlogo > issue
+ip a
 ```
 
 ---
 
-### Windows no Corporativo
-
-Windows 11 Enterprise LTSC:
-- Estável
-- Longo suporte
-- Poucas atualizações
-
----
-
-### Frase pra decorar
-
-$ → usuário comum  
-# → root  
-~ → pasta pessoal  
-ip a → rede  
-apt → instalar  
-shutdown → desligar  
-/etc → configs  
-/home → usuários
-
----
-
-### Comandos e Serviços no Linux (Debian)
-
-Este guia apresenta comandos importantes para administração de servidores Linux.
-
----
-
-### Informações do Sistema
+### Serviços (systemd)
 
 ```bash
-hostname
-```
-Mostra o nome do computador na rede.
-
-```bash
-hostnamectl
-```
-Mostra:
-- Hostname
-- Sistema operacional
-- Kernel
-- Arquitetura
-
----
-
-### Gerenciamento de Serviços (systemd)
-
-```bash
-systemctl status nome-do-servico
-systemctl start nome-do-servico
-systemctl stop nome-do-servico
-systemctl restart nome-do-servico
-```
-
-Exemplo:
-```bash
-systemctl status ssh
+systemctl status serviço
+systemctl start serviço
+systemctl stop serviço
+systemctl restart serviço
 ```
 
 ---
 
-### Serviços (Resumo)
-
-Serviços são processos em segundo plano (daemons)
-
-Exemplos:
-- SSH
-- Web (nginx/apache)
-- Banco de dados
-- Arquivos
-
----
-
-### SSH (Acesso Remoto)
-
-SSH permite acessar o servidor remotamente.
-
-Estrutura:
-Cliente → Servidor
-
----
-
-### Conectar via SSH (Linux)
+### SSH
 
 ```bash
 ssh usuario@ip
 ```
 
----
-
-### Cliente SSH (Windows)
-
-PuTTY:
-- Leve
-- Gratuito
-- Simples
-
-Porta padrão:
-```text
-22
-```
-
----
-
-### Login no Servidor
-
-```text
-login as: usuario
-password: ****
-```
-
----
-
-### Acesso Root
-
 ```bash
 su
 ```
-ou
+
+---
+
+### Servidor Web (Apache)
+
 ```bash
-su -
+apt install apache2
+systemctl start apache2
 ```
 
 ---
 
-### Verificar SSH
+### IP Fixo
 
 ```bash
-systemctl status ssh
+nano /etc/network/interfaces
 ```
 
 ---
 
-### Instalar SSH
+### DNS
 
 ```bash
-apt install openssh-server
-systemctl start ssh
-```
-
----
-
-### Frase pra decorar
-
-hostname → nome do servidor  
-hostnamectl → info completa  
-systemctl → serviços  
-ssh → acesso remoto  
-su → virar root
-
----
-
-### Instalação Debian — Servidor Web
-
----
-
-### Instalação do Debian (Modo Servidor Web)
-
-Nome de domínio:
-```text
-domain.com.br
-```
-
-Outras opções:
-- Mídia adicional → NÃO
-- Proxy → em branco
-- Perguntas → Sim
-
-Seleção de software:
-- Servidor Web
-- Servidor SSH
-- Utilitários padrão
-
----
-
-### Definir IP Fixo
-
-Exemplo:
-```text
-IP: 10.26.44.222/24
-Gateway: 10.26.44.1
-```
-
----
-
-### Configurar Rede
-
-```bash
-cd /etc/network
-cp interfaces interfaces.bkp
-nano interfaces
-```
-
-Alterar:
-```bash
-iface enp0s3 inet dhcp
-```
-
-Para:
-```bash
-iface enp0s3 inet static
-    address 10.26.44.222
-    netmask 255.255.255.0
-    gateway 10.26.44.1
-```
-
-Comentar:
-```bash
-#auto enp0s3
-```
-
-Salvar:
-```text
-Ctrl + O
-Enter
-Ctrl + X
-```
-
----
-
-### Configurar DNS
-
-```bash
-apt install systemd-resolved
-systemctl status systemd-resolved
-```
-
-```bash
-cd /etc/systemd
-cp resolved.conf resolved.conf.bkp
-nano resolved.conf
-```
-
-Configurar:
-```bash
-[Resolve]
-DNS=8.8.8.8 8.8.4.4
-```
-
-Reiniciar:
-```bash
-systemctl restart systemd-resolved
-```
-
----
-
-### Reiniciar Rede
-
-```bash
-systemctl restart networking
-```
-ou
-```bash
-reboot
+nano /etc/systemd/resolved.conf
 ```
 
 ---
@@ -643,87 +200,51 @@ reboot
 
 ```bash
 ip a
-```
-
-```bash
 ping google.com
 ```
 
-Windows:
-```bash
-ping 10.26.44.222
-```
-
-Navegador:
-```text
-http://10.26.44.222
-```
-
 ---
 
-### Gerenciar Apache
-
-```bash
-systemctl stop apache2
-systemctl start apache2
-```
-
----
-
-### Criar Página Web
+### Criar Site
 
 ```bash
 cd /var/www/html
-rm index.html
 nano index.html
 ```
 
-HTML:
-```html
-<!DOCTYPE html>
-<html>
-<head>
-<title>Hello World</title>
-</head>
-<body>
-<h1>Hello World</h1>
-<p>SEUNOME</p>
-</body>
-</html>
-```
-
-Salvar:
-```text
-Ctrl + O
-Enter
-Ctrl + X
-```
-
 ---
 
-### Resultado
+### Frases pra decorar
 
-Acessar:
-```text
-http://10.26.44.222
-```
-
----
-
-### Resumo
-
-Configurado:
-- Servidor Debian
-- IP fixo
-- DNS
-- Apache
-- Página web
-
----
-
-### Frase pra decorar
-
-IP fixo → rede  
-DNS → internet  
+Servidor → fornece serviço  
+Linux → base dos servidores  
+SSH → acesso remoto  
+systemctl → serviços  
+apt → instalar  
 Apache → site  
-HTML → página
+
+---
+
+### Conclusão Geral
+
+Este conteúdo cobre os fundamentos essenciais de administração Linux no ambiente corporativo.
+
+Você aprendeu:
+- Conceito de servidores
+- Estrutura Linux
+- Comandos principais
+- Gerenciamento de serviços
+- Acesso remoto (SSH)
+- Configuração de rede
+- Criação de servidor web
+
+Com esse conhecimento, já é possível:
+- Administrar um servidor básico
+- Trabalhar com infraestrutura de TI
+- Entender ambientes reais de empresas
+
+Este é o ponto de partida para áreas como:
+- Suporte técnico
+- Administração de sistemas
+- Redes
+- Segurança da informação
