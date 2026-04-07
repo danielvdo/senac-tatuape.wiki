@@ -530,3 +530,200 @@ hostnamectl → info completa
 systemctl → serviços  
 ssh → acesso remoto  
 su → virar root
+
+---
+
+### Instalação Debian — Servidor Web
+
+---
+
+### Instalação do Debian (Modo Servidor Web)
+
+Nome de domínio:
+```text
+domain.com.br
+```
+
+Outras opções:
+- Mídia adicional → NÃO
+- Proxy → em branco
+- Perguntas → Sim
+
+Seleção de software:
+- Servidor Web
+- Servidor SSH
+- Utilitários padrão
+
+---
+
+### Definir IP Fixo
+
+Exemplo:
+```text
+IP: 10.26.44.222/24
+Gateway: 10.26.44.1
+```
+
+---
+
+### Configurar Rede
+
+```bash
+cd /etc/network
+cp interfaces interfaces.bkp
+nano interfaces
+```
+
+Alterar:
+```bash
+iface enp0s3 inet dhcp
+```
+
+Para:
+```bash
+iface enp0s3 inet static
+    address 10.26.44.222
+    netmask 255.255.255.0
+    gateway 10.26.44.1
+```
+
+Comentar:
+```bash
+#auto enp0s3
+```
+
+Salvar:
+```text
+Ctrl + O
+Enter
+Ctrl + X
+```
+
+---
+
+### Configurar DNS
+
+```bash
+apt install systemd-resolved
+systemctl status systemd-resolved
+```
+
+```bash
+cd /etc/systemd
+cp resolved.conf resolved.conf.bkp
+nano resolved.conf
+```
+
+Configurar:
+```bash
+[Resolve]
+DNS=8.8.8.8 8.8.4.4
+```
+
+Reiniciar:
+```bash
+systemctl restart systemd-resolved
+```
+
+---
+
+### Reiniciar Rede
+
+```bash
+systemctl restart networking
+```
+ou
+```bash
+reboot
+```
+
+---
+
+### Testes
+
+```bash
+ip a
+```
+
+```bash
+ping google.com
+```
+
+Windows:
+```bash
+ping 10.26.44.222
+```
+
+Navegador:
+```text
+http://10.26.44.222
+```
+
+---
+
+### Gerenciar Apache
+
+```bash
+systemctl stop apache2
+systemctl start apache2
+```
+
+---
+
+### Criar Página Web
+
+```bash
+cd /var/www/html
+rm index.html
+nano index.html
+```
+
+HTML:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hello World</title>
+</head>
+<body>
+<h1>Hello World</h1>
+<p>SEUNOME</p>
+</body>
+</html>
+```
+
+Salvar:
+```text
+Ctrl + O
+Enter
+Ctrl + X
+```
+
+---
+
+### Resultado
+
+Acessar:
+```text
+http://10.26.44.222
+```
+
+---
+
+### Resumo
+
+Configurado:
+- Servidor Debian
+- IP fixo
+- DNS
+- Apache
+- Página web
+
+---
+
+### Frase pra decorar
+
+IP fixo → rede  
+DNS → internet  
+Apache → site  
+HTML → página
