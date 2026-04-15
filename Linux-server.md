@@ -1,646 +1,372 @@
-# Linux Server — Administração de Servidores
-
-## Servidores no Mundo Corporativo
+# Servidores no Mundo Corporativo
 
 No ambiente corporativo, servidores são computadores especializados que fornecem serviços para outros dispositivos da rede (clientes).
 
-Esses serviços podem incluir:
+## Serviços comuns
 
-- Armazenamento de arquivos
-- Hospedagem de sites
-- Banco de dados
-- Autenticação de usuários
-- Aplicações empresariais
-- E-mail corporativo
+- Armazenamento de arquivos  
+- Hospedagem de sites  
+- Banco de dados  
+- Autenticação de usuários  
+- Aplicações empresariais  
+- E-mail corporativo  
 
 ### Analogia
-
-Um servidor funciona como uma central de serviços.  
-Assim como um restaurante atende vários clientes ao mesmo tempo, o servidor atende vários computadores na rede.
+Um servidor funciona como uma central de serviços. Assim como um restaurante atende vários clientes ao mesmo tempo, o servidor atende vários computadores na rede.
 
 ---
 
-## Servidores de Rede
+# Servidores de Rede
 
-Um servidor de rede é responsável por disponibilizar recursos para outros dispositivos conectados.
+Um servidor de rede disponibiliza recursos para outros dispositivos conectados.
 
-Exemplos comuns:
+## Exemplos
 
-- Servidor de arquivos → armazena documentos da empresa
-- Servidor web → hospeda sites e aplicações
-- Servidor de e-mail → gerencia correios eletrônicos
-- Servidor de banco de dados → guarda informações de sistemas
+- Servidor de arquivos → armazena documentos  
+- Servidor web → hospeda sites e aplicações  
+- Servidor de e-mail → gerencia e-mails  
+- Servidor de banco de dados → guarda informações  
 
 ### Exemplo prático
-
-Quando um funcionário abre um arquivo compartilhado da empresa, ele está acessando um servidor de arquivos.
+Quando um funcionário acessa um arquivo compartilhado, ele está utilizando um servidor de arquivos.
 
 ---
 
-## Data Center
+# Data Center
 
-Um data center é um local projetado para armazenar e operar grandes quantidades de servidores.
+Um data center é um ambiente projetado para armazenar e operar vários servidores.
 
-Infraestrutura:
+## Infraestrutura
 
-- Sistemas de refrigeração
-- Energia redundante
-- Internet de alta velocidade
-- Segurança física
-- Monitoramento constante
+- Sistemas de refrigeração  
+- Energia redundante  
+- Internet de alta velocidade  
+- Segurança física  
+- Monitoramento constante  
 
 ### Analogia
-
 Funciona como uma grande biblioteca digital.
 
 ---
 
-## Linux Server
+# Linux Server
 
-Grande parte dos servidores no mundo utiliza Linux porque ele é:
+Grande parte dos servidores utiliza Linux devido a:
 
-- Estável
-- Seguro
-- Flexível
-- Muito usado no mercado corporativo
+- Estabilidade  
+- Segurança  
+- Flexibilidade  
+- Amplo uso no mercado  
 
 ---
 
-## O que é Linux?
+# O que é Linux?
 
-Linux é baseado em um kernel.
+Linux é um sistema operacional baseado em um kernel.
 
-### Kernel
+## Kernel
 
 Responsável por:
 
-- Controlar hardware
-- Gerenciar memória
-- Gerenciar processos
-- Controlar dispositivos
+- Controle de hardware  
+- Gerenciamento de memória  
+- Gerenciamento de processos  
+- Controle de dispositivos  
 
 ### Analogia
-
-Se o sistema operacional fosse um carro, o kernel seria o motor.
+O kernel é o motor do sistema operacional.
 
 Linux é open source (código aberto).
 
 ---
 
-## Distribuições Linux
+# Distribuições Linux
 
-Uma distribuição Linux é um sistema completo construído sobre o kernel Linux.
+Uma distribuição Linux é um sistema completo baseado no kernel.
 
 Inclui:
 
-- Interface gráfica (opcional)
-- Programas básicos
-- Ferramentas administrativas
-- Gerenciador de pacotes
+- Interface gráfica (opcional)  
+- Programas básicos  
+- Ferramentas administrativas  
+- Gerenciador de pacotes  
 
-### Distribuições populares
+## Distribuições populares
 
-#### Debian
-- Muito estável
-- Livre
-- Atualizações cuidadosas
+### Red Hat Enterprise Linux (RHEL)
 
-#### Ubuntu Server
-- Fácil de usar
-- Muito popular
-- Grande comunidade
+- Uso corporativo  
+- Suporte profissional  
+- Licença paga  
 
-#### Red Hat Enterprise Linux (RHEL)
-- Corporativo
-- Suporte profissional
-- Pago
+### Ubuntu Server
+
+- Fácil de usar  
+- Popular  
+- Versões gratuita e Pro  
+
+### Debian
+
+- Muito estável  
+- Totalmente livre  
+- Atualizações mais conservadoras  
+
+---
+
+# Android
+
+O Android utiliza o kernel Linux.
+
+---
+
+# Linux no Mercado Corporativo
+
+Utilizado em:
+
+- Servidores web  
+- Computação em nuvem  
+- Supercomputadores  
+- Infraestrutura da internet  
 
 ---
 
 # Instalação do Debian Server
 
-A seguir está um exemplo de instalação do Debian Server.
+## Passo 1 — Início
 
----
+Selecionar:
 
-## Passo 1 — Iniciar a instalação
-
-Selecione:
-
-```text
 Graphical Install
-```
-
-Isso inicia o instalador com interface gráfica.
 
 ---
 
 ## Passo 2 — Configurações iniciais
 
-Durante a instalação você irá configurar:
+Configurar:
 
-- Idioma
-- Região
-- Teclado
-- Rede
+- Idioma  
+- Região  
+- Teclado  
+- Rede  
 
-### Observação
-
-Na parte de nome de domínio, você pode deixar em branco e configurar depois, se necessário.
+Domínio: opcional
 
 ---
 
-## Passo 3 — Senha do administrador
+## Passo 3 — Senha root
 
-Durante a instalação será definida a senha do usuário root.
-
-O root é o administrador do sistema e possui acesso total ao servidor.
-
-### Importante
-
-Guarde essa senha com segurança.
+Definir senha do administrador.
 
 ---
 
-## Passo 4 — Particionamento de disco
+## Passo 4 — Particionamento
 
-Selecione:
+Selecionar:
 
-```text
 Assistido - usar disco inteiro e configurar LVM
-```
 
-### O que é LVM?
+### LVM
 
-LVM (Logical Volume Manager) permite gerenciar discos de forma mais flexível.
-
-### Analogia
-
-É como dividir um grande armário em várias gavetas que podem ser aumentadas ou diminuídas conforme necessário.
+Permite gerenciamento flexível de discos.
 
 ---
 
-## Passo 5 — Esquema de Partições
+## Passo 5 — Partições
 
-Selecione:
+Selecionar:
 
-```text
-Partições /home, /var e /tmp separadas
-```
-
-Isso melhora a organização e segurança do sistema.
-
-### Função de cada diretório
-
-- `/home` → arquivos dos usuários  
-- `/var` → logs e dados variáveis do sistema  
-- `/tmp` → arquivos temporários  
+- /home  
+- /var  
+- /tmp  
 
 ---
 
-## Passo 6 — Gerenciador de Pacotes
+## Passo 6 — Software
 
-Quando aparecer:
+Selecionar:
 
-```text
-Ler mídia de instalação adicional
-```
-
-Selecione:
-
-```text
-Não
-```
+- Servidor SSH  
+- Utilitários padrão  
 
 ---
 
-## Resumo
+# SSH
 
-Ao final dessa etapa você terá:
-
-- Sistema Debian instalado
-- Partições organizadas
-- Estrutura preparada para servidor
+Permite acesso remoto ao servidor.
 
 ---
 
-## Próximo passo
+# Login
 
-Após a instalação, recomenda-se:
-
-- Instalar servidor SSH
-- Configurar rede (IP fixo)
-- Atualizar o sistema
+login: root  
+password: (senha definida)
 
 ---
 
-## Usuários no Linux
+# Desligar servidor
 
-### Usuário comum
-
-Símbolo:
-
-```bash
-$
-```
-
-Permissões limitadas.
-
-### Root
-
-Símbolo:
-
-```bash
-#
-```
-
-Administrador total do sistema.
+shutdown -h now
 
 ---
 
-## Diretório do Usuário
+# Observação
 
-```bash
-~
-```
+Servidores normalmente permanecem ligados continuamente.
+
+Infraestrutura inclui:
+
+- Energia redundante  
+- Geradores  
+- Nobreaks  
+
+---
+
+# Tipos de Usuário no Linux
+
+## Usuário comum
+
+- Permissões limitadas  
+- Acesso a arquivos pessoais  
+
+## Usuário root
+
+- Controle total do sistema  
+- Instala programas  
+- Altera configurações  
+
+---
+
+# Diretório do Usuário
+
+~ representa o diretório pessoal
 
 Exemplo:
 
-```bash
 /home/usuario
-```
 
 ---
 
-## Comandos Básicos Linux
+# Comandos Básicos
 
-```bash
-pwd
-ls
-cd /
-cd /home
-cd ..
-cd ~
-clear
-history
-cat arquivo.txt
-ip a
-```
+pwd  
+ls  
+cd  
+clear  
+history  
+cat arquivo.txt  
 
 ---
 
-## Comandos de Sistema
+# Comandos de Sistema
 
-```bash
-shutdown -h now
-reboot
-```
+shutdown -h now  
+reboot  
 
 ---
 
-## Gerenciamento de Pacotes (APT)
+# Gerenciamento de Pacotes
 
-```bash
-apt update
-apt install nome-do-pacote
-```
-
-Exemplo:
-
-```bash
-apt install linuxlogo
-linuxlogo
-```
+apt update  
+apt install nome-do-pacote  
 
 ---
 
-## Diretórios Importantes
+# Diretórios Importantes
 
-```bash
-/etc
-/home
-/root
-/lost+found
-```
+/etc → configurações  
+/home → usuários  
+/root → administrador  
 
 ---
 
-## Informações do Sistema
+# RAID
 
-### hostname
+## RAID 1 (Espelhamento)
 
-```bash
-hostname
-```
+- Usa 2 discos  
+- Dados são duplicados  
+- Alta segurança  
 
-Mostra nome do servidor.
-
-### hostnamectl
-
-```bash
-hostnamectl
-```
-
-Mostra:
-
-- Hostname
-- Sistema operacional
-- Kernel
-- Arquitetura
+Importante: RAID não substitui backup.
 
 ---
 
-## Serviços no Linux (systemd)
+## RAID 5 (Paridade)
 
-### Verificar status
-
-```bash
-systemctl status ssh
-```
-
-### Iniciar serviço
-
-```bash
-systemctl start ssh
-```
-
-### Parar serviço
-
-```bash
-systemctl stop ssh
-```
-
-### Reiniciar serviço
-
-```bash
-systemctl restart ssh
-```
+- Mínimo de 3 discos  
+- Melhor desempenho  
+- Tolerância a falha de 1 disco  
 
 ---
 
-## SSH — Acesso Remoto
+# Tipos de Rede
 
-SSH permite acessar o servidor remotamente.
+## Workgroup
 
-### Instalar SSH
+- Sem servidor central  
+- Configuração individual  
+- Baixa segurança  
 
-```bash
-apt install openssh-server
-systemctl start ssh
-```
+## Cliente-Servidor (Active Directory)
 
-### Verificar SSH
-
-```bash
-systemctl status ssh
-```
-
-### Acesso remoto
-
-```bash
-ssh usuario@ip
-```
+- Controle centralizado  
+- Login único  
+- Alta segurança  
 
 ---
 
-## Apache + PHP
+# Active Directory
 
-Apache é o servidor web.
+Servidor se torna um Controlador de Domínio (DC).
 
-PHP processa páginas dinâmicas.
+Funções:
 
-### Instalar Apache + PHP
-
-```bash
-apt install apache2 php
-```
-
-### Reiniciar Apache
-
-```bash
-systemctl restart apache2
-```
+- Gerenciar usuários  
+- Controlar acesso  
+- Organizar rede  
 
 ---
 
-## MariaDB / MySQL
+# DHCP
 
-MariaDB armazena:
-
-- usuários
-- posts
-- senhas
-- configurações
-
-### Instalar MariaDB
-
-```bash
-apt install mariadb-server
-```
-
-### Verificar status
-
-```bash
-systemctl status mariadb
-```
+Distribui IP automaticamente na rede.
 
 ---
 
-## WordPress + LAMP
+# Windows Server
 
-LAMP significa:
+Sistema operacional da Microsoft para servidores.
 
-- Linux
-- Apache
-- MariaDB
-- PHP
+## Funções
 
----
-
-## Criar Banco WordPress
-
-Entrar no banco:
-
-```bash
-mariadb
-```
-
-Criar banco:
-
-```sql
-CREATE DATABASE wordpress;
-```
-
-Criar usuário:
-
-```sql
-CREATE USER 'admin'@'localhost' IDENTIFIED BY '123@senac';
-```
-
-Permissões:
-
-```sql
-GRANT ALL PRIVILEGES ON wordpress.* TO 'admin'@'localhost';
-FLUSH PRIVILEGES;
-```
-
-Sair:
-
-```sql
-quit
-```
+- Gerenciar usuários  
+- Controlar rede  
+- Fornecer serviços  
 
 ---
 
-## Instalar phpMyAdmin
+# WordPress e LAMP
 
-```bash
-apt install phpmyadmin
-systemctl restart apache2
-```
+## LAMP
 
----
+- Linux  
+- Apache  
+- MariaDB/MySQL  
+- PHP  
 
-## Instalar WordPress
+## WordPress
 
-```bash
-cd /var/www
-wget https://wordpress.org/latest.tar.gz
-tar -xzvf latest.tar.gz
-rsync -avP wordpress/ /var/www/html/
-chown -R www-data:www-data /var/www/html
-```
+Sistema para criação de sites e blogs.
 
 ---
 
-## Configurar IP Fixo
+# Conclusão
 
-Editar:
+Servidores são fundamentais para:
 
-```bash
-nano /etc/network/interfaces
-```
+- Armazenamento de dados  
+- Execução de sistemas  
+- Disponibilidade de serviços  
+- Organização da rede  
 
-Exemplo:
-
-```bash
-iface enp0s3 inet static
-address 10.26.44.222
-netmask 255.255.255.0
-gateway 10.26.44.1
-```
-
----
-
-## Configurar DNS
-
-```bash
-nano /etc/systemd/resolved.conf
-```
-
-Adicionar:
-
-```bash
-[Resolve]
-DNS=8.8.8.8 8.8.4.4
-```
-
-Reiniciar:
-
-```bash
-systemctl restart systemd-resolved
-```
-
----
-
-## Testes
-
-### Ver IP
-
-```bash
-ip a
-```
-
-### Testar DNS
-
-```bash
-ping google.com
-```
-
-### Testar servidor web
-
-```text
-http://10.26.44.222
-```
-
----
-
-## Criar Página HTML
-
-```bash
-cd /var/www/html
-rm index.html
-nano index.html
-```
-
-Exemplo HTML:
-
-```html
-<!DOCTYPE html>
-<html>
-<head>
-<title>Hello World</title>
-</head>
-<body>
-<h1>Hello World</h1>
-<p>SEUNOME</p>
-</body>
-</html>
-```
-
----
-
-## Comandos Essenciais para Trabalho
-
-```bash
-pwd
-ls
-cd
-ip a
-apt update
-apt install
-systemctl status
-systemctl restart
-nano
-shutdown -h now
-reboot
-ssh usuario@ip
-```
-
----
-
-## Resumo WordPress + LAMP
-
-Você configurou:
-
-- Debian Linux
-- Apache
-- MariaDB
-- PHP
-- phpMyAdmin
-- WordPress
-
----
-
-## Conclusão Geral
-
-Aprender Linux Server é essencial para:
-
-- Administrar servidores
-- Hospedar sites
-- Configurar redes
-- Gerenciar usuários
-- Instalar sistemas corporativos
-
-Com Debian + Apache + MariaDB + PHP + WordPress,
-você domina uma base real usada no mercado profissional.
+Linux e Windows Server são as principais tecnologias utilizadas no ambiente corporativo.
