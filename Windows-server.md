@@ -359,3 +359,317 @@ Ideal para máxima segurança simples.
 Ideal para equilíbrio entre desempenho, espaço e redundância.
 
 Ambos aumentam proteção, mas nunca substituem backup externo.
+
+---
+
+# Tipos de Rede — Workgroup vs Cliente-Servidor (Active Directory)
+
+Este guia explica os dois principais modelos de rede:
+
+- Workgroup (Grupo de Trabalho)
+- Cliente-Servidor (Active Directory)
+
+---
+
+## Rede Workgroup (Grupo de Trabalho)
+
+### O que é?
+
+É uma rede simples e descentralizada, onde cada computador funciona de forma independente.
+
+---
+
+### Características
+
+- Usuários e senhas ficam em cada computador
+- Não existe servidor central
+- Cada máquina precisa ser configurada separadamente
+- Indicado para redes pequenas (até ~20 computadores)
+
+---
+
+### Analogia
+
+É como um grupo de pessoas sem chefe:  
+cada um cuida do seu próprio trabalho.
+
+---
+
+### Desvantagens
+
+- Difícil de gerenciar
+- Pouca segurança
+- Não escala bem
+
+---
+
+## Rede Cliente-Servidor (Active Directory)
+
+### O que é?
+
+É uma rede centralizada, onde existe um servidor que controla tudo.
+
+Esse servidor roda o Active Directory (AD) no Windows Server.
+
+---
+
+### Características
+
+- Usuários centralizados
+- Login único em qualquer máquina
+- Controle de acesso
+- Alta segurança
+- Ideal para empresas
+
+---
+
+### Analogia
+
+É como uma empresa com um chefe (servidor):
+
+- Controla quem entra
+- Define permissões
+- Organiza tudo
+
+---
+
+## Active Directory (AD)
+
+Ao instalar o AD, o servidor se torna um:
+
+### Controlador de Domínio (Domain Controller - DC)
+
+- Responsável por gerenciar toda a rede
+- Considerado o “cérebro da rede”
+
+---
+
+## Estrutura de Domínio
+
+Exemplo:
+
+```text
+bruss.tec
+├── sp.bruss.tec
+└── sc.bruss.tec
+```
+
+Isso forma uma estrutura chamada **árvore de domínio**.
+
+---
+
+## RODC (Read-Only Domain Controller)
+
+### O que é?
+
+Controlador de domínio somente leitura.
+
+---
+
+### Características
+
+- Cópia do servidor principal
+- Não permite alterações críticas
+
+---
+
+### Analogia
+
+Como uma filial com acesso limitado:
+
+- Pode consultar dados
+- Não pode modificar
+
+---
+
+## Instalação do Active Directory
+
+### Pré-requisitos
+
+- Nome do servidor definido
+- IP fixo configurado
+- Espaço em disco disponível
+- DNS (instalado junto com o AD)
+
+---
+
+### Instalação
+
+1. Abrir **Gerenciador do Servidor**
+2. Clicar em:
+
+```text
+Gerenciar → Adicionar funções e recursos
+```
+
+3. Selecionar o servidor
+4. Marcar:
+
+```text
+Serviços de Domínio Active Directory
+```
+
+5. Clicar em **Adicionar recursos**
+6. Avançar até instalar
+
+---
+
+### Promover a Controlador de Domínio
+
+Após instalar:
+
+- Clique em:
+
+```text
+Promover este servidor a um controlador de domínio
+```
+
+---
+
+### Configuração
+
+- Escolher:
+
+```text
+Adicionar uma nova floresta
+```
+
+- Definir domínio (ex: bruss.tec)
+- Escolher nível funcional
+- Criar senha de recuperação
+- Finalizar instalação
+
+O servidor será reiniciado.
+
+---
+
+## DHCP — Distribuição de IP
+
+### O que é?
+
+Serviço que distribui IP automaticamente na rede.
+
+---
+
+### Analogia
+
+Como um atendente que entrega números (IPs) para cada dispositivo.
+
+---
+
+## Instalação do DHCP
+
+1. Abrir **Gerenciador do Servidor**
+2. Clicar em:
+
+```text
+Gerenciar → Adicionar funções e recursos
+```
+
+3. Selecionar:
+
+```text
+Servidor DHCP
+```
+
+4. Avançar até instalar
+
+---
+
+## Configurar Escopo DHCP
+
+### Exemplo de configuração
+
+```text
+IP inicial: 192.168.32.100
+IP final: 192.168.32.200
+Duração: 2 horas
+DNS: 192.168.32.10
+Gateway: 192.168.32.1
+```
+
+---
+
+### Criar Escopo
+
+1. Abrir:
+
+```text
+Ferramentas → DHCP
+```
+
+2. Clicar com botão direito em **IPv4**
+3. Selecionar:
+
+```text
+Novo Escopo
+```
+
+4. Configurar:
+
+- Nome
+- Intervalo de IP
+- Tempo de concessão
+- Gateway
+- DNS
+
+Ignorar WINS.
+
+---
+
+## Testar DHCP
+
+Em outro computador:
+
+```bash
+ipconfig
+```
+
+Verificar:
+
+- IP dentro do intervalo
+- DNS correto
+- Gateway correto
+
+---
+
+## Comparação Geral
+
+| Característica | Workgroup | Active Directory |
+|-------------|-----------|------------------|
+| Tipo | Descentralizado | Centralizado |
+| Usuários | Local | Central |
+| Segurança | Baixa | Alta |
+| Escalabilidade | Limitada | Alta |
+
+---
+
+## Resumo
+
+- Workgroup → simples, doméstico, pequeno
+- Active Directory → profissional, seguro, empresarial
+
+---
+
+## Estrutura Completa de Rede Moderna
+
+Ambientes corporativos utilizam:
+
+- Active Directory (controle)
+- DHCP (IP automático)
+- DNS (resolução de nomes)
+
+---
+
+## Conclusão
+
+O modelo Cliente-Servidor com Active Directory é essencial para redes modernas.
+
+Ele permite:
+
+- Controle total da rede
+- Organização de usuários
+- Segurança avançada
+- Escalabilidade
+
+Sem esse modelo, redes empresariais se tornam difíceis de gerenciar.
