@@ -370,3 +370,208 @@ Servidores são fundamentais para:
 - Organização da rede  
 
 Linux e Windows Server são as principais tecnologias utilizadas no ambiente corporativo.
+
+---
+
+# Apache Tomcat no Debian (Servidor de Aplicações Java)
+
+## O que é o Tomcat?
+
+O Tomcat é um servidor de aplicações Java.
+
+Ele é utilizado para executar aplicações web desenvolvidas em Java.
+
+Analogia:
+
+O Tomcat é como um servidor web especializado em Java, responsável por rodar sistemas feitos nessa linguagem.
+
+---
+
+## Sistema Operacional
+
+Servidor utilizado:
+
+- Debian (Linux)
+
+---
+
+## Preparação do Ambiente
+
+### Passo 1 — Instalar o Linux (Debian)
+
+Durante a instalação:
+
+- Utilizar apenas 1 placa de rede
+- Instalar apenas:
+  - Sistema básico
+  - Servidor SSH
+
+Atenção:
+
+- NÃO instalar o serviço de servidor web
+
+Instalar linuxlogo:
+
+```bash
+apt install linuxlogo
+```
+
+Configurar (opcional):
+
+```bash
+cd /etc
+cat issue.linuxlogo > issue
+```
+
+Configurar IP fixo:
+
+```bash
+cd /etc/network
+nano interfaces
+```
+
+Exemplo:
+
+```bash
+iface enp0s3 inet static
+    address 192.168.X.X
+    netmask 255.255.255.0
+    gateway 192.168.X.1
+```
+
+Reiniciar rede:
+
+```bash
+systemctl restart networking
+```
+
+Configurar rede no VirtualBox:
+
+- Modo: Bridge (Adaptador em Ponte)
+
+Testes:
+
+```bash
+ping google.com
+```
+
+No PC real:
+
+```bash
+ping IP_DO_DEBIAN
+```
+
+---
+
+## Passo 2 — Instalar Java
+
+Instalar o Java (JDK):
+
+```bash
+apt install default-jdk
+```
+
+Verificar instalação:
+
+```bash
+java -version
+javac -version
+```
+
+---
+
+## Passo 3 — Instalar Apache Tomcat
+
+Instalar o Tomcat:
+
+```bash
+apt install tomcat11 tomcat11-admin tomcat11-examples tomcat11-docs
+```
+
+Verificar se está funcionando:
+
+```bash
+systemctl status tomcat11
+```
+
+Acessar no navegador:
+
+```text
+http://IP_DO_SERVIDOR:8080
+```
+
+---
+
+## Passo 4 — Criar usuário admin no Tomcat
+
+Acessar diretório de configuração:
+
+```bash
+cd /etc/tomcat11
+```
+
+Criar backup:
+
+```bash
+cp tomcat-users.xml tomcat-users.xml.bkp
+```
+
+Editar arquivo:
+
+```bash
+nano tomcat-users.xml
+```
+
+Localizar linha:
+
+```xml
+<user username="admin" password="<must-be-changed>" roles="manager-gui"/>
+```
+
+Alterar para:
+
+```xml
+<user username="admin" password="SUA_SENHA" roles="manager-gui,admin-gui"/>
+```
+
+Salvar e sair.
+
+Reiniciar o Tomcat:
+
+```bash
+systemctl restart tomcat11
+```
+
+---
+
+## Acessar painel de administração
+
+No navegador:
+
+```text
+http://IP_DO_SERVIDOR:8080
+```
+
+- Entrar em: Manager App (manager webapp)
+- Fazer login com:
+  - Usuário: admin
+  - Senha: definida anteriormente
+
+---
+
+## Resumo
+
+- Debian instalado
+- IP fixo configurado
+- Java instalado
+- Tomcat instalado
+- Acesso web funcionando
+- Usuário admin configurado
+
+---
+
+## Conclusão
+
+O servidor está pronto para executar aplicações Java utilizando o Apache Tomcat.
+
+Agora é possível gerenciar aplicações remotamente e fazer deploy de sistemas web.
