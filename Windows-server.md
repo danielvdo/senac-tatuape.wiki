@@ -673,3 +673,228 @@ Ele permite:
 - Escalabilidade
 
 Sem esse modelo, redes empresariais se tornam difíceis de gerenciar.
+
+---
+
+# Active Directory — Unidades Organizacionais, Usuários e Controle de Acesso
+
+## Criar Unidade Organizacional (OU)
+
+Passos:
+
+- Abrir: **Ferramentas → Usuários e Computadores do Active Directory**
+- Clicar com botão direito no nome do servidor
+- Selecionar:
+  - Novo → Unidade Organizacional
+- Definir um nome
+- Confirmar
+
+---
+
+## Criar Usuário no Active Directory
+
+Formas de criar:
+
+- Botão direito na área branca → Novo → Usuário
+- Ou: Ação → Novo → Usuário
+
+Passos:
+
+- Inserir nome do usuário
+- Avançar
+- Definir senha
+
+---
+
+## Opções de Senha
+
+Durante a criação, existem 4 opções:
+
+1. Usuário deve alterar a senha no próximo logon  
+2. Usuário não pode alterar a senha  
+3. A senha nunca expira  
+4. Conta desabilitada  
+
+Atenção:
+
+- Algumas opções não podem ser marcadas juntas
+- Selecionar com cuidado
+
+---
+
+## Gerenciar Usuário
+
+Clicar com botão direito no usuário permite:
+
+- Propriedades
+- Desabilitar conta
+- Redefinir senha
+- Mover usuário
+- Outras configurações
+
+Obs:
+
+- Duplo clique também abre Propriedades
+
+---
+
+## Criar Administrador Secundário
+
+Objetivo:
+
+- Evitar perda de acesso ao servidor
+
+Passos:
+
+- Ir em: Users
+- Clicar com botão direito em um administrador existente
+- Selecionar: Copiar
+- Criar novo usuário administrador
+
+Após criar:
+
+- Mover para uma OU (pasta) criada
+
+Vantagem:
+
+- Permite acesso ao servidor caso a senha do administrador principal seja esquecida
+- Possível redefinir senha do administrador principal
+
+---
+
+## Adicionar Computador ao Domínio
+
+Pré-requisito:
+
+- O computador deve conseguir se comunicar com o servidor (DNS funcionando)
+
+Teste:
+
+```bash
+ping nome_do_dominio
+```
+
+Exemplo:
+
+```bash
+ping daniel.tec
+```
+
+Se responder → OK
+
+---
+
+### Entrar no domínio
+
+Passos:
+
+- Ir em:
+  - Configurações → Sistema → Sobre
+- Clicar em:
+  - Configurações avançadas do sistema
+- Aba:
+  - Nome do computador
+- Clicar em:
+  - Alterar
+
+Selecionar:
+
+- Domínio
+
+Inserir:
+
+```text
+daniel.tec
+```
+
+Depois:
+
+- Inserir usuário e senha do administrador do servidor
+
+Finalizar:
+
+- Reiniciar o computador
+
+Login:
+
+- Entrar com usuário criado no servidor
+
+---
+
+## Controle de Acesso — Horário de Logon
+
+Definir horário que o usuário pode acessar:
+
+Passos:
+
+- Abrir: Usuários e Computadores do Active Directory
+- Clicar duas vezes no usuário
+- Ir na aba: Conta
+- Clicar em: Horário de logon
+
+Configurar:
+
+- Definir dias e horários permitidos
+
+Finalizar:
+
+- OK → Aplicar
+
+---
+
+## Controle de Acesso — Computadores Permitidos
+
+Definir em quais computadores o usuário pode logar:
+
+Passos:
+
+- Abrir propriedades do usuário
+- Aba: Conta
+- Clicar em: Fazer logon em...
+
+Alterar:
+
+- De: Todos os computadores
+- Para: Os seguintes computadores
+
+Adicionar:
+
+- Nome dos computadores permitidos
+
+Finalizar:
+
+- OK → Aplicar
+
+---
+
+## Observações
+
+- Para alterar configurações:
+  - Usar botão Editar quando necessário
+- Em ambiente corporativo:
+  - Sempre abrir chamado ou comunicar via e-mail antes de querer mudanças nos usuários (não faça nada quando eles apenas falaram, só apenas faça quando abrir o chamado)
+
+---
+
+## Resumo
+
+- Criar OU organiza a rede
+- Usuários são gerenciados pelo Active Directory
+- Administrador secundário evita perda de acesso
+- Computadores podem entrar no domínio
+- É possível controlar:
+  - Horários de acesso
+  - Máquinas permitidas
+
+---
+
+## Conclusão
+
+O Active Directory permite controle total da rede:
+
+- Gerenciamento de usuários
+- Controle de acesso
+- Organização por unidades
+- Segurança centralizada
+
+Essas práticas são essenciais em ambientes corporativos.
