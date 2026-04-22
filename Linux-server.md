@@ -190,26 +190,30 @@ Selecionar:
 
 ---
 
-# SSH
+## SSH
 
 Permite acesso remoto ao servidor.
 
 ---
 
-# Login
+## Login
 
-login: root  
+```
+login: root
 password: (senha definida)
+```
 
 ---
 
-# Desligar servidor
+## Desligar servidor
 
+```bash
 shutdown -h now
+```
 
 ---
 
-# Observação
+## Observação
 
 Servidores normalmente permanecem ligados continuamente.
 
@@ -238,44 +242,52 @@ Infraestrutura inclui:
 
 # Diretório do Usuário
 
-~ representa o diretório pessoal
+`~` representa o diretório pessoal
 
 Exemplo:
 
+```
 /home/usuario
+```
 
 ---
 
 # Comandos Básicos
 
-pwd  
-ls  
-cd  
-clear  
-history  
-cat arquivo.txt  
+```bash
+pwd
+ls
+cd
+clear
+history
+cat arquivo.txt
+```
 
 ---
 
 # Comandos de Sistema
 
-shutdown -h now  
-reboot  
+```bash
+shutdown -h now
+reboot
+```
 
 ---
 
 # Gerenciamento de Pacotes
 
-apt update  
-apt install nome-do-pacote  
+```bash
+apt update
+apt install nome-do-pacote
+```
 
 ---
 
 # Diretórios Importantes
 
-/etc → configurações  
-/home → usuários  
-/root → administrador  
+- /etc → configurações  
+- /home → usuários  
+- /root → administrador  
 
 ---
 
@@ -288,8 +300,6 @@ apt install nome-do-pacote
 - Alta segurança  
 
 Importante: RAID não substitui backup.
-
----
 
 ## RAID 5 (Paridade)
 
@@ -360,36 +370,21 @@ Sistema para criação de sites e blogs.
 
 ---
 
-# Conclusão
-
-Servidores são fundamentais para:
-
-- Armazenamento de dados  
-- Execução de sistemas  
-- Disponibilidade de serviços  
-- Organização da rede  
-
-Linux e Windows Server são as principais tecnologias utilizadas no ambiente corporativo.
-
----
-
 # Apache Tomcat no Debian (Servidor de Aplicações Java)
 
 ## O que é o Tomcat?
 
 O Tomcat é um servidor de aplicações Java.
 
-Ele é utilizado para executar aplicações web desenvolvidas em Java.
+Ele executa aplicações web desenvolvidas em Java.
 
-Analogia:
+### Analogia
 
-O Tomcat é como um servidor web especializado em Java, responsável por rodar sistemas feitos nessa linguagem.
+É como um servidor web especializado em Java.
 
 ---
 
 ## Sistema Operacional
-
-Servidor utilizado:
 
 - Debian (Linux)
 
@@ -397,18 +392,16 @@ Servidor utilizado:
 
 ## Preparação do Ambiente
 
-### Passo 1 — Instalar o Linux (Debian)
+### Passo 1 — Instalar o Linux
 
-Durante a instalação:
-
-- Utilizar apenas 1 placa de rede
+- 1 placa de rede  
 - Instalar apenas:
-  - Sistema básico
-  - Servidor SSH
+  - Sistema básico  
+  - Servidor SSH  
 
 Atenção:
 
-- NÃO instalar o serviço de servidor web
+- NÃO instalar servidor web
 
 Instalar linuxlogo:
 
@@ -445,9 +438,9 @@ Reiniciar rede:
 systemctl restart networking
 ```
 
-Configurar rede no VirtualBox:
+VirtualBox:
 
-- Modo: Bridge (Adaptador em Ponte)
+- Modo Bridge
 
 Testes:
 
@@ -455,23 +448,19 @@ Testes:
 ping google.com
 ```
 
-No PC real:
-
 ```bash
 ping IP_DO_DEBIAN
 ```
 
 ---
 
-## Passo 2 — Instalar Java
-
-Instalar o Java (JDK):
+### Passo 2 — Instalar Java
 
 ```bash
 apt install default-jdk
 ```
 
-Verificar instalação:
+Verificar:
 
 ```bash
 java -version
@@ -480,63 +469,41 @@ javac -version
 
 ---
 
-## Passo 3 — Instalar Apache Tomcat
-
-Instalar o Tomcat:
+### Passo 3 — Instalar Tomcat
 
 ```bash
 apt install tomcat11 tomcat11-admin tomcat11-examples tomcat11-docs
 ```
 
-Verificar se está funcionando:
+Verificar:
 
 ```bash
 systemctl status tomcat11
 ```
 
-Acessar no navegador:
+Acessar:
 
-```text
+```
 http://IP_DO_SERVIDOR:8080
 ```
 
 ---
 
-## Passo 4 — Criar usuário admin no Tomcat
-
-Acessar diretório de configuração:
+### Passo 4 — Criar usuário admin
 
 ```bash
 cd /etc/tomcat11
-```
-
-Criar backup:
-
-```bash
 cp tomcat-users.xml tomcat-users.xml.bkp
-```
-
-Editar arquivo:
-
-```bash
 nano tomcat-users.xml
 ```
 
-Localizar linha:
-
-```xml
-<user username="admin" password="<must-be-changed>" roles="manager-gui"/>
-```
-
-Alterar para:
+Alterar:
 
 ```xml
 <user username="admin" password="SUA_SENHA" roles="manager-gui,admin-gui"/>
 ```
 
-Salvar e sair.
-
-Reiniciar o Tomcat:
+Reiniciar:
 
 ```bash
 systemctl restart tomcat11
@@ -544,116 +511,51 @@ systemctl restart tomcat11
 
 ---
 
-## Acessar painel de administração
+## Acesso
 
-No navegador:
-
-```text
+```
 http://IP_DO_SERVIDOR:8080
 ```
 
-- Entrar em: Manager App (manager webapp)
-- Fazer login com:
-  - Usuário: admin
-  - Senha: definida anteriormente
+- Manager App  
+- Login: admin  
+
 ---
-# MySQL (Oracle) + Deploy de Aplicação Java no Tomcat
 
-## Passo 5 — Instalar o Banco de Dados MySQL
+# MySQL + Deploy Java
 
-### Instalar dependências
+## Passo 5 — Instalar MySQL
 
 ```bash
 apt install gnupg
-```
-
----
-
-### Baixar repositório oficial do MySQL
-
-Acessar:
-
-- mysql.com → Downloads → MySQL Community → MySQL APT Repository
-- Copiar o link em: "No thanks, just start my download"
-
-Baixar com wget:
-
-```bash
 wget https://dev.mysql.com/get/mysql-apt-config_0.8.36-1_all.deb
-```
-
-Verificar arquivo:
-
-```bash
-ls
-```
-
-Instalar pacote:
-
-```bash
 dpkg -i mysql-apt-config_0.8.36-1_all.deb
-```
-
----
-
-### Instalar MySQL Server
-
-```bash
 apt update
 apt install mysql-server
 ```
 
-Durante a instalação:
-
-- Definir senha do usuário root do MySQL (administrador do banco)
-
----
-
-### Verificar instalação
+Verificar:
 
 ```bash
 mysql -V
 ```
 
-Se mostrar a versão → instalado corretamente
-
 ---
 
-## Acessar o MySQL
-
-Entrar no terminal do MySQL:
+## Acessar MySQL
 
 ```bash
 mysql -u root -p
 ```
 
-- Digitar a senha definida
-
 ---
 
-## Comandos Básicos do MySQL
-
-Ver bancos de dados:
+## Comandos MySQL
 
 ```sql
 show databases;
-```
-
-Criar banco:
-
-```sql
 create database agenda;
-```
-
-Selecionar banco:
-
-```sql
 use agenda;
-```
-
-Ver tabelas:
-
-```sql
 show tables;
 ```
 
@@ -668,108 +570,45 @@ create table contatos(
 );
 ```
 
-Descrever tabela:
-
 ```sql
 describe contatos;
-```
-
-Consultar dados:
-
-```sql
 select * from contatos;
 ```
 
 ---
 
-## Exemplo de Aplicação Java (Agenda de Contatos)
+## Deploy WAR
 
-Aplicação:
+Acessar:
 
-- Sistema simples de agenda
-- Conecta no banco MySQL
-
-Banco utilizado:
-
-- agenda
-
-Tabela:
-
-- contatos
-
----
-
-## Deploy de Aplicação WAR no Tomcat
-
-### Acessar o Tomcat
-
-No navegador:
-
-```text
+```
 http://IP_DO_SERVIDOR:8080
 ```
 
----
-
-### Acessar Manager
-
-- Clicar em: Manager App (manager webapp)
-- Fazer login com usuário admin
+- Manager App  
+- WAR file to deploy  
+- Escolher arquivo `.war`  
+- Deploy  
 
 ---
 
-### Enviar arquivo WAR
+# Resumo
 
-Na seção:
-
-- WAR file to deploy
-
-Passos:
-
-- Clicar em: Escolher ficheiro
-- Selecionar arquivo `.war`
-- Clicar em Deploy
+- Debian instalado  
+- IP fixo configurado  
+- Java instalado  
+- Tomcat instalado  
+- MySQL configurado  
+- Deploy funcionando  
 
 ---
 
-## Conclusão
+# Conclusão
 
-Com isso, o servidor está completo para aplicações web Java:
+Servidor pronto para aplicações Java com:
 
-- Banco de dados (MySQL)
-- Servidor de aplicações (Tomcat)
-- Deploy via arquivo WAR
+- Banco de dados (MySQL)  
+- Servidor de aplicações (Tomcat)  
+- Deploy via WAR  
 
-Isso representa um ambiente real utilizado em sistemas corporativos.
-
----
-
-## Resumo
-
-- Debian instalado
-- IP fixo configurado
-- Java instalado
-- Tomcat instalado
-- Acesso web funcionando
-- Usuário admin configurado
-- MySQL instalado e configurado
-- Banco criado
-- Tabela criada
-- Aplicação Java preparada
-- Deploy realizado via Tomcat
-
----
-
-## Conclusão
-
-O servidor está pronto para executar aplicações Java utilizando o Apache Tomcat.
-
-Agora é possível gerenciar aplicações remotamente e fazer deploy de sistemas web.
-
-O servidor está completo para aplicações web Java:
-
-- Banco de dados (MySQL)
-- Servidor de aplicações (Tomcat)
-- Deploy via arquivo WAR
-
-Isso representa um ambiente real utilizado em sistemas corporativos.
+Ambiente real utilizado em empresas.
