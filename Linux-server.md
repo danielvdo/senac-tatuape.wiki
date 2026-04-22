@@ -556,6 +556,191 @@ http://IP_DO_SERVIDOR:8080
 - Fazer login com:
   - Usuário: admin
   - Senha: definida anteriormente
+---
+# MySQL (Oracle) + Deploy de Aplicação Java no Tomcat
+
+## Passo 5 — Instalar o Banco de Dados MySQL
+
+### Instalar dependências
+
+```bash
+apt install gnupg
+```
+
+---
+
+### Baixar repositório oficial do MySQL
+
+Acessar:
+
+- mysql.com → Downloads → MySQL Community → MySQL APT Repository
+- Copiar o link em: "No thanks, just start my download"
+
+Baixar com wget:
+
+```bash
+wget https://dev.mysql.com/get/mysql-apt-config_0.8.36-1_all.deb
+```
+
+Verificar arquivo:
+
+```bash
+ls
+```
+
+Instalar pacote:
+
+```bash
+dpkg -i mysql-apt-config_0.8.36-1_all.deb
+```
+
+---
+
+### Instalar MySQL Server
+
+```bash
+apt update
+apt install mysql-server
+```
+
+Durante a instalação:
+
+- Definir senha do usuário root do MySQL (administrador do banco)
+
+---
+
+### Verificar instalação
+
+```bash
+mysql -V
+```
+
+Se mostrar a versão → instalado corretamente
+
+---
+
+## Acessar o MySQL
+
+Entrar no terminal do MySQL:
+
+```bash
+mysql -u root -p
+```
+
+- Digitar a senha definida
+
+---
+
+## Comandos Básicos do MySQL
+
+Ver bancos de dados:
+
+```sql
+show databases;
+```
+
+Criar banco:
+
+```sql
+create database agenda;
+```
+
+Selecionar banco:
+
+```sql
+use agenda;
+```
+
+Ver tabelas:
+
+```sql
+show tables;
+```
+
+Criar tabela:
+
+```sql
+create table contatos(
+ idcon int primary key auto_increment,
+ nome varchar(30) not null,
+ fone varchar(15) not null,
+ email varchar(30)
+);
+```
+
+Descrever tabela:
+
+```sql
+describe contatos;
+```
+
+Consultar dados:
+
+```sql
+select * from contatos;
+```
+
+---
+
+## Exemplo de Aplicação Java (Agenda de Contatos)
+
+Aplicação:
+
+- Sistema simples de agenda
+- Conecta no banco MySQL
+
+Banco utilizado:
+
+- agenda
+
+Tabela:
+
+- contatos
+
+---
+
+## Deploy de Aplicação WAR no Tomcat
+
+### Acessar o Tomcat
+
+No navegador:
+
+```text
+http://IP_DO_SERVIDOR:8080
+```
+
+---
+
+### Acessar Manager
+
+- Clicar em: Manager App (manager webapp)
+- Fazer login com usuário admin
+
+---
+
+### Enviar arquivo WAR
+
+Na seção:
+
+- WAR file to deploy
+
+Passos:
+
+- Clicar em: Escolher ficheiro
+- Selecionar arquivo `.war`
+- Clicar em Deploy
+
+---
+
+## Conclusão
+
+Com isso, o servidor está completo para aplicações web Java:
+
+- Banco de dados (MySQL)
+- Servidor de aplicações (Tomcat)
+- Deploy via arquivo WAR
+
+Isso representa um ambiente real utilizado em sistemas corporativos.
 
 ---
 
@@ -567,6 +752,11 @@ http://IP_DO_SERVIDOR:8080
 - Tomcat instalado
 - Acesso web funcionando
 - Usuário admin configurado
+- MySQL instalado e configurado
+- Banco criado
+- Tabela criada
+- Aplicação Java preparada
+- Deploy realizado via Tomcat
 
 ---
 
@@ -575,3 +765,11 @@ http://IP_DO_SERVIDOR:8080
 O servidor está pronto para executar aplicações Java utilizando o Apache Tomcat.
 
 Agora é possível gerenciar aplicações remotamente e fazer deploy de sistemas web.
+
+O servidor está completo para aplicações web Java:
+
+- Banco de dados (MySQL)
+- Servidor de aplicações (Tomcat)
+- Deploy via arquivo WAR
+
+Isso representa um ambiente real utilizado em sistemas corporativos.
