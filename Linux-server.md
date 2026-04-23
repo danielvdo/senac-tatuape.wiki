@@ -1,8 +1,14 @@
+# Infraestrutura de Servidores Linux (Guia Wiki)
+
+Este documento apresenta os principais conceitos, ferramentas e práticas utilizadas em servidores no ambiente corporativo, com foco em Linux.
+
+---
+
 # Servidores no Mundo Corporativo
 
-No ambiente corporativo, servidores são computadores especializados que fornecem serviços para outros dispositivos da rede (clientes).
+Um servidor é um computador responsável por fornecer serviços para outros dispositivos (clientes) dentro de uma rede.
 
-## Serviços comuns
+## Principais serviços
 
 - Armazenamento de arquivos  
 - Hospedagem de sites  
@@ -11,8 +17,10 @@ No ambiente corporativo, servidores são computadores especializados que fornece
 - Aplicações empresariais  
 - E-mail corporativo  
 
-### Analogia
-Um servidor funciona como uma central de serviços. Assim como um restaurante atende vários clientes ao mesmo tempo, o servidor atende vários computadores na rede.
+### Explicação
+
+O servidor funciona como um fornecedor de recursos.  
+Sempre que um usuário acessa um sistema, arquivo ou site, existe um servidor atendendo essa requisição.
 
 ---
 
@@ -23,18 +31,19 @@ Um servidor de rede disponibiliza recursos para outros dispositivos conectados.
 ## Exemplos
 
 - Servidor de arquivos → armazena documentos  
-- Servidor web → hospeda sites e aplicações  
-- Servidor de e-mail → gerencia e-mails  
-- Servidor de banco de dados → guarda informações  
+- Servidor web → hospeda sites  
+- Servidor de e-mail → gerencia mensagens  
+- Servidor de banco de dados → armazena dados  
 
 ### Exemplo prático
-Quando um funcionário acessa um arquivo compartilhado, ele está utilizando um servidor de arquivos.
+
+Ao abrir um arquivo compartilhado na empresa, você está acessando um servidor de arquivos.
 
 ---
 
 # Data Center
 
-Um data center é um ambiente projetado para armazenar e operar vários servidores.
+Um data center é um ambiente físico onde ficam concentrados vários servidores.
 
 ## Infraestrutura
 
@@ -44,39 +53,40 @@ Um data center é um ambiente projetado para armazenar e operar vários servidor
 - Segurança física  
 - Monitoramento constante  
 
-### Analogia
-Funciona como uma grande biblioteca digital.
+### Explicação
+
+Servidores precisam funcionar continuamente.  
+O data center garante estabilidade e disponibilidade.
 
 ---
 
 # Linux Server
 
-Grande parte dos servidores utiliza Linux devido a:
+O Linux é amplamente utilizado em servidores.
+
+## Vantagens
 
 - Estabilidade  
 - Segurança  
 - Flexibilidade  
-- Amplo uso no mercado  
+- Código aberto  
 
 ---
 
-# O que é Linux?
+# O que é o Kernel
 
-Linux é um sistema operacional baseado em um kernel.
+O kernel é o núcleo do sistema operacional.
 
-## Kernel
+## Funções
 
-Responsável por:
+- Controlar hardware  
+- Gerenciar memória  
+- Gerenciar processos  
+- Controlar dispositivos  
 
-- Controle de hardware  
-- Gerenciamento de memória  
-- Gerenciamento de processos  
-- Controle de dispositivos  
+### Explicação
 
-### Analogia
-O kernel é o motor do sistema operacional.
-
-Linux é open source (código aberto).
+O kernel faz a comunicação entre o software e o hardware.
 
 ---
 
@@ -84,192 +94,92 @@ Linux é open source (código aberto).
 
 Uma distribuição Linux é um sistema completo baseado no kernel.
 
-Inclui:
+## Inclui
 
 - Interface gráfica (opcional)  
 - Programas básicos  
 - Ferramentas administrativas  
 - Gerenciador de pacotes  
 
-## Distribuições populares
-
-### Red Hat Enterprise Linux (RHEL)
-
-- Uso corporativo  
-- Suporte profissional  
-- Licença paga  
-
-### Ubuntu Server
-
-- Fácil de usar  
-- Popular  
-- Versões gratuita e Pro  
+## Principais distribuições
 
 ### Debian
-
 - Muito estável  
-- Totalmente livre  
-- Atualizações mais conservadoras  
+- Atualizações seguras  
 
----
+### Ubuntu Server
+- Fácil de usar  
+- Muito popular  
 
-# Android
-
-O Android utiliza o kernel Linux.
+### RHEL
+- Uso corporativo  
+- Suporte profissional  
 
 ---
 
 # Linux no Mercado Corporativo
 
-Utilizado em:
+O Linux é amplamente utilizado em:
 
 - Servidores web  
 - Computação em nuvem  
 - Supercomputadores  
 - Infraestrutura da internet  
 
+### Explicação
+
+Ele é preferido por empresas devido à confiabilidade e possibilidade de personalização.
+
 ---
 
 # Instalação do Debian Server
 
-## Passo 1 — Início
+## Etapas principais
 
-Selecionar:
-
-Graphical Install
-
----
-
-## Passo 2 — Configurações iniciais
-
-Configurar:
-
-- Idioma  
-- Região  
-- Teclado  
-- Rede  
-
-Domínio: opcional
+1. Selecionar Graphical Install  
+2. Configurar idioma, rede e teclado  
+3. Definir senha do root  
+4. Configurar disco com LVM  
+5. Instalar apenas:
+   - SSH  
+   - Utilitários padrão  
 
 ---
 
-## Passo 3 — Senha root
-
-Definir senha do administrador.
-
----
-
-## Passo 4 — Particionamento
-
-Selecionar:
-
-Assistido - usar disco inteiro e configurar LVM
-
-### LVM
-
-Permite gerenciamento flexível de discos.
-
----
-
-## Passo 5 — Partições
-
-Selecionar:
-
-- /home  
-- /var  
-- /tmp  
-
----
-
-## Passo 6 — Software
-
-Selecionar:
-
-- Servidor SSH  
-- Utilitários padrão  
-
----
-
-## SSH
-
-Permite acesso remoto ao servidor.
-
----
-
-## Login
-
-```
-login: root
-password: (senha definida)
-```
-
----
-
-## Desligar servidor
-
-```bash
-shutdown -h now
-```
-
----
-
-## Observação
-
-Servidores normalmente permanecem ligados continuamente.
-
-Infraestrutura inclui:
-
-- Energia redundante  
-- Geradores  
-- Nobreaks  
-
----
-
-# Tipos de Usuário no Linux
+# Tipos de Usuário
 
 ## Usuário comum
 
 - Permissões limitadas  
-- Acesso a arquivos pessoais  
+- Uso diário  
 
-## Usuário root
+## Root (Administrador)
 
 - Controle total do sistema  
-- Instala programas  
-- Altera configurações  
+
+### Explicação
+
+O usuário root possui acesso completo e deve ser utilizado com cuidado.
 
 ---
 
-# Diretório do Usuário
+# Diretórios Importantes
 
-`~` representa o diretório pessoal
-
-Exemplo:
-
-```
-/home/usuario
-```
+- /etc → arquivos de configuração  
+- /home → diretórios dos usuários  
+- /root → diretório do administrador  
 
 ---
 
 # Comandos Básicos
 
 ```bash
-pwd
-ls
-cd
-clear
-history
-cat arquivo.txt
-```
-
----
-
-# Comandos de Sistema
-
-```bash
-shutdown -h now
-reboot
+pwd        # mostra diretório atual
+ls         # lista arquivos
+cd         # muda diretório
+clear      # limpa tela
+history    # histórico de comandos
+cat arquivo.txt  # mostra conteúdo
 ```
 
 ---
@@ -281,77 +191,75 @@ apt update
 apt install nome-do-pacote
 ```
 
----
+### Explicação
 
-# Diretórios Importantes
-
-- /etc → configurações  
-- /home → usuários  
-- /root → administrador  
+O APT é utilizado para instalar e atualizar softwares no sistema.
 
 ---
 
-# RAID
+# Rede no Linux
 
-## RAID 1 (Espelhamento)
+## Comandos úteis
 
-- Usa 2 discos  
-- Dados são duplicados  
-- Alta segurança  
+```bash
+ip a
+ping google.com
+```
 
-Importante: RAID não substitui backup.
+### Explicação
 
-## RAID 5 (Paridade)
-
-- Mínimo de 3 discos  
-- Melhor desempenho  
-- Tolerância a falha de 1 disco  
+- ip a mostra informações de rede  
+- ping testa conectividade  
 
 ---
 
-# Tipos de Rede
+# Serviços no Linux
 
-## Workgroup
+Gerenciados com:
 
-- Sem servidor central  
-- Configuração individual  
-- Baixa segurança  
+```bash
+systemctl
+```
 
-## Cliente-Servidor (Active Directory)
+## Exemplos
 
-- Controle centralizado  
-- Login único  
-- Alta segurança  
+```bash
+systemctl status ssh
+systemctl start ssh
+systemctl stop ssh
+systemctl restart ssh
+```
 
----
+### Explicação
 
-# Active Directory
-
-Servidor se torna um Controlador de Domínio (DC).
-
-Funções:
-
-- Gerenciar usuários  
-- Controlar acesso  
-- Organizar rede  
+Serviços são processos que executam tarefas em segundo plano.
 
 ---
 
-# DHCP
+# SSH (Acesso Remoto)
 
-Distribui IP automaticamente na rede.
+O SSH permite acessar o servidor remotamente de forma segura.
+
+### Explicação
+
+É possível administrar o servidor à distância através da rede.
 
 ---
 
-# Windows Server
+# Servidor Web (Apache)
 
-Sistema operacional da Microsoft para servidores.
+## Instalação
 
-## Funções
+```bash
+apt install apache2
+```
 
-- Gerenciar usuários  
-- Controlar rede  
-- Fornecer serviços  
+## Controle
+
+```bash
+systemctl start apache2
+systemctl stop apache2
+```
 
 ---
 
@@ -361,254 +269,78 @@ Sistema operacional da Microsoft para servidores.
 
 - Linux  
 - Apache  
-- MariaDB/MySQL  
+- MySQL/MariaDB  
 - PHP  
 
-## WordPress
+### Explicação
 
-Sistema para criação de sites e blogs.
-
----
-
-# Apache Tomcat no Debian (Servidor de Aplicações Java)
-
-## O que é o Tomcat?
-
-O Tomcat é um servidor de aplicações Java.
-
-Ele executa aplicações web desenvolvidas em Java.
-
-### Analogia
-
-É como um servidor web especializado em Java.
+Esse conjunto permite a criação e execução de sites dinâmicos.
 
 ---
 
-## Sistema Operacional
+# Apache Tomcat (Java)
 
-- Debian (Linux)
+Servidor responsável por executar aplicações Java.
 
----
-
-## Preparação do Ambiente
-
-### Passo 1 — Instalar o Linux
-
-- 1 placa de rede  
-- Instalar apenas:
-  - Sistema básico  
-  - Servidor SSH  
-
-Atenção:
-
-- NÃO instalar servidor web
-
-Instalar linuxlogo:
-
-```bash
-apt install linuxlogo
-```
-
-Configurar (opcional):
-
-```bash
-cd /etc
-cat issue.linuxlogo > issue
-```
-
-Configurar IP fixo:
-
-```bash
-cd /etc/network
-nano interfaces
-```
-
-Exemplo:
-
-```bash
-iface enp0s3 inet static
-    address 192.168.X.X
-    netmask 255.255.255.0
-    gateway 192.168.X.1
-```
-
-Reiniciar rede:
-
-```bash
-systemctl restart networking
-```
-
-VirtualBox:
-
-- Modo Bridge
-
-Testes:
-
-```bash
-ping google.com
-```
-
-```bash
-ping IP_DO_DEBIAN
-```
-
----
-
-### Passo 2 — Instalar Java
+## Instalação
 
 ```bash
 apt install default-jdk
+apt install tomcat11
 ```
-
-Verificar:
-
-```bash
-java -version
-javac -version
-```
-
----
-
-### Passo 3 — Instalar Tomcat
-
-```bash
-apt install tomcat11 tomcat11-admin tomcat11-examples tomcat11-docs
-```
-
-Verificar:
-
-```bash
-systemctl status tomcat11
-```
-
-Acessar:
-
-```
-http://IP_DO_SERVIDOR:8080
-```
-
----
-
-### Passo 4 — Criar usuário admin
-
-```bash
-cd /etc/tomcat11
-cp tomcat-users.xml tomcat-users.xml.bkp
-nano tomcat-users.xml
-```
-
-Alterar:
-
-```xml
-<user username="admin" password="SUA_SENHA" roles="manager-gui,admin-gui"/>
-```
-
-Reiniciar:
-
-```bash
-systemctl restart tomcat11
-```
-
----
 
 ## Acesso
 
 ```
-http://IP_DO_SERVIDOR:8080
+http://IP:8080
 ```
-
-- Manager App  
-- Login: admin  
 
 ---
 
-# MySQL + Deploy Java
+# MySQL (Banco de Dados)
 
-## Passo 5 — Instalar MySQL
+## Instalação
 
 ```bash
-apt install gnupg
-wget https://dev.mysql.com/get/mysql-apt-config_0.8.36-1_all.deb
-dpkg -i mysql-apt-config_0.8.36-1_all.deb
-apt update
 apt install mysql-server
 ```
 
-Verificar:
-
-```bash
-mysql -V
-```
-
----
-
-## Acessar MySQL
-
-```bash
-mysql -u root -p
-```
-
----
-
-## Comandos MySQL
+## Comandos básicos
 
 ```sql
-show databases;
-create database agenda;
-use agenda;
-show tables;
-```
-
-Criar tabela:
-
-```sql
-create table contatos(
- idcon int primary key auto_increment,
- nome varchar(30) not null,
- fone varchar(15) not null,
- email varchar(30)
-);
-```
-
-```sql
-describe contatos;
-select * from contatos;
+SHOW DATABASES;
+CREATE DATABASE agenda;
+USE agenda;
 ```
 
 ---
 
-## Deploy WAR
+# Deploy de Aplicações Java
 
-Acessar:
+Um arquivo .war contém uma aplicação Java pronta.
 
-```
-http://IP_DO_SERVIDOR:8080
-```
+## Etapas
 
-- Manager App  
-- WAR file to deploy  
-- Escolher arquivo `.war`  
-- Deploy  
-
----
-
-# Resumo
-
-- Debian instalado  
-- IP fixo configurado  
-- Java instalado  
-- Tomcat instalado  
-- MySQL configurado  
-- Deploy funcionando  
+1. Acessar o Tomcat  
+2. Fazer upload do arquivo  
+3. Executar deploy  
 
 ---
 
 # Conclusão
 
-Servidor pronto para aplicações Java com:
+Essa infraestrutura permite:
 
-- Banco de dados (MySQL)  
-- Servidor de aplicações (Tomcat)  
-- Deploy via WAR  
+- Hospedar aplicações web  
+- Gerenciar bancos de dados  
+- Executar sistemas Java  
+- Administrar servidores remotamente  
 
-Ambiente real utilizado em empresas.
+## Resumo
+
+- Linux → sistema base  
+- Apache → servidor web  
+- MySQL → banco de dados  
+- Tomcat → aplicações Java  
+
+Essa estrutura é amplamente utilizada em ambientes corporativos.
