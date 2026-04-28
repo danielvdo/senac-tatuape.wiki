@@ -898,3 +898,203 @@ O Active Directory permite controle total da rede:
 - Segurança centralizada
 
 Essas práticas são essenciais em ambientes corporativos.
+
+---
+
+# Gerenciamento de Grupos e Permissões no Windows Server
+
+Este guia explica como funcionam os grupos, seus tipos, escopos e como controlar permissões de acesso em pastas.
+
+---
+
+# Tipos de Grupo
+
+Ao criar um grupo no servidor, é necessário escolher o tipo.
+
+## Distribuição
+
+- Utilizado para criar listas de e-mail  
+- Não define permissões no sistema  
+
+### Explicação
+
+Serve apenas para comunicação, como enviar e-mails para vários usuários ao mesmo tempo.
+
+---
+
+## Segurança
+
+- Utilizado para definir permissões  
+- Controla acesso a arquivos, pastas e recursos  
+
+### Explicação
+
+Esse é o tipo mais usado em servidores, pois permite controlar quem pode acessar o quê.
+
+---
+
+# Escopo do Grupo
+
+O escopo define até onde o grupo pode ser utilizado dentro da rede.
+
+## Domínio Local
+
+- Usado apenas dentro de um domínio específico  
+
+### Explicação
+
+Permite adicionar usuários de qualquer lugar, mas só pode ser usado para dar permissões dentro daquele domínio.
+
+---
+
+## Global
+
+- Contém usuários do próprio domínio  
+
+### Explicação
+
+É usado para organizar usuários de um mesmo domínio, geralmente por função (ex: vendedores, TI).
+
+---
+
+## Universal
+
+- Pode conter usuários de toda a floresta  
+
+### Explicação
+
+É utilizado em ambientes maiores, com vários domínios conectados.
+
+---
+
+# Adicionando Usuários ao Grupo
+
+## Método 1 (pelo grupo)
+
+1. Clique no grupo criado  
+2. Vá em **Membros**  
+3. Adicione os usuários desejados  
+
+---
+
+## Método 2 (pelo usuário)
+
+1. Acesse o usuário  
+2. Vá em **Membro de**  
+3. Adicione o grupo desejado  
+
+---
+
+# Grupos dentro de Grupos
+
+É possível adicionar grupos dentro de outros grupos.
+
+## Exemplo
+
+- Grupo: `Vendas`  
+- Grupo: `Vendedores`  
+
+Você pode adicionar o grupo **Vendas** dentro do grupo **Vendedores**.
+
+### Explicação
+
+Isso facilita a administração, pois você organiza permissões em níveis.
+
+---
+
+# Compartilhamento de Pastas
+
+Você pode criar pastas no servidor para uso na rede.
+
+## Tipos de Permissão
+
+### Leitura
+
+- Usuário pode apenas visualizar  
+- Não pode modificar arquivos  
+
+### Leitura/Gravação
+
+- Usuário pode visualizar  
+- Pode editar, criar e excluir arquivos  
+
+---
+
+# Configuração de Permissões
+
+Após criar uma pasta:
+
+1. Clique com botão direito  
+2. Vá em **Propriedades**
+
+---
+
+## Aba Compartilhamento
+
+- Acesse **Compartilhamento Avançado**  
+- Defina quantas pessoas podem acessar simultaneamente  
+- Adicione comentários (opcional)  
+
+### Explicação
+
+Essa aba controla o acesso pela rede.
+
+---
+
+## Aba Segurança
+
+- Adicionar ou remover usuários  
+- Definir permissões específicas:
+  - Permitir  
+  - Negar  
+  - Apenas leitura  
+
+### Explicação
+
+Essa aba controla exatamente o que cada usuário pode fazer.
+
+---
+
+# Comportamento do Usuário
+
+Quando um usuário acessa o sistema:
+
+- Ele só pode acessar pastas com permissão  
+- Ao tentar acessar algo sem permissão:
+  - O sistema bloqueia  
+  - Aparece aviso de acesso negado  
+
+### Explicação
+
+Isso garante segurança e controle dentro do ambiente corporativo.
+
+---
+
+# Conclusão
+
+O uso de grupos e permissões permite:
+
+- Organizar usuários  
+- Controlar acesso a arquivos  
+- Aumentar segurança  
+- Facilitar administração do sistema  
+
+Essa prática é essencial em ambientes corporativos com múltiplos usuários.
+
+---
+
+# Resumo
+
+- Grupos podem ser de **Distribuição** (e-mail) ou **Segurança** (permissões)  
+- Escopos definem alcance: **Domínio Local**, **Global** e **Universal**  
+- Usuários podem ser adicionados pelo grupo ou pelo próprio usuário  
+- É possível adicionar **grupos dentro de grupos** para melhor organização  
+- Pastas podem ter permissões de:
+  - Leitura  
+  - Leitura/Gravação  
+- Permissões são configuradas nas abas:
+  - Compartilhamento  
+  - Segurança  
+- Usuários só acessam o que têm permissão  
+
+**Isso garante organização, controle e segurança no ambiente corporativo.**
