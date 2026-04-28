@@ -1098,3 +1098,192 @@ Essa prática é essencial em ambientes corporativos com múltiplos usuários.
 - Usuários só acessam o que têm permissão  
 
 **Isso garante organização, controle e segurança no ambiente corporativo.**
+
+---
+
+# Script de Logon e Controle de Acesso no Windows Server
+
+Este guia explica como configurar scripts de logon e controlar a visibilidade de pastas para usuários em um ambiente de rede.
+
+---
+
+# Script de Logon
+
+O script de logon é executado automaticamente quando o usuário faz login no sistema.
+
+Ele pode ser usado para:
+
+- Mapear unidades de rede  
+- Abrir programas  
+- Abrir sites  
+- Automatizar tarefas  
+
+---
+
+# Local do Script
+
+Os scripts devem ser armazenados no seguinte caminho:
+
+```
+Windows → SYSVOL → sysvol → NOME_DO_SERVIDOR → scripts
+```
+
+### Explicação
+
+Esse diretório é compartilhado automaticamente no domínio, permitindo que todos os usuários tenham acesso ao script no momento do logon.
+
+---
+
+# Criando o Script
+
+O script deve ser criado em um arquivo com extensão:
+
+- `.bat`  
+- `.cmd`  
+
+## Exemplo de criação
+
+1. Abrir o Bloco de Notas  
+2. Escrever os comandos  
+3. Salvar como:
+
+```
+logon.cmd
+```
+
+> Importante: selecionar **"Todos os arquivos"** ao salvar.
+
+---
+
+# Comandos Utilizados
+
+## Mapear unidade de rede
+
+```bat
+net use p: \\servidor\projeto
+```
+
+### Explicação
+
+- `p:` → letra da unidade  
+- `\\servidor\projeto` → caminho da pasta compartilhada  
+
+---
+
+## Abrir site
+
+```bat
+start http://www.youtube.com
+```
+
+---
+
+## Abrir programa
+
+```bat
+start %windir%\system32\notepad.exe
+```
+
+### Explicação
+
+O comando `start` executa programas, arquivos ou abre sites automaticamente ao logar.
+
+---
+
+# Aplicando o Script ao Usuário
+
+1. Acessar os usuários no servidor  
+2. Selecionar o usuário desejado  
+3. Abrir **Propriedades**  
+4. Ir até a aba **Perfil**  
+5. No campo **Script de logon**, inserir o nome do arquivo:
+
+```
+logon.cmd
+```
+
+---
+
+# Boas Práticas
+
+- Não usar caracteres especiais:
+  - ç, ã, espaços  
+- Garantir que o nome do arquivo esteja correto  
+- Conferir a extensão (.bat ou .cmd)  
+- Utilizar nomes exatos dos caminhos  
+
+---
+
+# Dicas Importantes
+
+- Você pode copiar o caminho da pasta em:
+  - Propriedades → Compartilhamento  
+- Isso evita erros no script  
+
+- Ao salvar:
+  - Selecionar "Todos os arquivos"  
+  - Definir manualmente `.cmd` ou `.bat`  
+
+- Evitar abrir programas desnecessários no logon (ex: Paint)
+
+---
+
+# Ocultar Arquivos e Pastas
+
+É possível esconder arquivos/pastas de usuários que não possuem permissão.
+
+## Caminho
+
+1. Gerenciador do Servidor  
+2. Serviços de Arquivo e Armazenamento  
+3. Compartilhamentos  
+4. Selecionar a pasta  
+5. Propriedades  
+6. Configurações  
+
+## Ativar
+
+- Habilitar **Enumeração Baseada em Acesso**
+
+---
+
+## Explicação
+
+Com essa opção ativada:
+
+- O usuário só vê pastas que tem permissão  
+- Pastas sem acesso ficam invisíveis  
+
+---
+
+# Requisito Importante
+
+Para funcionar corretamente:
+
+- Criar pastas separadas por usuário  
+- Definir permissões específicas  
+- Compartilhar corretamente  
+
+---
+
+# Conclusão
+
+Scripts de logon permitem automatizar tarefas no ambiente corporativo.
+
+Já a enumeração baseada em acesso aumenta a segurança ao esconder conteúdos não autorizados.
+
+---
+
+# Resumo
+
+- Script de logon automatiza ações ao entrar no sistema  
+- Deve ser salvo como `.bat` ou `.cmd`  
+- Local padrão: SYSVOL → scripts  
+- Comandos principais:
+  - `net use` → mapear rede  
+  - `start` → abrir programas ou sites  
+- Script é configurado no perfil do usuário  
+- Evitar erros de nome e extensão  
+- Enumeração baseada em acesso oculta pastas sem permissão  
+
+**Isso melhora organização, automação e segurança no servidor.**
