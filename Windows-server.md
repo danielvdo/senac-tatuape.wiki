@@ -1287,3 +1287,150 @@ Já a enumeração baseada em acesso aumenta a segurança ao esconder conteúdos
 - Enumeração baseada em acesso oculta pastas sem permissão  
 
 **Isso melhora organização, automação e segurança no servidor.**
+
+---
+# Pasta Oculta na Rede (Windows Server)
+
+Este guia explica como criar uma pasta compartilhada oculta na rede e configurar acesso individual para usuários.
+
+---
+
+# Criação da Pasta
+
+1. Criar uma pasta em algum volume do servidor  
+2. Clicar com botão direito → **Propriedades**  
+3. Ir até a aba **Compartilhamento**  
+4. Clicar em **Compartilhamento Avançado...**  
+5. Marcar **Compartilhar esta pasta**
+
+---
+
+# Ocultando a Pasta
+
+Para tornar a pasta oculta na rede, altere o nome do compartilhamento:
+
+Exemplo:
+
+```
+HOME$
+```
+
+### Explicação
+
+O símbolo `$` no final do nome faz com que a pasta não apareça na listagem da rede.  
+Ela ainda pode ser acessada diretamente pelo caminho.
+
+---
+
+# Configuração de Permissões
+
+1. Dentro do compartilhamento avançado, clicar em **Permissões**  
+2. Remover todos os usuários existentes  
+3. Adicionar apenas:
+
+```
+Usuários do domínio
+```
+
+### Explicação
+
+Isso garante que apenas usuários autenticados no domínio possam acessar a pasta.
+
+---
+
+# Configuração no Active Directory
+
+1. Abrir **Gerenciador do Servidor**  
+2. Ir em **Ferramentas**  
+3. Abrir **Usuários e Computadores do Active Directory**  
+4. Selecionar os usuários desejados  
+5. Clicar em **Propriedades**  
+6. Ir até a aba **Perfil**
+
+---
+
+# Pasta Base (Home Folder)
+
+Na aba **Perfil**:
+
+1. Marcar a opção **Conectar**  
+2. Escolher uma letra de unidade (ex: H:)  
+3. Informar o caminho:
+
+```
+\\NOME_DO_SERVIDOR\HOME$\%USERNAME%
+```
+
+---
+
+# Explicação do %USERNAME%
+
+- `%USERNAME%` representa o nome do usuário logado  
+- O sistema cria automaticamente uma pasta para cada usuário  
+
+### Exemplo
+
+Se o usuário for `joao`:
+
+```
+\\servidor\HOME$\joao
+```
+
+---
+
+# Comportamento do Sistema
+
+- Cada usuário terá sua própria pasta  
+- O usuário acessa apenas sua pasta automaticamente  
+- Outros usuários não veem essa pasta na rede  
+
+---
+
+# Atenção à Segurança
+
+Mesmo sendo oculta:
+
+- Se alguém souber o caminho completo  
+- E tiver permissão  
+
+👉 Pode tentar acessar outras pastas
+
+---
+
+# Boas Práticas
+
+- Utilizar permissões corretamente na aba **Segurança**  
+- Restringir acesso por usuário  
+- Evitar permissões amplas desnecessárias  
+- Manter organização por usuário  
+
+---
+
+# Observações
+
+- O uso do `$` não é obrigatório, mas recomendado  
+- Caso utilize, lembre exatamente o nome configurado  
+- O caminho deve ser digitado corretamente  
+
+---
+
+# Conclusão
+
+A criação de pastas ocultas permite:
+
+- Organização de arquivos por usuário  
+- Mais segurança no acesso  
+- Facilidade na administração  
+
+---
+
+# Resumo
+
+- Pasta é criada e compartilhada no servidor  
+- Uso de `$` torna o compartilhamento oculto  
+- Permissões devem ser configuradas corretamente  
+- Active Directory permite vincular pasta ao usuário  
+- `%USERNAME%` cria pastas individuais automaticamente  
+- Cada usuário acessa apenas sua própria pasta  
+
+Isso é amplamente utilizado em ambientes corporativos para controle de arquivos pessoais.
