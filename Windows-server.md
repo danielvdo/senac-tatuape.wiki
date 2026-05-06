@@ -1286,3 +1286,203 @@ Já a enumeração baseada em acesso aumenta a segurança ao esconder conteúdos
 - Enumeração baseada em acesso oculta pastas sem permissão  
 
 Isso melhora organização, automação e segurança no servidor.
+
+---
+
+# Pasta Oculta na Rede com Permissões (Windows Server)
+
+Este guia explica como:
+
+- Criar uma pasta oculta na rede  
+- Configurar acesso por usuário  
+- Garantir que cada usuário veja apenas sua própria pasta  
+- Restringir permissões de modificação  
+
+---
+
+# Criação da Pasta
+
+1. Criar uma pasta em algum volume do servidor  
+2. Clicar com botão direito → **Propriedades**  
+3. Ir até **Compartilhamento**  
+4. Clicar em **Compartilhamento Avançado...**  
+5. Marcar **Compartilhar esta pasta**
+
+---
+
+# Ocultando a Pasta
+
+Renomear o compartilhamento com:
+
+```
+HOME$
+```
+
+### Explicação
+
+- O símbolo `$` oculta a pasta na rede  
+- A pasta ainda pode ser acessada via caminho direto  
+
+Exemplo:
+
+```
+\\SERVIDOR\HOME$
+```
+
+---
+
+# Permissões de Compartilhamento
+
+1. Clicar em **Permissões**  
+2. Remover todos os usuários  
+3. Adicionar:
+
+```
+Usuários do domínio
+```
+
+---
+
+# Configuração no Active Directory
+
+1. Abrir **Gerenciador do Servidor**  
+2. Ir em **Ferramentas**  
+3. Abrir **Usuários e Computadores do Active Directory**  
+4. Selecionar os usuários desejados  
+5. Clicar em **Propriedades**  
+6. Ir até a aba **Perfil**
+
+---
+
+# Pasta Base (Home Folder)
+
+1. Marcar **Conectar**  
+2. Escolher uma letra (ex: H:)  
+3. Inserir:
+
+```
+\\NOME_DO_SERVIDOR\HOME$\%USERNAME%
+```
+
+---
+
+# Explicação do %USERNAME%
+
+- Cria automaticamente uma pasta para cada usuário  
+- Cada usuário acessa apenas sua própria pasta  
+
+Exemplo:
+
+```
+\\servidor\HOME$\joao
+```
+
+---
+
+# Segurança e Acesso
+
+- Usuários não veem pastas de outros  
+- Porém, se souberem o caminho e tiverem permissão, podem tentar acessar  
+
+---
+
+# Permissões Avançadas (Controle de Modificação)
+
+Para permitir que apenas o usuário modifique sua própria pasta:
+
+## Passos
+
+1. Ir em **Propriedades da pasta**  
+2. Aba **Segurança**  
+3. Clicar em **Avançado**  
+4. **Desabilitar herança**
+
+---
+
+## Configurar permissões
+
+1. Clicar em **Selecionar uma entidade de segurança**  
+2. Adicionar:
+
+```
+Usuários
+```
+
+3. Marcar apenas:
+
+- **Modificar**
+
+4. Em **Aplicável a:**
+
+Selecionar:
+
+```
+Esta pasta somente
+```
+
+---
+
+# Ajuste no Compartilhamento
+
+No compartilhamento avançado:
+
+- Remover **Todos**  
+- Adicionar **Usuários do domínio**  
+
+---
+
+# Ocultar Pastas de Outros Usuários
+
+## Ativar Enumeração Baseada em Acesso
+
+1. Ir em **Gerenciador do Servidor**  
+2. **Serviços de Arquivo e Armazenamento**  
+3. **Compartilhamentos**  
+4. Selecionar a pasta  
+5. **Propriedades**  
+6. **Configurações**  
+7. Ativar:
+
+```
+Enumeração baseada em acesso
+```
+
+---
+
+## Explicação
+
+- Usuários só veem o que têm permissão  
+- Pastas sem acesso ficam invisíveis  
+
+---
+
+# Boas Práticas
+
+- Usar `$` para ocultar compartilhamentos  
+- Configurar permissões corretamente  
+- Evitar acesso amplo (ex: Todos)  
+- Separar pastas por usuário  
+- Validar acessos com testes  
+
+---
+
+# Conclusão
+
+Esse método permite:
+
+- Organização por usuário  
+- Segurança no acesso a arquivos  
+- Controle de permissões  
+- Ocultação de dados sensíveis  
+
+---
+
+# Resumo
+
+- Pasta compartilhada com `$` fica oculta  
+- Permissões devem incluir apenas usuários do domínio  
+- `%USERNAME%` cria pastas individuais automaticamente  
+- Permissões avançadas controlam quem pode modificar  
+- Enumeração baseada em acesso oculta pastas sem permissão  
+
+Esse modelo é padrão em ambientes corporativos para gerenciamento de arquivos de usuários.
