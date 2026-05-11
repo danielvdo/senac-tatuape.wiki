@@ -318,7 +318,6 @@ Permite segurança, controle e gerenciamento do tráfego de rede.
 
 ---
 
-````markdown id="wikidebiannat02"
 # Debian Server: NAT, DNS e Bloqueio de Sites
 
 Este guia apresenta a configuração completa de:
@@ -815,4 +814,4 @@ Esse modelo é muito utilizado em:
 - Laboratórios  
 - Escolas  
 - Ambientes corporativos controlados
-````
+
