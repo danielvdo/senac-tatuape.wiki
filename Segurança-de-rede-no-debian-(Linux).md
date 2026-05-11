@@ -315,3 +315,504 @@ Esse tipo de configuração é comum em:
 - Ambientes controlados de rede  
 
 Permite segurança, controle e gerenciamento do tráfego de rede.
+
+---
+
+````markdown id="wikidebiannat02"
+# Debian Server: NAT, DNS e Bloqueio de Sites
+
+Este guia apresenta a configuração completa de:
+
+- Rede entre Windows e Debian  
+- DNS local com `dnsmasq`  
+- NAT no Debian  
+- Firewall com `nftables`  
+- Bloqueio de sites e redes sociais  
+
+---
+
+# Estrutura da Rede
+
+## Interfaces de Rede
+
+### WAN (Internet)
+
+```text
+enp0s3
+```
+
+Representa a placa conectada à internet.
+
+---
+
+### LAN (Rede Interna)
+
+```text
+enp0s8
+```
+
+Representa a rede local interna.
+
+---
+
+## Observação
+
+As placas podem variar dependendo do ambiente.
+
+Exemplo:
+
+- VirtualBox  
+- VMware  
+- Máquina física  
+
+É possível inverter as placas caso necessário.
+
+---
+
+# Configuração do Windows
+
+## Acessar Configurações de Rede
+
+Caminho:
+
+```text
+Rede e Internet
+→ Configurações avançadas de rede
+→ Selecionar adaptador
+→ Mais opções do adaptador
+→ Editar
+```
+
+---
+
+# Desativar IPv6
+
+Desmarcar:
+
+```text
+Protocolo IP Versão 6 (TCP/IPv6)
+```
+
+---
+
+# Configurar IPv4
+
+Selecionar:
+
+```text
+Protocolo IP Versão 4 (TCP/IPv4)
+```
+
+Configurar:
+
+- Endereço IP  
+- Gateway  
+- DNS  
+
+### Importante
+
+O gateway deve ser o IP do servidor Debian.
+
+---
+
+# Testes no Windows
+
+## Verificar rede
+
+No CMD:
+
+```cmd
+ipconfig
+```
+
+---
+
+## Testar comunicação
+
+```cmd
+ping IP_DO_DEBIAN
+```
+
+### Objetivo
+
+Verificar:
+
+- Comunicação com Debian  
+- Gateway correto  
+- DNS funcionando  
+
+---
+
+# Configuração do DNS no Debian
+
+## Instalar dnsmasq
+
+```bash
+apt install dnsmasq
+```
+
+---
+
+## Verificar status
+
+```bash
+systemctl status dnsmasq
+```
+
+---
+
+## Backup da configuração
+
+```bash
+cd /etc
+mv dnsmasq.conf dnsmasq.conf.bkp
+```
+
+---
+
+## Editar configuração
+
+```bash
+nano dnsmasq.conf
+```
+
+Adicionar:
+
+```bash
+# LAN
+interface=enp0s8
+bind-interfaces
+
+# DNS
+listen-address=192.168.x.1
+server=8.8.8.8
+server=8.8.4.4
+cache-size=1000
+```
+
+---
+
+# Explicação da Configuração
+
+## interface=enp0s8
+
+Define a interface da rede local.
+
+---
+
+## listen-address
+
+IP do servidor DNS interno.
+
+---
+
+## server=8.8.8.8
+
+Encaminha consultas para DNS do Google.
+
+---
+
+## cache-size
+
+Armazena consultas DNS em cache para melhorar desempenho.
+
+---
+
+# Verificar Configuração do Sistema
+
+```bash
+sysctl --system
+```
+
+### Explicação
+
+Mostra configurações do kernel e do módulo netfilter.
+
+---
+
+# Configuração do NAT
+
+## Ativar Encaminhamento de Pacotes
+
+```bash
+cd /etc/sysctl.d
+nano sysctl.conf
+```
+
+Adicionar:
+
+```bash
+# NAT
+net.ipv4.ip_forward=1
+```
+
+Salvar e aplicar:
+
+```bash
+sysctl --system
+```
+
+---
+
+# Explicação
+
+Essa configuração transforma o Debian em um roteador.
+
+Ele passa tráfego entre:
+
+- Rede interna (LAN)  
+- Internet (WAN)  
+
+---
+
+# Configuração do Firewall
+
+## Verificar status
+
+```bash
+systemctl status nftables
+```
+
+---
+
+## Iniciar e habilitar firewall
+
+```bash
+systemctl start nftables
+systemctl enable nftables
+```
+
+---
+
+# Backup da configuração
+
+```bash
+cd /etc
+cp nftables.conf nftables.conf.bkp
+```
+
+---
+
+# Editar configuração
+
+```bash
+nano nftables.conf
+```
+
+Adicionar ao final:
+
+```bash
+table ip nat {
+  chain postrouting {
+    type nat hook postrouting priority 100;
+    policy accept;
+    oif "enp0s3" masquerade;
+  }
+}
+```
+
+---
+
+# Explicação do NAT
+
+## masquerade
+
+Permite que computadores da rede interna saiam para internet utilizando o IP do servidor.
+
+---
+
+# Reiniciar Firewall
+
+```bash
+systemctl restart nftables
+```
+
+Verificar:
+
+```bash
+systemctl status nftables
+nft list ruleset
+```
+
+---
+
+# Bloqueio de Sites e Redes Sociais
+
+## Criar Lista Negra
+
+```bash
+cd /etc/dnsmasq.d
+nano blacklist.conf
+```
+
+Adicionar:
+
+```bash
+# Lista negra
+address=/netflix.com/0.0.0.0
+address=/facebook.com/0.0.0.0
+address=/roblox.com/0.0.0.0
+```
+
+---
+
+# Explicação
+
+O endereço:
+
+```text
+0.0.0.0
+```
+
+faz com que o site seja bloqueado.
+
+---
+
+# Ativar Blacklist
+
+Editar:
+
+```bash
+cd /etc
+nano dnsmasq.conf
+```
+
+Adicionar:
+
+```bash
+# Blacklist
+domain-needed
+conf-file=/etc/dnsmasq.d/blacklist.conf
+```
+
+---
+
+# Reiniciar Serviço DNS
+
+```bash
+systemctl restart dnsmasq
+```
+
+---
+
+# Funcionamento da Lista Negra
+
+- Sites na lista → bloqueados  
+- Sites fora da lista → liberados  
+
+---
+
+# Objetivo do Bloqueio
+
+Ajuda a:
+
+- Evitar acesso indevido  
+- Bloquear redes sociais  
+- Impedir jogos de aposta  
+- Restringir conteúdos inadequados  
+- Aumentar segurança da rede  
+
+---
+
+# Padrão Utilizado na Blacklist
+
+Normalmente é utilizado:
+
+```text
+address=/site.com/0.0.0.0
+```
+
+---
+
+# Integração com Windows Server
+
+## Configurar Interface de Rede
+
+No Windows Server:
+
+- Desativar IPv6  
+- Configurar IPv4  
+
+---
+
+# Configurar Gateway
+
+O gateway deve apontar para o servidor Debian.
+
+---
+
+# Configuração do DNS do Windows Server
+
+## Abrir Gerenciador DNS
+
+1. Abrir Gerenciador DNS  
+2. Botão direito no nome do servidor  
+3. Propriedades  
+
+---
+
+# Aba Interfaces
+
+Selecionar:
+
+```text
+Em todos os endereços IP
+```
+
+---
+
+# Encaminhadores
+
+1. Ir em **Encaminhadores**  
+2. Desmarcar:
+
+```text
+Usar dicas de raiz se encaminhadores não estiverem disponíveis
+```
+
+3. Excluir encaminhadores antigos  
+4. Adicionar IP do Debian  
+
+---
+
+# Resultado Final
+
+O Windows Server utilizará o Debian como:
+
+- Gateway  
+- DNS  
+- Firewall  
+- Filtro de conteúdo  
+
+---
+
+# Conclusão
+
+Com essa estrutura, o Debian passa a controlar o acesso da rede.
+
+Ele atua como:
+
+- Servidor DNS  
+- Firewall  
+- Gateway NAT  
+- Sistema de bloqueio de sites  
+
+---
+
+# Resumo
+
+- Debian conectado com 2 placas de rede  
+- Windows configurado com IPv4 manual  
+- dnsmasq usado como DNS local  
+- NAT ativado com `ip_forward`  
+- Firewall configurado com `nftables`  
+- Sites bloqueados via blacklist DNS  
+- Windows Server usando Debian como encaminhador DNS  
+
+Esse modelo é muito utilizado em:
+
+- Empresas  
+- Laboratórios  
+- Escolas  
+- Ambientes corporativos controlados
+````
