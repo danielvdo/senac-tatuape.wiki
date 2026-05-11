@@ -1486,3 +1486,368 @@ Esse método permite:
 - Enumeração baseada em acesso oculta pastas sem permissão  
 
 Esse modelo é padrão em ambientes corporativos para gerenciamento de arquivos de usuários.
+
+---
+
+# GPO (Group Policy Objects)
+
+## Visão Geral
+
+GPO (Group Policy Object) são políticas utilizadas no Active Directory para:
+
+- Controlar usuários  
+- Controlar computadores  
+- Padronizar ambientes  
+- Restringir ações  
+- Automatizar configurações  
+
+### Analogia
+
+A GPO funciona como um conjunto de regras da empresa aplicado automaticamente aos computadores e usuários da rede.
+
+---
+
+# Conceitos Importantes
+
+## Onde a GPO pode ser aplicada
+
+As GPOs podem ser aplicadas em:
+
+- Usuários  
+- Computadores  
+
+### Importante
+
+GPO não é aplicada diretamente em grupos.
+
+---
+
+# Vinculação da GPO
+
+Uma GPO normalmente é vinculada a:
+
+- Unidade Organizacional (OU)  
+- Domínio  
+- Site  
+
+### Mais utilizado
+
+Na maioria dos ambientes corporativos, as GPOs são vinculadas em OUs.
+
+---
+
+# Políticas x Preferências
+
+## Políticas
+
+São regras obrigatórias.
+
+O usuário:
+
+- Não consegue alterar  
+- Deve seguir obrigatoriamente  
+
+### Analogia
+
+Política = Lei
+
+---
+
+## Preferências
+
+São configurações iniciais ou sugestões.
+
+O usuário:
+
+- Pode alterar depois  
+
+### Analogia
+
+Preferência = Recomendação
+
+---
+
+# Atualizar GPO Manualmente
+
+## Comando
+
+```cmd
+gpupdate /force
+```
+
+---
+
+## Explicação
+
+Esse comando:
+
+- Atualiza políticas imediatamente  
+- Evita esperar sincronização automática  
+- É muito usado em testes e suporte técnico  
+
+---
+
+# Ocultar Disco Local C:
+
+## Objetivo
+
+Impedir que o usuário:
+
+- Veja o Disco C:  
+- Acesse o Disco C:  
+
+### Finalidade corporativa
+
+- Forçar armazenamento em rede  
+- Reduzir perda de arquivos locais  
+- Melhorar controle de dados  
+
+---
+
+# Criando a GPO
+
+## Passo a Passo
+
+1. Abrir:
+
+```
+Gerenciador do Servidor
+```
+
+2. Ir em:
+
+```
+Ferramentas → Gerenciamento de Política de Grupo
+```
+
+3. Localizar:
+
+- Domínio  
+- OU desejada  
+
+4. Botão direito na OU:
+
+```
+Criar um GPO neste domínio e vinculá-lo aqui
+```
+
+---
+
+# Nome da GPO
+
+Exemplo:
+
+```text
+Impedir e ocultar o disco local
+```
+
+### Boa prática
+
+Utilizar nomes claros e organizados.
+
+---
+
+# Editar a GPO
+
+Botão direito na GPO → Editar
+
+---
+
+# Ocultar Unidade C:
+
+## Caminho
+
+```text
+Configuração do Usuário
+→ Políticas
+→ Modelos Administrativos
+→ Componentes do Windows
+→ Explorador de Arquivos
+```
+
+---
+
+## Política
+
+```text
+Ocultar estas unidades específicas em Meu Computador
+```
+
+### Configuração
+
+- Habilitar  
+- Selecionar Disco C:  
+
+---
+
+## Resultado
+
+O usuário não verá o Disco C:.
+
+---
+
+# Impedir Acesso ao Disco C:
+
+No mesmo local:
+
+```text
+Impedir o acesso a unidades do Meu Computador
+```
+
+### Configuração
+
+- Habilitar  
+- Aplicar  
+- OK  
+
+---
+
+# Resultado Final
+
+Mesmo digitando o caminho manualmente:
+
+```text
+C:
+```
+
+O usuário não conseguirá acessar.
+
+---
+
+# Bloquear CMD e PowerShell
+
+## Objetivo
+
+Impedir:
+
+- Uso do CMD  
+- Uso do PowerShell  
+- Execução de comandos  
+
+### Benefícios
+
+- Mais segurança  
+- Menor risco de alterações indevidas  
+- Redução de uso não autorizado  
+
+---
+
+# Criar Nova GPO
+
+Exemplo:
+
+```text
+Impedir CMD e PowerShell
+```
+
+---
+
+# Bloquear Prompt de Comando (CMD)
+
+## Caminho
+
+```text
+Configuração do Usuário
+→ Modelos Administrativos
+→ Sistema
+```
+
+---
+
+## Política
+
+```text
+Impedir o acesso ao Prompt de Comando
+```
+
+### Configuração
+
+- Habilitar  
+- Aplicar  
+- OK  
+
+---
+
+# Bloquear PowerShell
+
+## Política
+
+```text
+Não executar aplicativos especificados do Windows
+```
+
+### Configuração
+
+- Habilitar  
+- Mostrar  
+
+Adicionar:
+
+```text
+powershell.exe
+powershell_ise.exe
+pwsh.exe
+```
+
+Aplicar → OK
+
+---
+
+# Resultado Final
+
+O usuário:
+
+- Não acessa o Disco C:  
+- Não usa CMD  
+- Não usa PowerShell  
+
+---
+
+# Benefícios Corporativos
+
+Esse tipo de política ajuda a:
+
+- Padronizar computadores  
+- Evitar alterações indevidas  
+- Reduzir riscos de segurança  
+- Centralizar arquivos na rede  
+
+---
+
+# Observação Importante
+
+Bloquear CMD e PowerShell pode:
+
+- Atrapalhar suporte técnico  
+- Impedir scripts legítimos  
+- Limitar automações  
+
+### Recomendação
+
+Aplicar apenas onde realmente necessário.
+
+---
+
+# Resumo Rápido
+
+- GPO aplica regras no Active Directory  
+- É vinculada normalmente em OUs  
+- Políticas são obrigatórias  
+- Preferências podem ser alteradas  
+- `gpupdate /force` atualiza imediatamente  
+- Disco C: pode ser ocultado e bloqueado  
+- CMD pode ser desativado  
+- PowerShell também pode ser bloqueado  
+
+---
+
+# Conclusão
+
+As GPOs são fundamentais em ambientes corporativos porque permitem:
+
+- Automação de regras  
+- Controle centralizado  
+- Segurança  
+- Padronização de usuários e computadores  
+
+Esse recurso é amplamente utilizado em empresas para administração eficiente do ambiente Windows.
