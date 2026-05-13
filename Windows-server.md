@@ -1851,3 +1851,689 @@ As GPOs são fundamentais em ambientes corporativos porque permitem:
 - Padronização de usuários e computadores  
 
 Esse recurso é amplamente utilizado em empresas para administração eficiente do ambiente Windows.
+
+---
+
+# IIS (Internet Information Services) — Servidor Web no Windows Server
+
+## O que é o IIS?
+
+O IIS (Internet Information Services) é o servidor web oficial da Microsoft para Windows Server.
+
+Ele é utilizado para:
+
+- Hospedar sites
+- Publicar aplicações web
+- Gerenciar páginas HTML
+- Trabalhar com ASP.NET, PHP e outras tecnologias
+- Integrar serviços web com Active Directory e DNS
+
+## Analogia
+
+O IIS funciona como um atendente de sites.
+
+Quando alguém acessa um endereço web, o IIS recebe a solicitação e entrega o conteúdo correto ao navegador.
+
+---
+
+# Instalação do IIS
+
+## Abrindo o Gerenciador do Servidor
+
+No Windows Server:
+
+- Abrir:
+
+```txt
+Gerenciador do Servidor
+```
+
+- Ir em:
+
+```txt
+Gerenciar → Adicionar Funções e Recursos
+```
+
+---
+
+# Tipo de Instalação
+
+Ao iniciar o assistente:
+
+- Marcar:
+
+```txt
+Instalação baseada em função ou recurso
+```
+
+Depois:
+
+- Selecionar:
+
+```txt
+Selecionar um servidor no pool de servidores
+```
+
+Escolher o servidor desejado.
+
+---
+
+# Adicionando o IIS
+
+Na parte:
+
+```txt
+Funções do Servidor
+```
+
+Localizar:
+
+```txt
+Servidor Web (IIS)
+```
+
+Marcar a opção.
+
+Quando aparecer:
+
+```txt
+Adicionar ferramentas de gerenciamento
+```
+
+Selecionar:
+
+```txt
+Adicionar Recursos
+```
+
+---
+
+# Serviços de Função do IIS
+
+Na etapa:
+
+```txt
+Serviços de Função
+```
+
+Você pode selecionar apenas os recursos necessários para o ambiente.
+
+## Exemplos
+
+- Servidor Web
+- Segurança
+- Logs
+- ASP.NET
+- CGI
+- FTP
+- Compressão
+- Autenticação
+
+## Observação
+
+Em ambientes corporativos normalmente são instalados apenas os recursos necessários para:
+
+- Melhor desempenho
+- Maior segurança
+- Menor consumo de recursos
+
+---
+
+# Estrutura do Site
+
+Após instalar o IIS, a pasta padrão do site fica em:
+
+```txt
+C:\inetpub\wwwroot
+```
+
+Tudo que estiver nessa pasta poderá ser acessado pelo navegador.
+
+---
+
+# Arquivo Index
+
+O principal arquivo do site normalmente é:
+
+```txt
+index.html
+```
+
+Esse arquivo contém o código HTML da página.
+
+---
+
+# HTML — Estrutura Básica
+
+O HTML pode ser editado usando:
+
+- Bloco de Notas
+- VS Code (recomendado)
+- Notepad++
+- Outros editores de texto
+
+## Estrutura básica
+
+```html
+<html>
+
+<head>
+<title>Meu Site</title>
+</head>
+
+<body>
+
+<h1>Hello World</h1>
+
+<p>Meu primeiro site no IIS</p>
+
+</body>
+
+</html>
+```
+
+---
+
+# Explicação das Tags HTML
+
+## `<html>`
+
+Define o início do documento HTML.
+
+Sempre precisa ser fechado:
+
+```html
+</html>
+```
+
+---
+
+## `<head>`
+
+Cabeçalho do site.
+
+Normalmente contém:
+
+- Título
+- CSS
+- Metadados
+- Scripts
+
+---
+
+## `<body>`
+
+Corpo do site.
+
+Tudo que aparece visualmente na página fica dentro do body.
+
+---
+
+# Adicionando Arquivos ao Site
+
+Depois de editar o:
+
+```txt
+index.html
+```
+
+e escolher imagens do site:
+
+Copie os arquivos para:
+
+```txt
+C:\inetpub\wwwroot
+```
+
+---
+
+# Testando o Site
+
+Abra o navegador e digite:
+
+```txt
+http://IP_DO_SERVIDOR
+```
+
+## Exemplo
+
+```txt
+http://192.168.0.10
+```
+
+Se estiver funcionando:
+
+- A página HTML aparecerá
+- As imagens serão carregadas
+
+---
+
+# DNS no Windows Server
+
+## O que é DNS?
+
+DNS (Domain Name System) converte nomes em endereços IP.
+
+## Exemplo
+
+Sem DNS:
+
+```txt
+http://192.168.0.10
+```
+
+Com DNS:
+
+```txt
+http://www.meusite.local
+```
+
+---
+
+# Zona de Pesquisa Direta
+
+## Função
+
+Transforma:
+
+```txt
+nome → IP
+```
+
+## Exemplo
+
+```txt
+www.site.local → 192.168.0.10
+```
+
+---
+
+# Zona de Pesquisa Inversa
+
+## Função
+
+Transforma:
+
+```txt
+IP → nome
+```
+
+## Exemplo
+
+```txt
+192.168.0.10 → servidor01
+```
+
+---
+
+# Criando uma Nova Zona DNS
+
+## Caminho
+
+Abrir:
+
+```txt
+Gerenciador do Servidor → Ferramentas → DNS
+```
+
+---
+
+# Criar Nova Zona
+
+Na:
+
+```txt
+Zona de Pesquisa Direta
+```
+
+Botão direito:
+
+```txt
+Nova Zona
+```
+
+---
+
+# Tipo da Zona
+
+Selecionar:
+
+```txt
+Zona Primária
+```
+
+Depois:
+
+```txt
+Para todos os servidores DNS executados em controladores de domínio neste domínio
+```
+
+---
+
+# Nome da Zona
+
+Digite o nome do domínio desejado.
+
+## Exemplo
+
+```txt
+meusite.local
+```
+
+---
+
+# Aviso Importante
+
+Não utilize nomes reais já existentes na internet.
+
+## Exemplo incorreto
+
+```txt
+youtube.com
+google.com
+facebook.com
+```
+
+Isso pode causar conflitos de DNS.
+
+---
+
+# Atualização Dinâmica
+
+Selecionar:
+
+```txt
+Permitir apenas atualizações dinâmicas seguras
+```
+
+Essa opção aumenta a segurança no Active Directory.
+
+---
+
+# Criando um Host (A)
+
+Após criar a zona:
+
+- Entrar nela
+- Botão direito
+- Selecionar:
+
+```txt
+Novo Host (A ou AAAA)
+```
+
+---
+
+# Configuração do Host
+
+## Nome
+
+Digite:
+
+```txt
+www
+```
+
+O sistema mostrará automaticamente o:
+
+```txt
+FQDN (Nome de Domínio Totalmente Qualificado)
+```
+
+---
+
+# Endereço IP
+
+Digite o IP do servidor IIS.
+
+## Exemplo
+
+```txt
+192.168.0.10
+```
+
+Depois:
+
+```txt
+Adicionar Host
+```
+
+---
+
+# Resultado Final
+
+Agora o DNS irá converter:
+
+```txt
+www.meusite.local
+```
+
+para:
+
+```txt
+192.168.0.10
+```
+
+---
+
+# Criando Outro Site no IIS
+
+## Passo 1 — Criar Pasta
+
+Dentro de:
+
+```txt
+C:\inetpub
+```
+
+Criar uma nova pasta.
+
+## Exemplo
+
+```txt
+site2
+```
+
+---
+
+# Passo 2 — Abrir o Gerenciador IIS
+
+Abrir:
+
+```txt
+Ferramentas → IIS
+```
+
+ou
+
+```txt
+Gerenciador dos Serviços de Informações da Internet (IIS)
+```
+
+---
+
+# Adicionar Novo Site
+
+No painel:
+
+```txt
+Sites
+```
+
+Botão direito:
+
+```txt
+Adicionar Site
+```
+
+---
+
+# Configuração do Novo Site
+
+## Nome do Site
+
+Exemplo:
+
+```txt
+Site2
+```
+
+---
+
+## Caminho Físico
+
+Selecionar a pasta criada anteriormente.
+
+## Exemplo
+
+```txt
+C:\inetpub\site2
+```
+
+---
+
+## Nome do Host
+
+Definir o domínio do site.
+
+## Exemplo
+
+```txt
+www.site2.local
+```
+
+---
+
+# Associando Nome e IP
+
+Depois disso:
+
+- Criar novo registro DNS
+- Associar o nome ao IP do servidor
+
+Assim o DNS conseguirá localizar o site corretamente.
+
+---
+
+# Tipos de Registros DNS
+
+Além do Host (A), existem outros registros importantes.
+
+## CNAME
+
+Alias para outro nome.
+
+---
+
+## MX
+
+Servidor de e-mail.
+
+---
+
+## AAAA
+
+IPv6.
+
+---
+
+## Delegação
+
+Delega autoridade DNS para outro servidor.
+
+---
+
+# Funcionamento Final
+
+Agora o servidor IIS consegue hospedar múltiplos sites no mesmo servidor.
+
+## Exemplo
+
+```txt
+www.site1.local
+www.site2.local
+```
+
+Tudo funcionando através de:
+
+- IIS
+- DNS
+- Active Directory
+
+---
+
+# Conceitos Importantes
+
+## IIS
+
+Servidor web da Microsoft.
+
+---
+
+## DNS
+
+Traduz nomes em IPs.
+
+---
+
+## Host (A)
+
+Aponta nome para IP.
+
+---
+
+## HTML
+
+Linguagem usada para criar páginas web.
+
+---
+
+## wwwroot
+
+Pasta padrão dos sites do IIS.
+
+---
+
+# Segurança Básica
+
+Em ambientes reais é recomendado:
+
+- Utilizar HTTPS
+- Configurar certificados SSL/TLS
+- Atualizar o Windows Server
+- Limitar permissões
+- Fazer backup dos sites
+- Remover serviços desnecessários
+
+---
+
+# Resumo Final
+
+Você configurou:
+
+- IIS
+- Site HTML
+- DNS
+- Zona DNS
+- Host (A)
+- Múltiplos sites
+
+## Fluxo de funcionamento
+
+```txt
+Cliente → DNS → IIS → Site HTML
+```
+
+---
+
+# Analogia Final
+
+Você montou:
+
+- O servidor → Windows Server
+- O atendente → IIS
+- O catálogo de nomes → DNS
+- As páginas → HTML
+- O endereço → IP/Domínio
+
+Essa é a base do funcionamento de servidores web Windows em ambientes corporativos.
