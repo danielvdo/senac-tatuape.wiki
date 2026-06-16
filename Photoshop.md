@@ -2,11 +2,13 @@
 
 ## Ideia principal
 
-O Photoshop trabalha principalmente com imagens formadas por pixels.
+O Photoshop é um programa utilizado para edição e criação de imagens.
 
-Para organizar melhor uma edição, utilizamos **camadas**, que funcionam como folhas transparentes empilhadas.
+A ideia principal é entender que ele trabalha principalmente com imagens formadas por **pixels**.
 
-Cada camada pode conter uma parte diferente do projeto, permitindo editar algo sem alterar o restante.
+Para facilitar a edição, o Photoshop utiliza **camadas**, que permitem separar partes diferentes do projeto.
+
+Cada elemento pode ficar em uma camada diferente, permitindo alterar uma parte sem modificar todo o restante.
 
 Exemplos de elementos que podem ficar em camadas:
 
@@ -24,30 +26,52 @@ Exemplos de elementos que podem ficar em camadas:
 
 ## O que são camadas?
 
-Camadas são elementos separados dentro de um projeto.
+As camadas são uma das ferramentas mais importantes do Photoshop.
 
-Podemos imaginar como várias folhas transparentes colocadas uma sobre a outra.
+Uma camada funciona como uma folha transparente colocada sobre outra.
 
-Exemplo:
-
-- Camada 1: Fundo
-- Camada 2: Personagem
-- Camada 3: Texto
-- Camada 4: Efeitos
-
-Quando todas ficam juntas, formam a imagem final.
-
-A vantagem é conseguir alterar apenas uma parte do projeto.
+Cada camada pode possuir uma informação diferente.
 
 Exemplo:
 
-Se eu quiser mudar somente o texto, altero apenas a camada do texto.
+| Camada | Conteúdo |
+|---|---|
+| Camada 1 | Fundo |
+| Camada 2 | Personagem |
+| Camada 3 | Texto |
+| Camada 4 | Efeitos |
+
+Quando todas as camadas ficam juntas, elas formam a imagem final.
 
 ---
 
-# Painel de Camadas
+## Por que usar camadas?
 
-O Photoshop possui vários painéis:
+As camadas deixam o projeto mais organizado.
+
+Exemplo:
+
+Se existe um personagem, um texto e um fundo:
+
+Sem camadas:
+
+- Tudo fica misturado.
+- Alterar uma parte pode estragar outra.
+
+Com camadas:
+
+- Posso mudar somente o texto.
+- Posso trocar o fundo.
+- Posso apagar um efeito.
+- Posso editar uma parte sem mexer no resto.
+
+---
+
+# Painéis do Photoshop
+
+O Photoshop possui vários painéis para auxiliar na edição.
+
+Alguns exemplos:
 
 - Camadas
 - Cores
@@ -57,10 +81,29 @@ O Photoshop possui vários painéis:
 - Caracteres
 - Parágrafo
 
-Para acessar: **Janela → Camadas**
+Para encontrar esses painéis:
 
+`Janela`
+
+Depois basta selecionar o painel desejado.
+
+---
+
+# Painel de Camadas
 
 O painel de camadas mostra todos os elementos existentes no projeto.
+
+Nele é possível:
+
+- Criar camadas
+- Apagar camadas
+- Esconder camadas
+- Mover camadas
+- Alterar a ordem
+
+A ordem das camadas importa.
+
+Uma camada que está acima aparece por cima das outras.
 
 ---
 
@@ -70,66 +113,80 @@ O painel de camadas mostra todos os elementos existentes no projeto.
 
 | Atalho | Função |
 |---|---|
-| `Ctrl + 0` | Ajusta imagem na tela |
+| `Ctrl + 0` | Ajusta a imagem na tela |
 | `Ctrl + +` | Aumenta o zoom |
 | `Ctrl + -` | Diminui o zoom |
+
+Esses atalhos ajudam a visualizar melhor detalhes da imagem.
 
 ---
 
 # Pixels
 
-O Photoshop trabalha principalmente com imagens formadas por pixels.
+O Photoshop trabalha principalmente com pixels.
 
-Pixel é o menor ponto de uma imagem digital.
+Um pixel é o menor ponto que forma uma imagem digital.
 
-Uma foto é formada por milhares ou milhões de pequenos pontos coloridos.
+Uma imagem é formada por milhares ou milhões de pequenos pontos coloridos.
 
-Quando aumentamos muito uma imagem, podemos ver pequenos quadrados.
+Quando aumentamos muito o zoom, podemos enxergar esses pontos.
 
-Isso acontece porque estamos vendo os pixels.
+Isso acontece porque estamos vendo os pixels individualmente.
+
+Exemplo:
+
+Uma foto tirada pelo celular é formada por pixels.
+
+Se ela for aumentada demais, pode ficar:
+
+- Quadriculada
+- Borrada
+- Com baixa qualidade
 
 ---
 
 # Imagem Rasterizada
 
-Uma imagem rasterizada é formada por pixels.
+Uma imagem rasterizada é uma imagem formada por pixels.
 
 Exemplos:
 
-- Fotos
+- Fotografias
 - JPG
 - PNG
 - Prints
-- Imagens baixadas da internet
+- Imagens escaneadas
 
 Características:
 
-- Boa para fotografias
-- Pode perder qualidade quando aumentada
-
-Exemplo:
-
-Uma foto pequena transformada em um banner grande pode ficar borrada.
+- Boa para fotos
+- Possui limite de qualidade
+- Pode perder definição quando aumenta
 
 ---
 
 # Vetor
 
-O vetor funciona de uma forma diferente.
+O vetor funciona diferente.
 
 Ele não depende diretamente de pixels.
 
-É criado usando:
+Ele usa:
 
 - Linhas
 - Curvas
 - Formas matemáticas
 
-A vantagem é poder aumentar ou diminuir sem perder qualidade.
+A vantagem é que pode ser aumentado ou diminuído sem perder qualidade.
 
 Exemplo:
 
-Um logo pode ser usado em um cartão ou em um outdoor mantendo a qualidade.
+Um logo pode ser usado:
+
+- Pequeno em um cartão
+- Grande em uma placa
+
+E continuará com boa qualidade.
 
 ---
 
@@ -137,41 +194,46 @@ Um logo pode ser usado em um cartão ou em um outdoor mantendo a qualidade.
 
 ## RGB
 
-RGB é usado para telas.
+RGB significa:
 
-Significado:
+- Red (Vermelho)
+- Green (Verde)
+- Blue (Azul)
 
-- R = Red (Vermelho)
-- G = Green (Verde)
-- B = Blue (Azul)
+É usado para telas.
 
-Usado em:
+Exemplos:
 
 - Sites
-- Computadores
 - Celulares
+- Computadores
+- Televisões
 - Vídeos
 - Redes sociais
+
+Ele trabalha usando luz.
 
 ---
 
 ## CMYK
 
-CMYK é usado para impressão.
+CMYK significa:
 
-Significado:
+- Cyan (Ciano)
+- Magenta
+- Yellow (Amarelo)
+- Black (Preto)
 
-- C = Ciano
-- M = Magenta
-- Y = Amarelo
-- K = Preto
+É usado para impressão.
 
-Usado em:
+Exemplos:
 
 - Cartazes
-- Panfletos
 - Revistas
+- Panfletos
 - Embalagens
+
+Ele trabalha usando tinta.
 
 ---
 
@@ -179,72 +241,72 @@ Usado em:
 
 ## Varinha Mágica
 
-A Varinha Mágica serve para selecionar áreas com cores parecidas.
+A Varinha Mágica é uma ferramenta de seleção.
+
+Ela seleciona áreas com cores parecidas.
 
 Exemplo:
 
-Selecionar um fundo branco para remover.
+Um desenho possui um fundo branco.
+
+A Varinha Mágica consegue selecionar rapidamente esse fundo.
 
 Processo:
 
-1. Selecionar Varinha Mágica
-2. Clicar na área desejada
-3. Pressionar Delete
+1. Escolher Varinha Mágica
+2. Clicar na área
+3. Editar ou apagar
 
 ---
 
 # Transparência
 
-Quando aparece o fundo quadriculado significa que aquela área está transparente.
+Quando uma área é apagada, aparece um fundo quadriculado.
+
+Esse fundo significa que existe transparência.
+
+Ele não faz parte da imagem.
 
 Exemplo:
 
-□ ■ □ ■
-
-■ □ ■ □
-
-
-Esse padrão não faz parte da imagem.
-
-Ele apenas indica ausência de cor.
+Se remover o fundo branco de uma imagem, o quadriculado aparece mostrando que não existe mais cor naquele local.
 
 ---
 
 # Remover seleção
 
-Atalho:
+Depois de selecionar uma área, usamos:
 
-**Ctrl + D**
+`Ctrl + D`
 
-Remove a seleção ativa.
+Isso remove a seleção.
+
+É importante porque enquanto existe uma seleção ativa, o Photoshop limita a edição apenas naquela área.
 
 ---
 
 # Criando uma nova camada
 
-Para criar uma nova camada: **Painel de Camadas → +**
+Para criar uma nova camada:
 
+`Painel de Camadas → +`
 
-Criar camadas separadas ajuda a manter o projeto organizado.
+É recomendado criar uma nova camada antes de pintar ou adicionar efeitos.
 
-Exemplo:
-
-- Camada da roupa
-- Camada do cabelo
-- Camada do fundo
+Isso evita modificar a imagem original.
 
 ---
 
-# Balde de tinta
+# Pintura
 
-O Balde de Tinta preenche áreas com uma cor.
+Para colorir uma área:
 
-Fluxo:
-
-1. Selecionar área
-2. Criar uma camada
+1. Selecionar uma parte da imagem
+2. Criar uma nova camada
 3. Escolher uma cor
-4. Aplicar o preenchimento
+4. Usar o Balde de Tinta
+
+Assim a cor fica separada do desenho original.
 
 ---
 
@@ -252,50 +314,68 @@ Fluxo:
 
 A Borracha remove pixels da camada selecionada.
 
+Ela serve para apagar partes da imagem.
+
 Atalhos:
 
-**[ diminui tamanho**
+`[`
 
-**] aumenta tamanho**
+Diminui o tamanho.
+
+`]`
+
+Aumenta o tamanho.
 
 ---
 
 # Degradê
 
-Degradê é uma transição entre cores.
+O degradê cria uma transição suave entre cores.
 
-Exemplo: **Azul → Roxo**
+Exemplo:
 
-É usado para criar fundos e efeitos visuais.
+Azul → Roxo
+
+Ele pode ser usado em:
+
+- Fundos
+- Efeitos
+- Iluminação
+
+A direção do movimento altera o resultado.
 
 ---
 
 # Filtros e Texturas
 
-Filtros adicionam efeitos na imagem.
+Filtros adicionam efeitos visuais.
 
-Caminho: **Filtro → Galeria de Filtros**
+Caminho:
 
+`Filtro → Galeria de Filtros`
 
 Exemplos:
 
-- Textura
+- Texturas
 - Pintura
 - Relevo
 - Distorção
-- Efeitos artísticos
+
+O filtro é aplicado somente na camada selecionada.
 
 ---
 
-# Inserindo imagens
+# Adicionar imagens
 
-Para adicionar outra imagem:
+Outra imagem pode ser adicionada arrastando para dentro do Photoshop.
 
-1. Arrastar a imagem para o Photoshop
-2. Ajustar tamanho
-3. Confirmar
+Ela será criada como uma nova camada.
 
-A imagem aparece como uma nova camada.
+Depois pode ser:
+
+- Movida
+- Redimensionada
+- Editada
 
 ---
 
@@ -303,55 +383,63 @@ A imagem aparece como uma nova camada.
 
 Algumas imagens entram como Objeto Inteligente.
 
+Ele protege a imagem original.
+
 Vantagens:
 
-- Protege a imagem original
 - Mantém qualidade
+- Permite alterações sem perder tanto a imagem original
 
-Para editar diretamente: **Botão direito → Rasterizar camada**
+Para editar diretamente os pixels:
+
+Botão direito → Rasterizar camada
 
 ---
 
-# Salvamento do projeto
+# Salvando o projeto
 
-O formato principal do Photoshop é: **.psd**
+O formato principal do Photoshop é:
+
+`.psd`
 
 O PSD mantém:
 
 - Camadas
-- Textos editáveis
+- Textos
 - Efeitos
 - Transparência
 - Organização
 
-Salvar apenas como JPG pode juntar tudo em uma única imagem.
+Se salvar como JPG, o projeto pode virar uma imagem única e perder as camadas.
 
 ---
 
-# Fluxo de trabalho básico
+# Fluxo básico de edição
 
 1. Abrir imagem
 2. Organizar camadas
-3. Fazer seleções
+3. Selecionar áreas
 4. Criar novas camadas
-5. Editar cores
+5. Pintar
 6. Aplicar efeitos
-7. Salvar como PSD
+7. Salvar em PSD
 
 ---
 
 # Resumo final
 
-- Photoshop trabalha com pixels.
-- Camadas organizam o projeto.
-- Rasterizado é formado por pixels.
-- Vetor usa cálculos matemáticos.
-- RGB é usado para telas.
-- CMYK é usado para impressão.
-- Varinha Mágica seleciona áreas.
-- Borracha remove pixels.
-- Degradê cria transições.
-- Filtros adicionam efeitos.
-- PSD mantém o arquivo editável.
+O Photoshop trabalha principalmente com pixels.
 
+As camadas são usadas para separar elementos do projeto e facilitar a edição.
 
+Imagens rasterizadas são feitas de pixels e podem perder qualidade ao aumentar.
+
+Vetores usam cálculos matemáticos e podem ser redimensionados sem perder qualidade.
+
+RGB é usado para telas.
+
+CMYK é usado para impressão.
+
+Ferramentas como Varinha Mágica, Borracha, Balde de Tinta e Degradê ajudam na edição.
+
+O formato PSD é o melhor para salvar projetos porque mantém todas as camadas editáveis.
